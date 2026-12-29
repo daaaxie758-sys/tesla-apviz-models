@@ -4,10 +4,10 @@
   {
    "id": "rb22",
    "name": "F1 RB22（老款 Model Y）",
-   "version": "1.3-y-old",
+   "version": "1.4-y-old",
    "author": "DooperJ / old-Y 适配",
    "description": "1:1 比例的 2026 红牛 RB22（维斯塔潘 #3）。灯光、转向和刹车与实车同步；开门时车轮向外拔出，开前后备箱时前后翼会动作，充电时显示充电线。 适配老款 Model Y：自车场景 Ego/Y/Model_Y_High.tscn，根脚本 Model_Y.gd。",
-   "changes": "按老款 Model Y 原厂包重定向自车场景与脚本（Ego/Y/Model_Y_High.tscn + Model_Y.gd）；模型本体沿用上游 F1 资源。",
+   "changes": "v2: 以 F1 原场景为骨架，切 Model_Y.gd 并补老款 Y 的根属性/local_dir/skin 设置与占位节点。",
    "requires": {
     "cars": [
      "MODEL_Y"
@@ -294,8 +294,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 49790,
-     "sha256": "62ca8aefda215c82a35c194ea8c5627eb1de10a954c0a3c48947677d761b5df2"
+     "size": 50439,
+     "sha256": "77850b2102ef32033d8f2eac39a8a464ecfe3c7275e5e6c761812cfed62a2e11"
     }
    ],
    "preview": {
@@ -700,7 +700,7 @@
      }
     ]
    },
-   "download_size": 7869004,
+   "download_size": 7869063,
    "needs": [
     "Ego/3/Chargeport.material",
     "Ego/3/Headlights_Projection.material",
@@ -722,10 +722,10 @@
   {
    "id": "sf26",
    "name": "F1 SF-26（老款 Model Y）",
-   "version": "1.1-y-old",
+   "version": "1.2-y-old",
    "author": "DooperJ / old-Y 适配",
    "description": "1:1 比例的 2026 法拉利 SF-26（汉密尔顿 #44）。灯光、转向和刹车与实车同步；开门时车轮向外拔出，开前后备箱时前后翼会动作，充电时显示充电线。 适配老款 Model Y：自车场景 Ego/Y/Model_Y_High.tscn，根脚本 Model_Y.gd。",
-   "changes": "按老款 Model Y 原厂包重定向自车场景与脚本（Ego/Y/Model_Y_High.tscn + Model_Y.gd）；模型本体沿用上游 F1 资源。",
+   "changes": "v2: 以 F1 原场景为骨架，切 Model_Y.gd 并补老款 Y 的根属性/local_dir/skin 设置与占位节点。",
    "requires": {
     "cars": [
      "MODEL_Y"
@@ -1012,8 +1012,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 49790,
-     "sha256": "697469b0d5bcc0f1ec97373bece3b63145fa3d12f0fcdf3cb420739f124e91d6"
+     "size": 50439,
+     "sha256": "5090f00bfeb6eb27ac585693061d0ac997bfa59f4888334bc08e139828aff675"
     }
    ],
    "preview": {
@@ -1418,7 +1418,7 @@
      }
     ]
    },
-   "download_size": 4664621,
+   "download_size": 4664680,
    "needs": [
     "Ego/3/Chargeport.material",
     "Ego/3/Headlights_Projection.material",

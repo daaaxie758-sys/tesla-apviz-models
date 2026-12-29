@@ -1,4 +1,4 @@
-﻿[gd_scene load_steps=72 format=2]
+[gd_scene load_steps=72 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -403,7 +403,11 @@ script = ExtResource( 58 )
 has_perf_brakes = true
 has_us_plate = true
 wheel_model_path_override = "res://Ego/F1/F1_Wheel.tscn"
-wheel_type = 3
+wheel_type = 5
+max_skin_alpha = 0.454
+charge_cap_right_original_path = NodePath("Charge_Cap_Right")
+charge_cap_right_global_path = NodePath("Charge_Cap_Right_GLOBAL")
+brake_lights_trunk_global_path = NodePath("Brake_Lights_Center_GLOBAL")
 RHD = false
 skybox_enable = true
 body_path = NodePath("Body/BodyMesh")
@@ -444,7 +448,7 @@ rf_brake_path = NodePath("Spatials/Brakes_RF_Spatial")
 rr_brake_path = NodePath("Spatials/Brakes_RR_Spatial")
 interior_rhd_path = NodePath("Interior_RHD")
 interior_lhd_path = NodePath("Interior")
-local_dir = "Ego/3"
+local_dir = "Ego/Y"
 terrain_dir = "Ego/v2023/Poppyseed/Terrain"
 brakes_standard_front_left = ExtResource( 234 )
 brakes_standard_rear_left = ExtResource( 235 )
@@ -1219,3 +1223,18 @@ material/1 = ExtResource( 207 )
 
 [node name="F1_Lamps" type="Node" parent="."]
 script = ExtResource( 233 )
+
+[node name="Charge_Cap_Right" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 208 )
+material/0 = ExtResource( 209 )
+
+[node name="Charge_Cap_Right_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 208 )
+material/0 = ExtResource( 209 )
+
+[node name="Brake_Lights_Center_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 208 )
+material/0 = ExtResource( 209 )
