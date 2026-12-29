@@ -3,18 +3,17 @@
  "models": [
   {
    "id": "rb22",
-   "name": "F1 RB22",
-   "version": "1.3",
-   "author": "DooperJ",
-   "description": "1:1 比例的 2026 红牛 RB22（维斯塔潘 #3）。灯光、转向和刹车与实车同步；开门时车轮向外拔出，开前后备箱时前后翼会动作，充电时显示充电线。",
-   "changes": "不管车辆配置的是哪种轮毂，都显示 F1 车轮；灯光兼容 2025.45 固件。外观没有变化。",
+   "name": "F1 RB22（老款 Model Y）",
+   "version": "1.3-y-old",
+   "author": "DooperJ / old-Y 适配",
+   "description": "1:1 比例的 2026 红牛 RB22（维斯塔潘 #3）。灯光、转向和刹车与实车同步；开门时车轮向外拔出，开前后备箱时前后翼会动作，充电时显示充电线。 适配老款 Model Y：自车场景 Ego/Y/Model_Y_High.tscn，根脚本 Model_Y.gd。",
+   "changes": "按老款 Model Y 原厂包重定向自车场景与脚本（Ego/Y/Model_Y_High.tscn + Model_Y.gd）；模型本体沿用上游 F1 资源。",
    "requires": {
     "cars": [
-     "MODEL_3"
+     "MODEL_Y"
     ],
     "base_sha256": [
-     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
-     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
     ]
    },
    "root": "models/rb22/resources",
@@ -47,11 +46,6 @@
      "path": ".import/F1_Wheel_BC.png-533dd5ce850138076d7d44cefdf5ec34.s3tc.stex",
      "size": 699084,
      "sha256": "c5c1f1b34adb6be91f1272d4938a14e7bab97a621ed1136235e41efbf2525a4a"
-    },
-    {
-     "path": "Ego/3/Model_3.tscn",
-     "size": 49787,
-     "sha256": "53df597d294ba3292b34001a7f596f0ed7d6a6c088ade5dce9ab0fab579c6500"
     },
     {
      "path": "Ego/F1/F1_Brakes_F.tscn",
@@ -297,6 +291,11 @@
      "path": "Ego/F1/Textures/F1_Wheel_BC.png.import",
      "size": 726,
      "sha256": "f5c5477fb24d81d2633774394a8297c86297a69fee13201c8f7a4ab0a3ba31b4"
+    },
+    {
+     "path": "Ego/Y/Model_Y_High.tscn",
+     "size": 49790,
+     "sha256": "62ca8aefda215c82a35c194ea8c5627eb1de10a954c0a3c48947677d761b5df2"
     }
    ],
    "preview": {
@@ -701,7 +700,7 @@
      }
     ]
    },
-   "download_size": 7868990,
+   "download_size": 7869004,
    "needs": [
     "Ego/3/Chargeport.material",
     "Ego/3/Headlights_Projection.material",
@@ -716,24 +715,23 @@
     "mobile/scripts/DefrostFront.gd",
     "mobile/scripts/DefrostRear.gd",
     "mobile/scripts/Marker.gd",
-    "mobile/scripts/Vehicles/Model_3.gd",
+    "mobile/scripts/Vehicles/Model_Y.gd",
     "scripts/ChargePortLED.gd"
    ]
   },
   {
    "id": "sf26",
-   "name": "F1 SF-26",
-   "version": "1.1",
-   "author": "DooperJ",
-   "description": "1:1 比例的 2026 法拉利 SF-26（汉密尔顿 #44）。灯光、转向和刹车与实车同步；开门时车轮向外拔出，开前后备箱时前后翼会动作，充电时显示充电线。",
-   "changes": "不管车辆配置的是哪种轮毂，都显示 F1 车轮；灯光兼容 2025.45 固件。外观没有变化。",
+   "name": "F1 SF-26（老款 Model Y）",
+   "version": "1.1-y-old",
+   "author": "DooperJ / old-Y 适配",
+   "description": "1:1 比例的 2026 法拉利 SF-26（汉密尔顿 #44）。灯光、转向和刹车与实车同步；开门时车轮向外拔出，开前后备箱时前后翼会动作，充电时显示充电线。 适配老款 Model Y：自车场景 Ego/Y/Model_Y_High.tscn，根脚本 Model_Y.gd。",
+   "changes": "按老款 Model Y 原厂包重定向自车场景与脚本（Ego/Y/Model_Y_High.tscn + Model_Y.gd）；模型本体沿用上游 F1 资源。",
    "requires": {
     "cars": [
-     "MODEL_3"
+     "MODEL_Y"
     ],
     "base_sha256": [
-     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
-     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
     ]
    },
    "root": "models/sf26/resources",
@@ -766,11 +764,6 @@
      "path": ".import/F1_Wheel_BC.png-533dd5ce850138076d7d44cefdf5ec34.s3tc.stex",
      "size": 699084,
      "sha256": "806e7ca553e9bfdd057f2961ebded553c3fd8b0ddcf1d613c907489ef26eb2cb"
-    },
-    {
-     "path": "Ego/3/Model_3.tscn",
-     "size": 49787,
-     "sha256": "4dee9fb3b943c7971f4a94b49e138c0472c8e1bf3b66808b47eeddd09e50bac4"
     },
     {
      "path": "Ego/F1/F1_Brakes_F.tscn",
@@ -1016,6 +1009,11 @@
      "path": "Ego/F1/Textures/F1_Wheel_BC.png.import",
      "size": 726,
      "sha256": "f5c5477fb24d81d2633774394a8297c86297a69fee13201c8f7a4ab0a3ba31b4"
+    },
+    {
+     "path": "Ego/Y/Model_Y_High.tscn",
+     "size": 49790,
+     "sha256": "697469b0d5bcc0f1ec97373bece3b63145fa3d12f0fcdf3cb420739f124e91d6"
     }
    ],
    "preview": {
@@ -1420,7 +1418,7 @@
      }
     ]
    },
-   "download_size": 4664608,
+   "download_size": 4664621,
    "needs": [
     "Ego/3/Chargeport.material",
     "Ego/3/Headlights_Projection.material",
@@ -1435,7 +1433,7 @@
     "mobile/scripts/DefrostFront.gd",
     "mobile/scripts/DefrostRear.gd",
     "mobile/scripts/Marker.gd",
-    "mobile/scripts/Vehicles/Model_3.gd",
+    "mobile/scripts/Vehicles/Model_Y.gd",
     "scripts/ChargePortLED.gd"
    ]
   }
