@@ -2308,10 +2308,10 @@
   {
    "id": "terzo",
    "name": "Lamborghini Terzo Millennio（老款 Model Y）",
-   "version": "1.8-y-old",
+   "version": "1.9-y-old",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
    "description": "Lamborghini Terzo Millennio，源模型 by SDC PERFORMANCE (Sketchfab)，CC-BY-NC-4.0。老款 Model Y 适配：动态尾翼、后备箱、刹车灯、转向灯、倒车灯联动，车门保持关闭；材质按车机环境调暗。",
-   "changes": "v1.8：修复 TerzoVisual 中 Material.material 大小写引用，解决车机报缺少文件；尾翼、后备箱、转向灯、倒车灯、刹车灯联动保持，剪刀门保持关闭。",
+   "changes": "v1.9：再次压低材质金属度并提高最低粗糙度，修复上车发灰泛白；尾翼、后备箱、灯光联动保持，车门保持关闭。",
    "root": "models/terzo/resources",
    "pictures": "models/terzo/preview",
    "requires": {
@@ -2630,13 +2630,13 @@
     },
     {
      "path": "Ego/Terzo/reverse_off_Lumire_blanche.material",
-     "size": 1586,
-     "sha256": "6ab66780b3b410c2c39abbc2140223ddedd47df6ea2859d68fb961fc71076d12"
+     "size": 1628,
+     "sha256": "1a8fa791b32908ba535a285a13703fbcfbccb25d73aa40172bd9c54abf4899ad"
     },
     {
      "path": "Ego/Terzo/reverse_on_Lumire_blanche.material",
-     "size": 1766,
-     "sha256": "6c878fd1b60f922429cd0d111063c3b5057345485c75c8a4addba75bc3acb911"
+     "size": 1807,
+     "sha256": "38d44dcf925d579ba2562bcfe50edcf649ac102ba68508046b20a8a9d6d15ddb"
     },
     {
      "path": "Ego/Terzo/textures/Blanck_baseColor.jpeg.import",
@@ -2700,13 +2700,13 @@
     },
     {
      "path": "Ego/Terzo/turn_off_Lumire_Orange.material",
-     "size": 1597,
-     "sha256": "329a28433d47cb25cc6c554faf57d3b6dada014ae6ca6cd647cb30f1f9ec0b55"
+     "size": 1635,
+     "sha256": "e662f1c7c951ade13116cf68930caf5e3e13f3ba5d467821be2bc01b6e06d5bd"
     },
     {
      "path": "Ego/Terzo/turn_on_Lumire_Orange.material",
-     "size": 1777,
-     "sha256": "5df6aba7ff0ad847f5551235092454dd0974f6e4a61293658338ee3c0b26a4c7"
+     "size": 1814,
+     "sha256": "3b7e36c679dfcbd6360d3ca8f5b13891609d78598bcbf31edf285ecd346f5cfc"
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
@@ -3103,15 +3103,15 @@
      }
     ]
    },
-   "download_size": 7215676
+   "download_size": 7215754
   },
   {
    "id": "porsche",
    "name": "Porsche 911 GT3 RS（Custom，老款 Model Y）",
-   "version": "1.4-y-old",
+   "version": "1.5-y-old",
    "author": "TEJAZ_GTR / old-Y 适配",
-   "description": "Custom Porsche 911 GT3 RS，源模型 by TEJAZ_GTR (Sketchfab)，CC-BY-4.0。老款 Model Y 适配：动态轮毂、大灯、刹车灯联动；车身为保守减面以适配 Atom 车机，材质压低金属度防泛白。",
-   "changes": "v1.4：车身改用保守减面（约20.3万三角面）修复车机无法正常显示；保留源灯组/轮毂动态件与联动；材质压低金属度、提高最低粗糙度修复泛白。",
+   "description": "Custom Porsche 911 GT3 RS，源模型 by TEJAZ_GTR (Sketchfab)，CC-BY-4.0。老款 Model Y 适配：使用保守减面的完整源模型，保留原车贴图与颜色，材质压低金属度防泛白；当前轮毂、灯组随车体静态显示。",
+   "changes": "v1.5：恢复为可稳定显示的完整Porsche整车（约20.8万三角面，源模型轮毂/车灯随车体静态显示）；车机无法显示的问题优先处理，联动后续再以更轻的分件方式重做。",
    "root": "models/porsche/resources",
    "pictures": "models/porsche/preview",
    "requires": {
@@ -3174,34 +3174,9 @@
      "sha256": "f7fba716be456d82e928627e8a945e0aba67e2f153abd9d4fc91e93fcba4f44b"
     },
     {
-     "path": "Ego/Porsche/PorscheBrakeLights.scn",
-     "size": 728,
-     "sha256": "899bef61bebfb7833d09966cbd5440d6d622d5b3c461178694e00c5d782b5636"
-    },
-    {
-     "path": "Ego/Porsche/PorscheHeadlights.scn",
-     "size": 732,
-     "sha256": "4a6b7705f451907fec627edcaa9a2103ea6b81c3d8c11220d904678781ab7835"
-    },
-    {
-     "path": "Ego/Porsche/PorscheLightsSync.gd",
-     "size": 704,
-     "sha256": "1ad0118ef1f49dfd9daf6a1350aa0f05f9fd27e102c3e63757176c51c1707497"
-    },
-    {
      "path": "Ego/Porsche/PorscheVisual.scn",
-     "size": 3813449,
-     "sha256": "fd854cd30ff06102c5360c7aa53712cacf5869f5710af562f157acb9db9b1a52"
-    },
-    {
-     "path": "Ego/Porsche/PorscheWheelDynamic.gd",
-     "size": 329,
-     "sha256": "603ebc7b1588731b59870be962721afc6aaaa00b9e69460263bf5cf9153f2551"
-    },
-    {
-     "path": "Ego/Porsche/PorscheWheelDynamic.tscn",
-     "size": 21924810,
-     "sha256": "033b5a53e16c1c97c6227e575f8bab0a1e3c523885264ea89c4072673a3edb09"
+     "size": 4754116,
+     "sha256": "428a25849635575051f7397f760da3bff471f66770d23911f693e8949399765d"
     },
     {
      "path": "Ego/Porsche/Tire1Mtl_001.material",
@@ -3795,8 +3770,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 40251,
-     "sha256": "5db05216be8326317b0042916e7ee6495af8dc388e16345f96c188e079b92ec8"
+     "size": 39920,
+     "sha256": "406b85cac95382314a1a7e0c23ba7c150f302115023a356cead92160c71aa903"
     }
    ],
    "needs": [
@@ -4181,7 +4156,7 @@
     ],
     "shots": []
    },
-   "download_size": 29530771
+   "download_size": 26201716
   },
   {
    "id": "dallenbach",
