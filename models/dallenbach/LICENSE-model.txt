@@ -1,0 +1,11 @@
+Model Information:
+* title:	[Dirt 2] Dallenbach Special
+* source:	https://sketchfab.com/3d-models/dirt-2-dallenbach-special-c2182f2dba004d3a98233c2fba833584
+* author:	VuckyZ (https://sketchfab.com/VuckyZ123)
+
+Model License:
+* license type:	CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions must have the same license.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "[Dirt 2] Dallenbach Special" (https://sketchfab.com/3d-models/dirt-2-dallenbach-special-c2182f2dba004d3a98233c2fba833584) by VuckyZ (https://sketchfab.com/VuckyZ123) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)

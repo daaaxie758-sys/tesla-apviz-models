@@ -1440,10 +1440,10 @@
   {
    "id": "aston",
    "name": "Aston Martin Vantage GTE 2020（老款 Model Y）",
-   "version": "1.2-y-old",
+   "version": "1.7-y-old",
    "author": "Ddiaz Design / old-Y 适配",
    "description": "2020 Aston Martin Vantage GTE，模型 by Ddiaz Design (Sketchfab)，CC-BY-NC-SA-4.0。适配老款 Model Y（Ego/Y/Model_Y_High.tscn + Model_Y.gd）：外观与轮毂，无车门/尾翼独立动画。",
-   "changes": "v1.2：恢复内饰/窗内/安全带网格，修复车灯与内饰自发光材质，车身/车窗/轮毂材质保留原厂金属度与粗糙度；预览改为带阴影、天空反射、SSAO/SSR 的棚拍图。v1.1 的 tscn 轮毂修复包含在内。",
+   "changes": "v1.7：加入可拆灯组联动（大灯、刹车灯、转向灯）；源灯组网格常显并按老 Y 灯光节点切换点亮/熄灭材质，源材质颜色保持。",
    "root": "models/aston/resources",
    "pictures": "models/aston/preview",
    "requires": {
@@ -1456,14 +1456,44 @@
    },
    "files": [
     {
+     "path": "Ego/Aston/AstonBrakeLights.scn",
+     "size": 27328,
+     "sha256": "e2bf9a09a1fa5ad566ec55f822f523cf79ec8f0847b887b3559bb9017a8f77e6"
+    },
+    {
+     "path": "Ego/Aston/AstonHeadlights.scn",
+     "size": 357574,
+     "sha256": "abd1e03fee20de426ee9869862a3d69dc38f7c594d1779bf36dd4aa4609dd1e0"
+    },
+    {
+     "path": "Ego/Aston/AstonLightsSync.gd",
+     "size": 837,
+     "sha256": "01afaa6695839f40aa0abc35f2c613427d6278f1c4a98f4294f0dc3a0a5585cb"
+    },
+    {
+     "path": "Ego/Aston/AstonTurnSignals.scn",
+     "size": 7033,
+     "sha256": "2b8c18137d1c2e561db072ed46425c1618bf0fc79ddda8a1ca177585e6124fe0"
+    },
+    {
      "path": "Ego/Aston/AstonVisual.scn",
-     "size": 6144289,
-     "sha256": "494c5117291ad4395af9e7e18acd29f25e09bf3acdbc4ac45cff65550e4a2b65"
+     "size": 5755888,
+     "sha256": "a2cc1c913338501b8252de843554e9462171a3cb9875946e995d533709496c80"
     },
     {
      "path": "Ego/Aston/AstonWheel.tscn",
      "size": 608,
      "sha256": "d40cf34ec3d853d06058017c12ff0d35fe22a43b5478996c12d7bca07cc2c604"
+    },
+    {
+     "path": "Ego/Aston/AstonWheelDynamic.gd",
+     "size": 329,
+     "sha256": "603ebc7b1588731b59870be962721afc6aaaa00b9e69460263bf5cf9153f2551"
+    },
+    {
+     "path": "Ego/Aston/AstonWheelDynamic.tscn",
+     "size": 2291689,
+     "sha256": "c1971eed472c0499506e9fc80771d6fb49296a9ff192358dcc554734b6ff267e"
     },
     {
      "path": "Ego/Aston/Empty.tres",
@@ -1474,6 +1504,11 @@
      "path": "Ego/Aston/EmptyBrake.tscn",
      "size": 61,
      "sha256": "1a856a9578674b1d546d061d933857a723599dc071f1e67d15d46b6323a00bc6"
+    },
+    {
+     "path": "Ego/Aston/EmptyWheel.tscn",
+     "size": 357,
+     "sha256": "7e80442b6ca3bdcd1566da1d5ae03978bd73da9f76ac23127e821ad0ab1d2d5a"
     },
     {
      "path": "Ego/Aston/GTEAstonMartin_VantageGTE_2020BadgeA_Material1.material",
@@ -1517,13 +1552,13 @@
     },
     {
      "path": "Ego/Aston/GTEAstonMartin_VantageGTE_2020InteriorA_Material1.material",
-     "size": 2285,
-     "sha256": "62d1a4335617d9b879d290fa380a5431423670633c140725124b3405cdaaf782"
+     "size": 2297,
+     "sha256": "c1d6bc6bbbc284375e792fbf1df607f39ed557f8e4df8b520e0c985c7834d37f"
     },
     {
      "path": "Ego/Aston/GTEAstonMartin_VantageGTE_2020LightA_Material1.material",
      "size": 2083,
-     "sha256": "4b3f087d164b6a2386c4c4209e1cafffce4c69189dea751b98cb307b6ae97750"
+     "sha256": "37a99a6a0950fb59d376134a9e3b2d4daec486bb515c7e498a952afd6a7854b5"
     },
     {
      "path": "Ego/Aston/GTEAstonMartin_VantageGTE_2020PaintA_Material1.material",
@@ -1581,9 +1616,39 @@
      "sha256": "d539cebf5138b05e32d727e875999a625d6e6548dad0f8880df53ab1e6d848b3"
     },
     {
+     "path": "Ego/Aston/brake_off_red_glass.material",
+     "size": 1617,
+     "sha256": "b2c8bbb3e351e17cd37a584944bb2966d52605f1d66638b5b98bdfef32888c5b"
+    },
+    {
+     "path": "Ego/Aston/brake_on_red_glass.material",
+     "size": 1797,
+     "sha256": "d544cfbe4b44608e5a33ad9e31a32ac03936479bb9bf89fdfbea8afea74addbb"
+    },
+    {
      "path": "Ego/Aston/emissAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1.material",
      "size": 1855,
      "sha256": "bb4af939b484e6d846f2031c499108835583d29e55bfef80eb255ce5ca9fc510"
+    },
+    {
+     "path": "Ego/Aston/headlight_off_GTEAstonMartin_VantageGTE_2020LightA_Material1.material",
+     "size": 1736,
+     "sha256": "b0af6aaeec8a7555bc3c9f60ebee2cfc8dc373a22a9022a889ea17f49364b9ae"
+    },
+    {
+     "path": "Ego/Aston/headlight_off_Light_Glass.material",
+     "size": 1619,
+     "sha256": "eacac75a6d9c775d9989d1c0b2db3e935ac9e7c5f5dedf4b0984d8e26aeb38fc"
+    },
+    {
+     "path": "Ego/Aston/headlight_on_GTEAstonMartin_VantageGTE_2020LightA_Material1.material",
+     "size": 2021,
+     "sha256": "5d6bd51d874ba40b53faa9d0ab97cbe7511c75ea5bb19adf6e7108928f4ffed1"
+    },
+    {
+     "path": "Ego/Aston/headlight_on_Light_Glass.material",
+     "size": 1799,
+     "sha256": "eca1dc1cd41ba17b5cf65e5de6e5716e7763e100953af34d927db6175deac942"
     },
     {
      "path": "Ego/Aston/red_glass.material",
@@ -1593,257 +1658,267 @@
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_baseColor.png.import",
      "size": 847,
-     "sha256": "846d5da880c6121c63001281e1500549ca482a6875b7fe5930c4f77f36659c42"
+     "sha256": "76382f2aa50cbc0f2c979e89384c1d28a5344aee57232153861a6a9eba4a4bde"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_normal.png.import",
      "size": 838,
-     "sha256": "8e3d42cb3695042dc1c55ad9a563904abce62f84d1a6e65b3093abe284858663"
+     "sha256": "fd88844ca947b4451265b6c8392576001ce4f24ff0610dbcc316277aa9021822"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png.import",
      "size": 874,
-     "sha256": "44c445661b524fbabd3eb1e6f5e06e83f476657b0ccecfb7c9b294c0313f464d"
+     "sha256": "76e11ab5009b7ae4a0c2a1fb5667740c24f824fcdf0978e8a7b0b312a5d567d5"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_normal.png.import",
      "size": 865,
-     "sha256": "34c310a223029ba0bfc44c1a002d6310d8d70e8a2aca5506c0f55e1535578870"
+     "sha256": "bce69ed9a4da2179e92cc7a702f70d984e0243d1dcab96ddd3c456ae4b3604a2"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Coloured_Material1_baseColor.png.import",
      "size": 853,
-     "sha256": "5d1e7bc3a909e78bb761b98085fba58bcd55ce20a3eb61dc3254dd41e946b02b"
+     "sha256": "c615d5dda4e3a123e4d85804c28741f8397ec0ad195edaca9f391505de4d3fbe"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_baseColor.png.import",
      "size": 853,
-     "sha256": "cc87f04c60378042b2ca88cae399ed99861b57afc78924c0cd64f4427b67e3fc"
+     "sha256": "42a0fc729173605a3929e73f12bb6e36c87cde395fbf1bcd32a967f907056fa0"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_normal.png.import",
      "size": 844,
-     "sha256": "57cd9ded8fb688128b792547369ccd3f4d04d666fb58eb9ede204992c3922d1c"
+     "sha256": "1ba9dd7e3955cd1c1f8b8c0c97893d36748c6d77be3663773119cc2fbd404a6f"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_baseColor.png.import",
      "size": 853,
-     "sha256": "3c09f21f77a5b1b61cf58362338cff88e168d91e95ebb08cf0f1ca90fc4ca749"
+     "sha256": "47ecb7bdfd7af1eab5a811b5493f4038aecda2102d2b8d461c216c6cc7d6c1fe"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_normal.png.import",
      "size": 844,
-     "sha256": "97f2807dd11b4880ac7e2fdc9279d62c46c8cc424dc44c669d7d5b8bcbf287d6"
+     "sha256": "16724a862aee287322d9c41fde29191c1dd8223a9bc465261fb5b67fe3df48d3"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_baseColor.png.import",
      "size": 853,
-     "sha256": "e66cde201abc6f7e546ad1639d9739e103671218295eb6494bcdb22d8eabb955"
+     "sha256": "2a9450686eaf4e9af4f3043e5f29b8d3565d5d72c711a0e3a1e0e45b5443a7ab"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_normal.png.import",
      "size": 844,
-     "sha256": "16df2af333230147e2866597d4f4989423ce6e98539f9832431bba8123a4aca9"
+     "sha256": "22e49051f9938453a26f11bf992b476bc77906e5aa34fc0e1bbc83080c72e096"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_baseColor.png.import",
      "size": 853,
-     "sha256": "bae9333616262d0cf327e7751f0b2127a2f7f622399e9efda83a2be1d90eb76d"
+     "sha256": "a5e219ca8f5eb72313e9bfab99bad34bff7e9e94a239a658053738bc6c58d978"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_normal.png.import",
      "size": 844,
-     "sha256": "0b1f7ff9d367dc3d0e9eeb22dc6152e820942149025c18720578265af34e531b"
+     "sha256": "d5866a5413d98833816b5f3cb1a0144d40f2cf2720f69877303e9a09bc075a4d"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_baseColor.png.import",
      "size": 856,
-     "sha256": "fdff7803ec0e5acc5861698181c6452782313ad1dcc651d092f251691dcdb668"
+     "sha256": "6d3c781487b03b8964197f0366d7b087d80ea23786d9f116a5f150b66ce171b2"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_emissive.png.import",
      "size": 853,
-     "sha256": "4a05f9a6d1a09e588ef228cb3f13e55503d8c20865c5489826f1069cd62fcb77"
+     "sha256": "124f3e554ca07ba78edb63b212d148ec2b85a4791e10ddbec27f3506e915e952"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_normal.png.import",
      "size": 847,
-     "sha256": "a7c6741a06888f2350a803f74f547bfb0de3b816aee72a9281d570745045342d"
+     "sha256": "2ee77df379e84cd5ae53d695f0ee993329fcb2d91be962fd04655b4a0f4a520c"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020LightA_Material1_baseColor.png.import",
      "size": 847,
-     "sha256": "3ffc1c6d347ccaa8a9d10ed4bbf9073faf7104a54e9f98c2bbc709cd7c487b46"
+     "sha256": "82ef7410c57704ba55d96cca3eb134ede1957983484ae25299b6d6ec6de4dcce"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020LightA_Material1_emissive.png.import",
      "size": 844,
-     "sha256": "2bfd329d2d69dfe1f294e69fb0b65b6718350769a20c7aeb42dc9f2e1c34fbad"
+     "sha256": "f4244ecb63b515135d689c8e1ae43dc9c2d9a4cc85680d02a12db01f21f0bbab"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020PaintA_Material1_baseColor.png.import",
      "size": 847,
-     "sha256": "6977f6a3644b4377ff0196d61972360bae0ff02a6a0423a61c684c5f4196c735"
+     "sha256": "3dcbf6ede6d28eb0cbdff8464d84d32a2954055468a545c50288cd4e0a7fe4f2"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020TexturedA_Material1_baseColor.png.import",
      "size": 856,
-     "sha256": "8cb184c29b9b743097b94b1ef9559173951250cac27a5ee6e21ac8dffe4e8fd9"
+     "sha256": "dcc34f21cccbfa1b37f6bc9e4bb1a1f8fe83ec2a5b4832938cbbe691bf5bebae"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020_CallipersCalliperA_Zone_Material1_baseColor.png.import",
      "size": 901,
-     "sha256": "2529fb9d84665d4584a0b37c6b5bacf85c54ed46bbe177e0dbbc517f3881307e"
+     "sha256": "60ca19cda8adc8cb6085a7433120af76ff771657a81a3e033b0ff7d1ee00987f"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020_CallipersCalliperBadgeA_Material1_baseColor.png.import",
      "size": 901,
-     "sha256": "13488a1355f6462d964eff72b2e9728bff48d0e98a3ac8bf1b950bf5f2423275"
+     "sha256": "08264bc007a99d326ba219c95ba96548440950213b943612456c3acd0c9188b4"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_baseColor.png.import",
      "size": 892,
-     "sha256": "d34fe470ce564fddae559ce670494be2b4f775498254b60fc86b12148ec76bfc"
+     "sha256": "12c88ca03120992e10374fbf5fb00acb3bf3281898c52dd5b7cc0d1c0a4216fb"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_normal.png.import",
      "size": 883,
-     "sha256": "ec2d9dba2ed250cc2556ad6d59a5e8d62272859ca95881ff496b4a4417c63947"
+     "sha256": "b6994a3084d40774f968728ad8917e48d6d2abc518ebb20a3cfbd42d1d06ea91"
     },
     {
      "path": "Ego/Aston/textures/emissAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png.import",
      "size": 880,
-     "sha256": "5b2462bcfd4c9ac2878f10a9e9f0978baa802d171054d138227b0d0ae6aba10e"
+     "sha256": "a34a2fae44ef3e5e8f52c853f92a6514e6af231107692edc1e50d883c59922b6"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_baseColor.png-8566e0c3307340083af35f2678986ffb.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_baseColor.png-031d538a2ce8263123b33fe30a88e6fe.stex",
      "size": 135707,
      "sha256": "8e1b929f736e49e9757c0ccf5265fdec24877396abc879f8b10631e256197fd3"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_normal.png-1a0f08de4d589ecfcbf8793749a645e5.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_normal.png-054d293665b334a614ae92bda1063010.stex",
      "size": 43496,
      "sha256": "5d770c9cd854e735de13197b264dc5f3c25438916624d0e9278723e6538fc40b"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png-e71f9268e1edee2eaafb062a20760467.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png-cb484cf2a4bf814c34572875d1f1fdfc.stex",
      "size": 1158,
      "sha256": "f3a3db3a7a9f116ee273c94a6b2642b1688c80f6b07299af43231ed458d96760"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_normal.png-994aefac3b43cc43b30c22f800491ab8.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_normal.png-09fc261ba97874c4255cb5bdf3660e8b.stex",
      "size": 16287,
      "sha256": "f50969f5b7f8257f4bac837297afa43c3ea1bca52344b95aea9966ad60bc3452"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Coloured_Material1_baseColor.png-4120776c2c4d68005b277da273d0ad71.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Coloured_Material1_baseColor.png-3aab2182da8351ce588208d00d2b4a09.stex",
      "size": 4032,
      "sha256": "c55cfd5b925617690d53963d6a7632eacb302fbb26ebb35e536f89a064286a18"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_baseColor.png-e2d17bdee43d06df19b61698c2103d6b.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_baseColor.png-a9d6f9afedad187e36abc4124f05530d.stex",
      "size": 4344,
      "sha256": "764106c11e8631ee8b3619abcd745c6c8a7ea17075bb698913b6e14f9f376667"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_normal.png-f5c019bfcce369a41a2284859c86fe69.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_normal.png-7b9adc7c9f292629deb23f8f98eee640.stex",
      "size": 3825,
      "sha256": "6c0ff75923c033a9ba23e4466eebbb4a709a979ecf18ec135f6461a64c14bf9a"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_baseColor.png-1e0814ddf2cc99246ce9b86cd524fbbc.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_baseColor.png-1bfc7f0ebc9f742728cda5532d065aa0.stex",
      "size": 963,
      "sha256": "5e238111455d975b432d711433b9e13a5607200b01819163a4e4831631e60f00"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_normal.png-abb6faf59f507bcce3af943055718630.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_normal.png-9d7836939759a6576bc54bbcb0a1be5b.stex",
      "size": 3320,
      "sha256": "f627e91285799f823aadbc786ee355781cfd37a037c07075bac263747d8bfadc"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_baseColor.png-c11460a302505e669b4f3c5d37a5d2f8.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_baseColor.png-bf15d55c77f929798409497bb1486c63.stex",
      "size": 1216,
      "sha256": "681659f5a58a34eaf604e4d35259da405e71a0e23864f268d085aa390e492f50"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_normal.png-4ca44012bc922e52c5576620b53c88db.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_normal.png-96addf17e07fc28ae744b1fdd9589aee.stex",
      "size": 2407,
      "sha256": "1f6187cfb700ab7e0de86bf3e3e249b1f869edd714496575530b009b97ebcff4"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_baseColor.png-ba39c50c53ecc65e6ad8b8cbafd6a6f4.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_baseColor.png-66dc923eff0012d79cbb1094701ff6e9.stex",
      "size": 1906,
      "sha256": "afa4864c15bc39729bd9991cb47001ad66ec88bad29c70eaf95353d873c31504"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_normal.png-5abaa77b9ec62e32deca441360f77b46.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_normal.png-94fc1bb25cc1997b7c59fb5e6682509b.stex",
      "size": 5705,
      "sha256": "bfa727fe76392ca11ad4aaff4c9fd5caaa9f1da451c19c55c0035310790b22f1"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_baseColor.png-8a4ecec9c55f83bf5ab59af79936bd6b.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_baseColor.png-19ea4179d86f6c902f0153bfe45f97eb.stex",
      "size": 155239,
      "sha256": "b15106a007639a0de6897495f8ea7498f372955382bd8b3130770e337dace0f5"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_emissive.png-3985502540b4a97a1072efd4249addb2.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_emissive.png-ab569ab5c06b94d92d5f3e2af076eb68.stex",
      "size": 165010,
      "sha256": "affd906659759ba7aac9111d330218cd76e5a8d4e244bc078b15fd71b8450d63"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_normal.png-ba39a7d7cf5c73d470d93d598e33ed3e.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_normal.png-7af0deb9957c2f8e47852775a8057987.stex",
      "size": 57190,
      "sha256": "300fe765636cf860db3ba9b4010c6c42d387bd526c77f38fdc606f3d5dd85852"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020LightA_Material1_baseColor.png-61a1e317b109b8dcf67de855c5b93810.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020LightA_Material1_baseColor.png-037c7b7193eb9aa3ca56cc745ccd6ecb.stex",
      "size": 202560,
      "sha256": "3f4106239c4701eccf88ee265bcab3d21bd95879d6e2b79629f07580914cdeb6"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020LightA_Material1_emissive.png-f8a290bc490ecf2519d31bd2ed3e9495.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020LightA_Material1_emissive.png-71157153f4cac492e87387f144758784.stex",
      "size": 43239,
      "sha256": "766570025ff430936dd9f16409db747d18f13b0b6bb88ef54036a60de3855094"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020PaintA_Material1_baseColor.png-09d5ed5d78efa9913088c1c8967e70fa.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020PaintA_Material1_baseColor.png-5be6746a6a97f481729d25bcd530fac5.stex",
      "size": 538218,
      "sha256": "d86bcacb2e17c61a5d364c6539db32d1812d45fe69105dc0740e9d8cb1114538"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020TexturedA_Material1_baseColor.png-12168ef4ef71052f05027c03775c9158.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020TexturedA_Material1_baseColor.png-a82c347ec29a19d7f88291f8ede77227.stex",
      "size": 100746,
      "sha256": "6ac764eca062b394234c237ff6c7e18f6f2dcdedcb915f950bfb10f952a0d7b0"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_CallipersCalliperA_Zone_Material1_baseColor.png-df3d9e2a1f15031f8738a63e7f28472b.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_CallipersCalliperA_Zone_Material1_baseColor.png-373e95f863509fffe30d72cffa9852ef.stex",
      "size": 168,
      "sha256": "73b2623820f4c6d82a3510a67fe40924218fce8872b8d19b88998a4cebd587ca"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_CallipersCalliperBadgeA_Material1_baseColor.png-1d44afab0d258ea37dacb3bb6d106411.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_CallipersCalliperBadgeA_Material1_baseColor.png-6ce87700193196cb0a2efa5b5695cbd3.stex",
      "size": 5968,
      "sha256": "d42493dfc68bc4714927cdf4ec728f739506a0b75ac49ffe615ca90ae7785aea"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_baseColor.png-4b3084906c2b6a893112bd856875653f.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_baseColor.png-20b11415f0a7efa2209636e2ae53eca4.stex",
      "size": 75222,
      "sha256": "eae46572f65a43e84d24fcc306f9d35935e96a5d021b1bfeb41c7c9eecc1a153"
     },
     {
-     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_normal.png-98e7836a913b395e415a0db6cb100f9d.stex",
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_normal.png-6e6ccf214dc51971500d7219c30d5509.stex",
      "size": 17535,
      "sha256": "cd40b3e422b31955bf1974362f769c06d0a172dda554bdfb96770be538ca3540"
     },
     {
-     "path": "Ego/Aston/textures/stex/emissAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png-af2b7b0725d20ccb1fc96d052f312676.stex",
+     "path": "Ego/Aston/textures/stex/emissAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png-8c1eecce0a11c6e878fa709e35b4ac48.stex",
      "size": 96192,
      "sha256": "65def79aaa1a42ce97b95d17ed485ae59ae0c2123406dc806d9c360edaafb5e8"
     },
     {
+     "path": "Ego/Aston/turn_off_Yellow_Glass.material",
+     "size": 1620,
+     "sha256": "462120558f8fdd3e988ec4c98e96bc11ad666e4c3e2b8352d097432e6332f480"
+    },
+    {
+     "path": "Ego/Aston/turn_on_Yellow_Glass.material",
+     "size": 1800,
+     "sha256": "7efbe314fb4de7206a1fe5ad51488b1af1751c516bfd0b73a376df9b1b27f788"
+    },
+    {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 44470,
-     "sha256": "7b556bf62d6d96ba59c2bdc0bf5c1d249e564fc3f21cd85670305a55966566cb"
+     "size": 44967,
+     "sha256": "5a9aed58f34d1c6fd7012250fbbe6b3d33b8b1e3a2f335a4f5099ea60b9a6ad1"
     }
    ],
    "needs": [
@@ -1867,21 +1942,376 @@
     "spin": [
      {
       "path": "models/aston/preview/spin_00.jpg",
-      "size": 156609,
-      "sha256": "b926a822effa5dee0f52d3939d0ca00b3e39d41de87243ead76d79f829b7d873"
+      "size": 71185,
+      "sha256": "692127472e929acd1bc8c1b9a438a042a7f595998fd205054d0883020cc7318f"
+     },
+     {
+      "path": "models/aston/preview/spin_01.jpg",
+      "size": 72471,
+      "sha256": "54b728d12f3e4ac7c0048537940476b259302d6347e89a9909ab7fbe63ef738a"
+     },
+     {
+      "path": "models/aston/preview/spin_02.jpg",
+      "size": 73471,
+      "sha256": "68017ec3505dcc3c8d06872daa8912da52ba5ea9784dedb4657c8af247320707"
+     },
+     {
+      "path": "models/aston/preview/spin_03.jpg",
+      "size": 74111,
+      "sha256": "b07c5d3f5c8445334ae225a14b7f17f0abb6f1260f6b727d96805e194d204b83"
+     },
+     {
+      "path": "models/aston/preview/spin_04.jpg",
+      "size": 74927,
+      "sha256": "02cf4018516ad47be7b220286a1137991c0565947ac9479a65062ee6c0a5ebc8"
+     },
+     {
+      "path": "models/aston/preview/spin_05.jpg",
+      "size": 75307,
+      "sha256": "859f14a49d0cdf89c494c961ffd54bc6fc1d11e3a337b199ef7e30f0f999d724"
+     },
+     {
+      "path": "models/aston/preview/spin_06.jpg",
+      "size": 74603,
+      "sha256": "290900953a4bbb7cb32cb38600e28c2b042ac7a2bd865f998cd68617dc111906"
+     },
+     {
+      "path": "models/aston/preview/spin_07.jpg",
+      "size": 73962,
+      "sha256": "d57c47b965b6c981db8dcd8ce7c7f86ffcd5ce391203f731828111819f0d1193"
+     },
+     {
+      "path": "models/aston/preview/spin_08.jpg",
+      "size": 73663,
+      "sha256": "d8743602df767056b9eed6e8862ccd1b6039b68da92fb0ffb84f96bdfb938a99"
+     },
+     {
+      "path": "models/aston/preview/spin_09.jpg",
+      "size": 73356,
+      "sha256": "06fbca8d93960e3f8a5c1ac213f00bb8766b558aeaee8b91215f76bb258dcc31"
+     },
+     {
+      "path": "models/aston/preview/spin_10.jpg",
+      "size": 73344,
+      "sha256": "393372d9b40b3d175bfb65dcfc25b727f4a6cc6d0bba5788a497be268f87bb88"
+     },
+     {
+      "path": "models/aston/preview/spin_11.jpg",
+      "size": 73648,
+      "sha256": "7882376caf7358e79ffe1e6fa67293288fe6dbd54a0d063abc8ca48857d70fa6"
+     },
+     {
+      "path": "models/aston/preview/spin_12.jpg",
+      "size": 73486,
+      "sha256": "564741eb31e67f1effd7a8b6f774004e28e5bcbbb5609173662af7adf907e507"
+     },
+     {
+      "path": "models/aston/preview/spin_13.jpg",
+      "size": 73188,
+      "sha256": "af03c7db32edf0b485ed7c9da59cc88f1a125b591f74ac9aca528e5360a2ce17"
+     },
+     {
+      "path": "models/aston/preview/spin_14.jpg",
+      "size": 73104,
+      "sha256": "f37e740c785ca824d4980d20b9a96f3daedcd13f8e4055c747547a42aafe79ee"
+     },
+     {
+      "path": "models/aston/preview/spin_15.jpg",
+      "size": 72388,
+      "sha256": "49b247b831f8a4f4e717cc134b2353b880f47a9fd914282e26412b6390382699"
+     },
+     {
+      "path": "models/aston/preview/spin_16.jpg",
+      "size": 71412,
+      "sha256": "325956df3603977b2ee8b02af3616b467befd540ee8c101fd456491b7b4f1ab9"
+     },
+     {
+      "path": "models/aston/preview/spin_17.jpg",
+      "size": 70744,
+      "sha256": "991f8ed7ea67fd278000737acb4d344d4f6f08fadc3b4182f80ff9cc511c4a5a"
+     },
+     {
+      "path": "models/aston/preview/spin_18.jpg",
+      "size": 70117,
+      "sha256": "ffefa103e60f621835246205830243ee268a18ea3fc479e4e8195ce32f3263ec"
+     },
+     {
+      "path": "models/aston/preview/spin_19.jpg",
+      "size": 68683,
+      "sha256": "a95fe028449705bd5dc8aa0a456b2f8f69c20d4f935982d2bbc2a7b42b6ebd54"
+     },
+     {
+      "path": "models/aston/preview/spin_20.jpg",
+      "size": 67594,
+      "sha256": "7bb97a10dc32cfba72ec6c9a3a1cf202e9c4b16ba21059e824a1a04a953bf68a"
+     },
+     {
+      "path": "models/aston/preview/spin_21.jpg",
+      "size": 65967,
+      "sha256": "eb05682a1eb610bf50f75f99f842b9b49df722ab2394c4706222cfae8d6d6292"
+     },
+     {
+      "path": "models/aston/preview/spin_22.jpg",
+      "size": 63531,
+      "sha256": "ee6fe0512a55885d6249c85a61bd601ad2712889d52f12f9a6ba1efa5858ffa9"
+     },
+     {
+      "path": "models/aston/preview/spin_23.jpg",
+      "size": 61144,
+      "sha256": "eeb5867db00ff8b42922b916f016201b27aab6e4390c692233052b4cfd5e23ca"
+     },
+     {
+      "path": "models/aston/preview/spin_24.jpg",
+      "size": 58295,
+      "sha256": "27eec7065917214ac3bfaeb67e1f60bc8cdff86e15a6e1f02bfc019b38476682"
+     },
+     {
+      "path": "models/aston/preview/spin_25.jpg",
+      "size": 55588,
+      "sha256": "415d37d44e608ba0cb68a47a7248f47b0078d18b93efa452a38c67a701723da8"
+     },
+     {
+      "path": "models/aston/preview/spin_26.jpg",
+      "size": 53757,
+      "sha256": "0d0345836001bbb1083111fdca17bcec9ae1a7f2c12eba7c4d91493ac86e3fbf"
+     },
+     {
+      "path": "models/aston/preview/spin_27.jpg",
+      "size": 53411,
+      "sha256": "cdf099c652da99cf7e62c0c5a3c70e13892d496466630d0c64d4ea51d217ec06"
+     },
+     {
+      "path": "models/aston/preview/spin_28.jpg",
+      "size": 53757,
+      "sha256": "f51f38432e3ff087b989bb5e63d4bac016f6209307562f6a775413033c6f61a0"
+     },
+     {
+      "path": "models/aston/preview/spin_29.jpg",
+      "size": 55027,
+      "sha256": "f5c6e45f9e1bbbb11bac3c251296a5993fd136314917d47dce4407c783201a36"
+     },
+     {
+      "path": "models/aston/preview/spin_30.jpg",
+      "size": 58277,
+      "sha256": "483fd60a412fde9779b40b8bfd5f9d9b844d65c4cf5df26226ae3303f8eb2f7d"
+     },
+     {
+      "path": "models/aston/preview/spin_31.jpg",
+      "size": 60979,
+      "sha256": "1a15fe33dc6da6b04188a9f542a16f21d1e50757f8ccbe291324eb9a2126aebe"
+     },
+     {
+      "path": "models/aston/preview/spin_32.jpg",
+      "size": 63344,
+      "sha256": "5e8157e26fe2f1c8583ef0783994003a331ac241621276530b09ab1fac50f930"
+     },
+     {
+      "path": "models/aston/preview/spin_33.jpg",
+      "size": 65691,
+      "sha256": "51b72ae532979ce5f9fe9d37c0f1d0fd9cf84f5292e3265b951841096923c1d9"
+     },
+     {
+      "path": "models/aston/preview/spin_34.jpg",
+      "size": 67499,
+      "sha256": "a1f4380035713eda5c6876980dbcbbbe2664c515bf48701fd16b84e620d3a2e0"
+     },
+     {
+      "path": "models/aston/preview/spin_35.jpg",
+      "size": 68713,
+      "sha256": "aa3655b773e169106640e89587cca9e0b5f09fd3e985b012b501dd9efb052e56"
+     },
+     {
+      "path": "models/aston/preview/spin_36.jpg",
+      "size": 69645,
+      "sha256": "d5d293c6a569466ffa708f7f759c49eec255a7da009d334360487b563d46c847"
+     },
+     {
+      "path": "models/aston/preview/spin_37.jpg",
+      "size": 69697,
+      "sha256": "63e52c98109c5964f6c22f991379e4b98c8a797094afa3736d14742a134b602c"
+     },
+     {
+      "path": "models/aston/preview/spin_38.jpg",
+      "size": 69665,
+      "sha256": "710a543867d9721d4f03f3710ab5afde18f9c81d22280b68f2b4bf8f3ca9239b"
+     },
+     {
+      "path": "models/aston/preview/spin_39.jpg",
+      "size": 70053,
+      "sha256": "dfde8852788425394eebc4ce15303e0ff4784871c0ab0f897a1a7f3a33d97960"
+     },
+     {
+      "path": "models/aston/preview/spin_40.jpg",
+      "size": 70815,
+      "sha256": "f47e10d6e5d8fe2c8358ac12980d2c97f7abf9c5cdf7338dfba682fb2b452fa9"
+     },
+     {
+      "path": "models/aston/preview/spin_41.jpg",
+      "size": 70496,
+      "sha256": "846330609cc12b1e9b0877fcfc6fab17b9f905ca4746bfc1c44599d6ef7ce2c0"
+     },
+     {
+      "path": "models/aston/preview/spin_42.jpg",
+      "size": 71592,
+      "sha256": "72096fc8fca40f1446c0e33674b9eef9352cf57ee4403e718b9063759e18944e"
+     },
+     {
+      "path": "models/aston/preview/spin_43.jpg",
+      "size": 71565,
+      "sha256": "d3c65db47fba2f983d48610146563889881766359f3bd058ebafd6f1efd78bc5"
+     },
+     {
+      "path": "models/aston/preview/spin_44.jpg",
+      "size": 71666,
+      "sha256": "6bfdc2eeef865b10be5132a64189a40ff0881f1e157710e8a26f89821d7fd073"
+     },
+     {
+      "path": "models/aston/preview/spin_45.jpg",
+      "size": 71618,
+      "sha256": "1b1ed4fd8fe0791a4b0a4a881c31ff06aa086f759be1986b2c0f8eb446363262"
+     },
+     {
+      "path": "models/aston/preview/spin_46.jpg",
+      "size": 72132,
+      "sha256": "3adb7be4a561f7c7eb38c7143c5de5a3a849fbd2fb119b8c6de49174eb1a56c0"
+     },
+     {
+      "path": "models/aston/preview/spin_47.jpg",
+      "size": 72461,
+      "sha256": "c098140f238ecdc41d771729fb9ce28f0185b57e9939e36b56ce4d7ef1d664ec"
+     },
+     {
+      "path": "models/aston/preview/spin_48.jpg",
+      "size": 72643,
+      "sha256": "857802f9d3ad64663ef7add0220b530fc4e76d12487c426a9b20a691f61bfd15"
+     },
+     {
+      "path": "models/aston/preview/spin_49.jpg",
+      "size": 72750,
+      "sha256": "8940f5aaf7f063aacb9e6fbf9791d48afb4b79bf2a224eb4aaa8ca27f0d99cfc"
+     },
+     {
+      "path": "models/aston/preview/spin_50.jpg",
+      "size": 72755,
+      "sha256": "e5fcf2915a73adfbc72b40ffbb253b89ea72e12a78c4a406caf64bbde99d3435"
+     },
+     {
+      "path": "models/aston/preview/spin_51.jpg",
+      "size": 72565,
+      "sha256": "def59a1debb5deb2f8bd28b1c99be097b1fc9c117bd76ae3c85daf341a2b48a2"
+     },
+     {
+      "path": "models/aston/preview/spin_52.jpg",
+      "size": 72747,
+      "sha256": "86852d9bf9914d742d8866e1c154e6bd66719daee6fda8e032d6dd28a2d2003d"
+     },
+     {
+      "path": "models/aston/preview/spin_53.jpg",
+      "size": 72024,
+      "sha256": "830f01dd8bb2d1548e721048ba5db26b2339319f9fddbb75005e89acd7ce1fd1"
+     },
+     {
+      "path": "models/aston/preview/spin_54.jpg",
+      "size": 71057,
+      "sha256": "eb3e56029ea0b4eff61c40faf047d48e4f738e056a157706b04232742db601b2"
+     },
+     {
+      "path": "models/aston/preview/spin_55.jpg",
+      "size": 69810,
+      "sha256": "560ba1ff675b7ab88468b846fce5632823b9ce1a5fb241852baabc42e57de7b5"
+     },
+     {
+      "path": "models/aston/preview/spin_56.jpg",
+      "size": 68775,
+      "sha256": "9ab1e4fc6dcdfc5c312687933ba49f5ead61e6aad9952f693233d8e876880056"
+     },
+     {
+      "path": "models/aston/preview/spin_57.jpg",
+      "size": 66618,
+      "sha256": "e15923a39d23aaa2d3d5362d5a8580f9b9dfc18190cc24a49baa185dd1896150"
+     },
+     {
+      "path": "models/aston/preview/spin_58.jpg",
+      "size": 64638,
+      "sha256": "8eb529df401e92b95c0d5da818ebc641010eaad2cf79bbe842b379844d6b62f2"
+     },
+     {
+      "path": "models/aston/preview/spin_59.jpg",
+      "size": 62471,
+      "sha256": "ba083f00063a4ef78748a0487a7d2d5dcdb46ef7f3d0fc09a02f6c14104ed81f"
+     },
+     {
+      "path": "models/aston/preview/spin_60.jpg",
+      "size": 59622,
+      "sha256": "1f472771f1095a27a08afcba9bae14667fd1766397a7c87fc6ee9748cfe2f1db"
+     },
+     {
+      "path": "models/aston/preview/spin_61.jpg",
+      "size": 56823,
+      "sha256": "16b1835087281f29e1cd316662f5dbfd7f6ae775f5f6272e6f0bd2e18b197bc1"
+     },
+     {
+      "path": "models/aston/preview/spin_62.jpg",
+      "size": 55358,
+      "sha256": "3e11180799aedd57aff36355726bb7fe223a85cf068e985dc4843f645e3778c2"
+     },
+     {
+      "path": "models/aston/preview/spin_63.jpg",
+      "size": 54331,
+      "sha256": "1d8bd93674a62c9ff311a67d621e8e908c1667a0f633882e3a93333144c7633c"
+     },
+     {
+      "path": "models/aston/preview/spin_64.jpg",
+      "size": 54403,
+      "sha256": "a5c07ae4908f17dba6e7da75e09a1129dc8783903c50d31d0417cd60b9ecd27c"
+     },
+     {
+      "path": "models/aston/preview/spin_65.jpg",
+      "size": 56094,
+      "sha256": "dddd57322ca08befcb45a6bbfe3b9e7e7c161dacf5dcafb1cc81201d4f672283"
+     },
+     {
+      "path": "models/aston/preview/spin_66.jpg",
+      "size": 58785,
+      "sha256": "09a15db63aaa8fc217bd5dbd1ab3ae33e049748f231b827c71a036d086853c5e"
+     },
+     {
+      "path": "models/aston/preview/spin_67.jpg",
+      "size": 61665,
+      "sha256": "bdfef74ba7c58e343ed1ea64791b093a510c3af52a77ea240312916b11b9e19e"
+     },
+     {
+      "path": "models/aston/preview/spin_68.jpg",
+      "size": 64391,
+      "sha256": "5f32a617d779e88b6e97001a3d7e6e1d6052a15f54e719d2ae8d364f06c67d2e"
+     },
+     {
+      "path": "models/aston/preview/spin_69.jpg",
+      "size": 66203,
+      "sha256": "373fa98972f28226b7c7a59dd35b6d0cc0884e64d88e08ee993f3a4fa91d34ab"
+     },
+     {
+      "path": "models/aston/preview/spin_70.jpg",
+      "size": 68520,
+      "sha256": "4927b068d6903fcafbc94ffce3604aa30db6ff4acca3aeb9630650a17dd9c33e"
+     },
+     {
+      "path": "models/aston/preview/spin_71.jpg",
+      "size": 69371,
+      "sha256": "0e73ede62122f5b6f9376bcdd872cd96a82709f1412c7795f1ff741d7b915951"
      }
     ],
     "shots": []
    },
-   "download_size": 5455165
+   "download_size": 10129902
   },
   {
    "id": "terzo",
    "name": "Lamborghini Terzo Millennio（老款 Model Y）",
-   "version": "1.3-y-old",
+   "version": "1.7-y-old",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
    "description": "( FREE ) Lamborghini Terzo Millennio，模型 by SDC PERFORMANCE™ (Sketchfab)，CC-BY-NC-4.0。适配老款 Model Y（Ego/Y/Model_Y_High.tscn + Model_Y.gdc）：外观与轮毂，橙色轮毂/霓虹自发光保留。",
-   "changes": "v1.3：移除剪刀门动画，车门固定为原模型闭合状态（所有车门动画清空，不再有门动作，也不再带动车轮）；保留原车身/轮胎/轮毂/轮罩、后尾翼和刹车灯。",
+   "changes": "v1.7：接入尾翼动作和后备箱开合；尾翼/后备箱从源模型与自建尾翼中拆成独立动态件，分别由老 Y 的 Hood/Trunk 动画驱动；转向灯/倒车灯/刹车灯保持，车门保持关闭。",
    "root": "models/terzo/resources",
    "pictures": "models/terzo/preview",
    "requires": {
@@ -1896,32 +2326,32 @@
     {
      "path": "Ego/Terzo/BASE.material",
      "size": 1608,
-     "sha256": "7c34fcc7dbe1fa267dd9caaa3b236e56406dae53cdde17853c0ca04d27bf7f27"
+     "sha256": "9f47676dc9f3472459195c5f05021bd120e6a464c74be155d573d49c1839b5b5"
     },
     {
      "path": "Ego/Terzo/Blanc.material",
-     "size": 1598,
-     "sha256": "43bd17f03823874e0fba76ff8207726e36307dfd20440c1fc6c4aecb9a5f2e31"
+     "size": 1586,
+     "sha256": "0c0a662bb6c7566c0e4eef14f9fc49a6a4ae3605fc5f4d9d98bd92f4c26bc8dc"
     },
     {
      "path": "Ego/Terzo/Blanck.material",
-     "size": 1703,
-     "sha256": "4fb2daa352efb9ea0ba669095fe452cd689e82e8c1b92332bdfb282a2a331f31"
+     "size": 1691,
+     "sha256": "82336bb4917833bf6df4683962918f4c0ffdef50c05dc35e4d216eeb3e1e208d"
     },
     {
      "path": "Ego/Terzo/BrakeRed.material",
-     "size": 1239,
-     "sha256": "a2f4cd589093accdcc810b78f6162e7d4e0f2d0eb4ecbf1236c451019d14ebd1"
+     "size": 1263,
+     "sha256": "cba6ed65f0a429e21f065bbf083ebe090625f7fb062cc97177a85454fc1ce3ef"
     },
     {
      "path": "Ego/Terzo/CARBONE.material",
-     "size": 1682,
-     "sha256": "a00f5f48d7fa93e8d315ff7b3eb5de87de0e8e084d7fcdbb1ebca7e31d3a8f9b"
+     "size": 1694,
+     "sha256": "67d60d91f46e959900965e577b0af65e3c4702e3bae88046971c66794ef94a85"
     },
     {
      "path": "Ego/Terzo/Carosserie.material",
-     "size": 1632,
-     "sha256": "e7dec19687095ab9c5f17db73c50d972b4d70740279684f5d43e939874b0d6b7"
+     "size": 1620,
+     "sha256": "07e502bf1d4923cbd1e57f48ad4501214ba113c6e7a324043085e01d9d567832"
     },
     {
      "path": "Ego/Terzo/Empty.tres",
@@ -1934,9 +2364,14 @@
      "sha256": "5a1f60079610fa77c1a04c654149688fc669b964355c72ae05067c196fedd880"
     },
     {
+     "path": "Ego/Terzo/EmptyWheel.tscn",
+     "size": 357,
+     "sha256": "b3c6516ea219ab5d7cd78a9237c1f217e3cdaecc37838957fd3a0058d063c961"
+    },
+    {
      "path": "Ego/Terzo/Fer_001.material",
-     "size": 1626,
-     "sha256": "d27a7b076af4bafb8c83feff32f590ed3e8ea4cbba46286a676c661847d22e50"
+     "size": 1614,
+     "sha256": "395c0f90fbf8b6dd6cdb141a60fc334112db423cfe25b80ff980805d58dcf6ab"
     },
     {
      "path": "Ego/Terzo/Hidden.tres",
@@ -1945,33 +2380,33 @@
     },
     {
      "path": "Ego/Terzo/Jantes.material",
-     "size": 1624,
-     "sha256": "126401a53e681e3386d654775385cccaf09d0ce2cb44ae715ecd4570d2edcbbb"
+     "size": 1612,
+     "sha256": "475b5e6c5cdc1705731956bb44f04b4b08481a3d017d7907befe613e784b3b7d"
     },
     {
      "path": "Ego/Terzo/Jantes_I.material",
-     "size": 1628,
-     "sha256": "c91adc0cb31f02d9579081de3567a2d9471b7b2dde04592ae2ada40c8c586603"
+     "size": 1616,
+     "sha256": "0170818c433128678f0b7c822de7af4c5cc5575977c41d44174ba1a58d4accce"
     },
     {
      "path": "Ego/Terzo/Lumire_Orange.material",
-     "size": 1818,
-     "sha256": "7dd9b4e49103172a394aaf4d8794d396bef3c7a066d1407725f6bbd58fb47066"
+     "size": 1806,
+     "sha256": "9260889c593b230e30e165054c106c206dd70cefc5408f91c2facbc215bb0025"
     },
     {
      "path": "Ego/Terzo/Lumire_blanche.material",
-     "size": 1808,
-     "sha256": "24feffedfa71b81620e14d8cdaafa9f4f4f506ac47ff26bb5f9b539fad45de32"
+     "size": 1796,
+     "sha256": "a745759ccf0a1646ea753477ad1c33885833d4fce67a395f5d19fd06ac2eb53b"
     },
     {
      "path": "Ego/Terzo/Lumire_rouge.material",
-     "size": 1804,
-     "sha256": "7b17528e7b8e5d07e73bfcb84184c0fb6457545559fa53c7dd141f9a95bc4492"
+     "size": 1792,
+     "sha256": "746e13701e3ad556779b4860bfdb7145d9fa683708f9a1a91bc8d46d0736a983"
     },
     {
      "path": "Ego/Terzo/Material_001.material",
-     "size": 1636,
-     "sha256": "63b284ce85211065649ad46645f15d23f3afbc512c6d92b526b5060e85bd0573"
+     "size": 1624,
+     "sha256": "918d476154e2ca60317b3233799dc323beb470732b74dceb430f9fc1c1249af4"
     },
     {
      "path": "Ego/Terzo/Material_002.material",
@@ -1980,158 +2415,183 @@
     },
     {
      "path": "Ego/Terzo/Material_003.material",
-     "size": 1636,
-     "sha256": "a0261831eb577b6e1c3a2c07a97bf3098d5dd6ec73fd744b86d18406f38a5d9d"
+     "size": 1624,
+     "sha256": "90e11afe8f879ed7974873a132034824ef1c9ceca8ba4980cc60f4ffb27231ce"
     },
     {
      "path": "Ego/Terzo/Material_017.material",
-     "size": 1636,
-     "sha256": "7b578c45a0050daf154ec653ec8103e0106121d4729ee41c3bcf692bae8fa78d"
+     "size": 1624,
+     "sha256": "23e9f2970e484a23a5a16908f559ca3e3e1f579ee18aef1d40402acaedabf32d"
     },
     {
      "path": "Ego/Terzo/Material_018.material",
-     "size": 1636,
-     "sha256": "f85d621864cfc2e7a9269d34927d563a37c4dbff1136abf8fb2d4c8794ca1bff"
+     "size": 1624,
+     "sha256": "c121b989564cf5f6a71552620d2120dca3c6d7da8ac387b1d4b00f76798943f7"
     },
     {
      "path": "Ego/Terzo/Material_023.material",
-     "size": 1697,
-     "sha256": "ca373331fa33100acea7d8483b42034f56f4b425418a8214b24594519132ca0b"
+     "size": 1685,
+     "sha256": "c12cafa84632d7cb888d8bf1ce55240d03184d4353a48b39a44d40e3b73ca896"
     },
     {
      "path": "Ego/Terzo/Material_025.material",
-     "size": 1636,
-     "sha256": "34657acd746eba58eec5d1e8e310ae5f84d46f6d762ea27eb963078f79e226d4"
+     "size": 1624,
+     "sha256": "dce274203cd098f97d0637e3200bc83a27e619a88e6e33cccdd8fcbb21ef8baf"
     },
     {
      "path": "Ego/Terzo/Material_026.material",
-     "size": 1648,
-     "sha256": "df2fdc72a06728c46262ff43698e73a3c7df4fb9685d546bcef6ae444cb56c08"
+     "size": 1636,
+     "sha256": "6b89dc40816b9c937f256f358db6c86185c92ed4226ab2b349dbb2711013a028"
     },
     {
      "path": "Ego/Terzo/Material_027.material",
      "size": 1624,
-     "sha256": "559d34e006a18cd9d682199b740d09077f0f8cbf062de94a25e42500241dd705"
+     "sha256": "40a4f8410564323c7b6c097646c7d505cb67c7daa14fe996295527bdea66ebe9"
     },
     {
      "path": "Ego/Terzo/Material_028.material",
-     "size": 1696,
-     "sha256": "438a97da336fc12d27e0f1fff954cb9a6bc3c54fd6af86304ace4af338649f7f"
+     "size": 1684,
+     "sha256": "8c8c7e415a60d00ebf74b22b804e23bcb7f945e7ed1927ce3eeb3d64e6b19ec3"
     },
     {
      "path": "Ego/Terzo/Material_029.material",
-     "size": 1636,
-     "sha256": "c3ee131d32642ced17d25c81dee49f5fa03f62b82945ebc50c82988199ef5a27"
+     "size": 1624,
+     "sha256": "86f07e8312a128aa7cb015ea64b5383c4d0d1dd1f5e3d49fa91a7cbd5a73e167"
     },
     {
      "path": "Ego/Terzo/Material_030.material",
-     "size": 1636,
-     "sha256": "dd335f7a87a19b98741b4760c3c0f154b526516782a3c457558248a0ff49468a"
+     "size": 1624,
+     "sha256": "67944e8c51ca468414472e8fb0c1fd833f4fef0aef802d77bbd8ce0af9268dbc"
     },
     {
      "path": "Ego/Terzo/Material_031.material",
-     "size": 1636,
-     "sha256": "3b86e7c1edc67e8e1b11fc2e1a2b0569f2a5806ef485c95e2faf21ca408e721d"
+     "size": 1624,
+     "sha256": "f532991281d13cc8b52ec3112f683f0777ca7ffcfef8a87f064af2b102ceb649"
     },
     {
      "path": "Ego/Terzo/Material_032.material",
-     "size": 1636,
-     "sha256": "f075925b887d7d7bc8268dbb43bdad21da633cdc09290689b7cd2735c6dbdf15"
+     "size": 1624,
+     "sha256": "dd139ab75550b7cf6b512378a7e3053fddf84817a662a5a305939a0b10c25d14"
     },
     {
      "path": "Ego/Terzo/Material_033.material",
-     "size": 1636,
-     "sha256": "4cfc508a6e32f5a88d9784f588edc66c4cb7ecddf0e07c5db2e61903e16724f3"
+     "size": 1624,
+     "sha256": "2e6fcb511694037c16e42b0f31ac0da6f6dd18403f9b2bdf17430ac46f05884d"
     },
     {
      "path": "Ego/Terzo/Material_034.material",
-     "size": 1636,
-     "sha256": "447edad6aedb7aa17d48e597db02b86ed653819a459ee0e5a5ea9090201d5362"
+     "size": 1624,
+     "sha256": "b74e18bad84059ee557904a53ceea08b6804617c11bec6cf25ae2975175734eb"
     },
     {
      "path": "Ego/Terzo/Material_036.material",
-     "size": 1636,
-     "sha256": "c75d0c694f71a0b5933286e72c992327234fc34703b0c03083a002cb11d4cbbb"
+     "size": 1624,
+     "sha256": "1d2fbea3a8015ae37575fe7e98121e372e45113f42cb63751c90441670c36a87"
     },
     {
      "path": "Ego/Terzo/Material_037.material",
      "size": 1600,
-     "sha256": "3fa1ba2440519cb68c3b2a58d636aae1828c114a4cff06b321f657221f916abd"
+     "sha256": "342c0bc2b71921fd1f8bef8c5af29c1f16c200777af6d3baca4b5bc20dd5b315"
     },
     {
      "path": "Ego/Terzo/Material_038.material",
-     "size": 1636,
-     "sha256": "e97fc7a64f71d1034a992bb5bb92864face3f577e5e21ff0ca631ea724dc65ac"
+     "size": 1624,
+     "sha256": "aa3f0d7d949bece19699f6348c4d29f1ed1f73a9547e1bae9b770f6af4bdf314"
     },
     {
      "path": "Ego/Terzo/Material_039.material",
-     "size": 1636,
-     "sha256": "d0475f17e74d19fbf1be48352b88d5286a5c7b44f133afe30149c9e31a971c5f"
+     "size": 1624,
+     "sha256": "6b0fd3dfa8889b14ffc2aa98e7c1c284bc014663428c1ff3bb6edd7985dbf97a"
     },
     {
      "path": "Ego/Terzo/Material_040.material",
-     "size": 1636,
-     "sha256": "f41df4f5fa08dc583c37b9d7989a53d2ca6bc2ac5a0f3737a9089426c98fcc8e"
+     "size": 1624,
+     "sha256": "94c6b5f031b5d0fa0cc372ccaeb89e990b32a280ce2df7ebec861aab24b92fbf"
     },
     {
      "path": "Ego/Terzo/Material_041.material",
      "size": 1804,
-     "sha256": "455435574d90c8b1504acca1e1d93d22bcce367672d443017336e0ce3f8beb61"
+     "sha256": "e766ce5d59a1c13c15eb055cfe5d0d425ad7b65df057fc460f39cd42144396dd"
     },
     {
      "path": "Ego/Terzo/Material_042.material",
      "size": 1624,
-     "sha256": "863872863b8bf3a48ab15d217238db012487ab9fe57fc9380780cca9608902d2"
+     "sha256": "da6bb691706ac15fbca7c9338d0aa73b4f29788e64714b9ef2dec641cf611972"
     },
     {
      "path": "Ego/Terzo/Material_044.material",
-     "size": 1697,
-     "sha256": "d2712f6c413948b631848db3067e11f8160f9b84e3b8628cbdab07500dd18a4a"
+     "size": 1685,
+     "sha256": "6ea3eae9afc5f7f97e341f6279dbbecbf9364011b8d6276d3d77dd90706b2bf8"
     },
     {
      "path": "Ego/Terzo/Material_049.material",
-     "size": 1660,
-     "sha256": "a9243db65b0d3b4368c4e37d7cc391329f89dda8788322a5574b6f109ddace1e"
+     "size": 1648,
+     "sha256": "e5fe065a31a16f6a8b24c9ac995e64d8b508efc3e597fb7260c1c236c6664222"
     },
     {
      "path": "Ego/Terzo/Orange.material",
-     "size": 1780,
-     "sha256": "97133446908b92eacaffb3f48232fdc1b72a667e9b2de95ddbbcb34a26135102"
+     "size": 1768,
+     "sha256": "519c6faca02f38dc1f8d2c1b67506b5889bc135619369b33477f28e7cb24279f"
     },
     {
      "path": "Ego/Terzo/Rouge.material",
-     "size": 1610,
-     "sha256": "3237c1537a873db813b422bdf183372bd3616ccabeeb77e4c2ef721c2b4e3418"
+     "size": 1598,
+     "sha256": "fe6c39217e3b70dbca28745a387eb1d75d5fc011c3226583515bf7ed0ef0cfb0"
     },
     {
      "path": "Ego/Terzo/TerzoBrake.scn",
      "size": 30231,
-     "sha256": "09767d82a9365fe81bea4ab2ed3f48c9b22c74813da8b54f0e055664f514a83d"
+     "sha256": "bc95a0277b6aba90e02a91a8b451fdb2fda5c149586f0cd60b6b9eaa39e4badc"
     },
     {
      "path": "Ego/Terzo/TerzoDoorL.scn",
      "size": 23708,
-     "sha256": "425e52eab1e391957a2d43d2c4371afe656e808cac213b2b3d98a13510855b8a"
+     "sha256": "ed5eea0e6934dee829f448aa96d96909f302e419799a249da4a89b70913e17e3"
     },
     {
      "path": "Ego/Terzo/TerzoDoorR.scn",
      "size": 24217,
-     "sha256": "d3547ea8f8e61daa0a45efd0360451736a627b79815f3b703ab90b85d2943166"
+     "sha256": "80d25e42f5625a44d5678ab8c01f6d29c0b65a3217e3d697e4aeafee29abd65a"
+    },
+    {
+     "path": "Ego/Terzo/TerzoLightsSync.gd",
+     "size": 795,
+     "sha256": "005b64d08199780de5ef9ff6fdfdeecdb89ed2146208035add707212b782396d"
+    },
+    {
+     "path": "Ego/Terzo/TerzoReverseLights.scn",
+     "size": 25913,
+     "sha256": "d734fb4cbb038c9c981a81a9f93b86a35f9d44396e11759396278d7838f99c14"
+    },
+    {
+     "path": "Ego/Terzo/TerzoTrunk.scn",
+     "size": 69154,
+     "sha256": "ddb1743f4aafe4c0f29abe14ad2f16425a5388b2a68e7ba0619d267d08f79707"
+    },
+    {
+     "path": "Ego/Terzo/TerzoTurnSignals.scn",
+     "size": 184748,
+     "sha256": "72464145b629f45453632cb04aad07bb0fb9f6f993dc3d1dfdd67ae24f9242dd"
     },
     {
      "path": "Ego/Terzo/TerzoVisual.scn",
-     "size": 1810720,
-     "sha256": "f8fa129c13053a8c0d303922ebf0005d5841cfdf14743850f143de451e980e71"
+     "size": 2075701,
+     "sha256": "bc4a521af51dc9c7e1b38243afce6065a686f5f25394e342c5f2e01efe9223ef"
     },
     {
      "path": "Ego/Terzo/TerzoWheel.tscn",
      "size": 527327,
-     "sha256": "541ec48cca550662831a88eb5b9782b2899b373cb16d30d235585d8f7d1b0b37"
+     "sha256": "0f1eca3aacd29f5f98e7cce6ee0dacda1fbddec04775867e1859134b5b6d0e79"
+    },
+    {
+     "path": "Ego/Terzo/TerzoWing.scn",
+     "size": 16775,
+     "sha256": "535b02c0244d43d4562eec4b2306cfc36221375ecc4666fc3145ddf4d7f4223a"
     },
     {
      "path": "Ego/Terzo/Tire.material",
      "size": 1684,
-     "sha256": "698389e52017a243d6a86bbad3b6865221df908d042ac82a42f6b2e8fd1697e7"
+     "sha256": "a15fdfe15ba9ebadca3290e0043cccc871f98cfae7effed5f6b244547fc63d18"
     },
     {
      "path": "Ego/Terzo/Tire_001.material",
@@ -2140,18 +2600,18 @@
     },
     {
      "path": "Ego/Terzo/Vert.material",
-     "size": 1620,
-     "sha256": "7bfe136917c9d6768fdc6c6dbddb8fe56d562ffbbb7182de5194876526c0874a"
+     "size": 1608,
+     "sha256": "e798140ccccb56600bcb837a02efccbdb31b2866cb574afd44c52e1bd8101c5d"
     },
     {
      "path": "Ego/Terzo/Vitres.material",
-     "size": 1648,
-     "sha256": "e89cb516ec0159858213b97ae024baa790d5bcc9e984b5fedaccf331418dad6a"
+     "size": 1636,
+     "sha256": "ea5c7e98167e4d064bf3ea88482fb2a1f275064d677874c99d8936d0537a0691"
     },
     {
      "path": "Ego/Terzo/Volant_003.material",
-     "size": 1632,
-     "sha256": "4294244f6f9e52ce23a3d933873f2e3cc0eff3fc5de786ea6350d06517ba44bf"
+     "size": 1620,
+     "sha256": "5fac8407e25cced6d50df3fd220328072f821fdad14dfd027787a1f6152c4347"
     },
     {
      "path": "Ego/Terzo/Wheel.gd",
@@ -2160,13 +2620,23 @@
     },
     {
      "path": "Ego/Terzo/material.material",
-     "size": 1628,
-     "sha256": "c5fd3879cdc4e91a7dba8e29611ea4d3d6cb8464486ec504d765fb58230786d3"
+     "size": 1616,
+     "sha256": "e10d198c771eb8dda4dbd70b0cae99bfc2c1df57636a55a8e51687dafae3fa4f"
     },
     {
      "path": "Ego/Terzo/material_0.material",
-     "size": 1632,
-     "sha256": "065ea5373e22976f9e4084e64f98433b2ef8f4863065601f57fa5c3ae9951a93"
+     "size": 1620,
+     "sha256": "517b5bf8624d5c31700d62d528c8813c46e58ceb13f7b054192ce287b7bb1513"
+    },
+    {
+     "path": "Ego/Terzo/reverse_off_Lumire_blanche.material",
+     "size": 1586,
+     "sha256": "6ab66780b3b410c2c39abbc2140223ddedd47df6ea2859d68fb961fc71076d12"
+    },
+    {
+     "path": "Ego/Terzo/reverse_on_Lumire_blanche.material",
+     "size": 1766,
+     "sha256": "6c878fd1b60f922429cd0d111063c3b5057345485c75c8a4addba75bc3acb911"
     },
     {
      "path": "Ego/Terzo/textures/Blanck_baseColor.jpeg.import",
@@ -2229,9 +2699,1105 @@
      "sha256": "a0391cf0d96ffecc1a6b38b080b01901de37c4df722b26c1a92b7d5e27401dc5"
     },
     {
+     "path": "Ego/Terzo/turn_off_Lumire_Orange.material",
+     "size": 1597,
+     "sha256": "329a28433d47cb25cc6c554faf57d3b6dada014ae6ca6cd647cb30f1f9ec0b55"
+    },
+    {
+     "path": "Ego/Terzo/turn_on_Lumire_Orange.material",
+     "size": 1777,
+     "sha256": "5df6aba7ff0ad847f5551235092454dd0974f6e4a61293658338ee3c0b26a4c7"
+    },
+    {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 40380,
-     "sha256": "8754c7b8a6c9e02f61477a1c0e5415ca81cbcdc7ba17e593719a24b50dfbfc7c"
+     "size": 40563,
+     "sha256": "791a19399e4bc2ad426c9fa83dff8540a177dac90e58e47fcb5e02baedad3e1a"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "Ego/Terzo/Material.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_Y.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/terzo/preview/spin_00.jpg",
+      "size": 39917,
+      "sha256": "0fec3d042809bdcef7b356b5ca5c95243b168552814e40fcb87fd9dcf3f42a44"
+     },
+     {
+      "path": "models/terzo/preview/spin_01.jpg",
+      "size": 40794,
+      "sha256": "cfdbcd4a19ae61f8ab3b52d3a86f38505eb464eeec862752180d600dd6f1a3a4"
+     },
+     {
+      "path": "models/terzo/preview/spin_02.jpg",
+      "size": 41668,
+      "sha256": "69fa0bd2e27ad96ceab3cfe8987b2085b2112cff0fa08c0048c5409e291bdc0e"
+     },
+     {
+      "path": "models/terzo/preview/spin_03.jpg",
+      "size": 42060,
+      "sha256": "81212b2d3eed0530bfda7cd6da449fc80abfe4c1435f062e3073a7c2b2bed08b"
+     },
+     {
+      "path": "models/terzo/preview/spin_04.jpg",
+      "size": 41443,
+      "sha256": "470a8e8397b0c4172aa8c6cc7a3a5a9f98251c8a4d173ce15d67f853662fbe76"
+     },
+     {
+      "path": "models/terzo/preview/spin_05.jpg",
+      "size": 41352,
+      "sha256": "c678a56ce995c897c1df6f2e33430e314973d4cab20da31dab035b4d31efa393"
+     },
+     {
+      "path": "models/terzo/preview/spin_06.jpg",
+      "size": 41314,
+      "sha256": "30b686c62b8b5c67c6d1df63f38882b457360cff7b031273ee8f5c77f4b62d9f"
+     },
+     {
+      "path": "models/terzo/preview/spin_07.jpg",
+      "size": 41484,
+      "sha256": "287e5304c58d83930b537f9df2979d86c92f58c6eed8d4b712f159840ec7f6a0"
+     },
+     {
+      "path": "models/terzo/preview/spin_08.jpg",
+      "size": 41609,
+      "sha256": "ac6507f6ac83ef49b018f27fcfabf480d45e7d836acb8ea246a36feb510a2cfd"
+     },
+     {
+      "path": "models/terzo/preview/spin_09.jpg",
+      "size": 41329,
+      "sha256": "1bb4192f6d7c73fce7ff48de67a10483560a388a42382278e0382c0b8692ba25"
+     },
+     {
+      "path": "models/terzo/preview/spin_10.jpg",
+      "size": 41446,
+      "sha256": "399b9a417a3fd8ef358c3ca3c0ec86de81bd2ec526810f067f56a2600b6a6632"
+     },
+     {
+      "path": "models/terzo/preview/spin_11.jpg",
+      "size": 41424,
+      "sha256": "79c2c5f8fd2d89d4e042cbcca6161215cb27929b59b85943555a6d6eea9268d0"
+     },
+     {
+      "path": "models/terzo/preview/spin_12.jpg",
+      "size": 40805,
+      "sha256": "76f0458da856acb6a9280866eb77054928ab9433b0910006b787e2116194e383"
+     },
+     {
+      "path": "models/terzo/preview/spin_13.jpg",
+      "size": 40289,
+      "sha256": "45a3870c583e77ced194e850496d5ddab587fc6cdf0deac9bf14aae1005b623b"
+     },
+     {
+      "path": "models/terzo/preview/spin_14.jpg",
+      "size": 40062,
+      "sha256": "adaf5bf75fe618927df6d51610aeda095bc3ae57ce1c01ee454d93506b0f30c9"
+     },
+     {
+      "path": "models/terzo/preview/spin_15.jpg",
+      "size": 39383,
+      "sha256": "b5cb5a1511f435f09f7c5c2c85bdac51b777356242a1570e46b0540b447fc367"
+     },
+     {
+      "path": "models/terzo/preview/spin_16.jpg",
+      "size": 38401,
+      "sha256": "ecdc59a1e4d81993187cd6e7680e1253b6427b00b9ac068f54ed6f0bb01dd14f"
+     },
+     {
+      "path": "models/terzo/preview/spin_17.jpg",
+      "size": 37780,
+      "sha256": "17cd0d5bb9bc156d2ea430247e5ad6b6884cd0d165eebcee32aa5f3f8e61c6bb"
+     },
+     {
+      "path": "models/terzo/preview/spin_18.jpg",
+      "size": 37140,
+      "sha256": "aee60e21a82bcb22488165ac7c3429ae4d965ed2b7d31f9f50780c22b2cf8617"
+     },
+     {
+      "path": "models/terzo/preview/spin_19.jpg",
+      "size": 36750,
+      "sha256": "016ba95be027194d57bf64555dccfbf26eb4d3f87004ed5ce244b144bdfa7cde"
+     },
+     {
+      "path": "models/terzo/preview/spin_20.jpg",
+      "size": 36304,
+      "sha256": "7273bfb52c7b35343267b3b9ef37b0a1918c5f6a5dc29c7a3574513aa7fc81d7"
+     },
+     {
+      "path": "models/terzo/preview/spin_21.jpg",
+      "size": 35995,
+      "sha256": "837b3c2c741921576e43fde9b5b56aafa06f15ebcc7bab17d6d973c2a961ee5f"
+     },
+     {
+      "path": "models/terzo/preview/spin_22.jpg",
+      "size": 35355,
+      "sha256": "a7214b9ba37ea28da7d8b343f4c8ff7073574ffadec02ef9125e6f3e7fda1791"
+     },
+     {
+      "path": "models/terzo/preview/spin_23.jpg",
+      "size": 34893,
+      "sha256": "ad5b29f95e57a8ce9be416fcfc091e4f6183ee527801218cfe19db3879c98c78"
+     },
+     {
+      "path": "models/terzo/preview/spin_24.jpg",
+      "size": 33674,
+      "sha256": "232476b5c43d927a0e91d88c0d549bb4a239b6a2bf85de7a96e0eb3616ed4312"
+     },
+     {
+      "path": "models/terzo/preview/spin_25.jpg",
+      "size": 32311,
+      "sha256": "5ce022679873ac84928b39704351968e4ab74affbda9c615586be0f2af7dd354"
+     },
+     {
+      "path": "models/terzo/preview/spin_26.jpg",
+      "size": 31798,
+      "sha256": "bfe349979affc977e581eab98fe787504e82fdb4937cb5fad26766b1e933c3e1"
+     },
+     {
+      "path": "models/terzo/preview/spin_27.jpg",
+      "size": 31407,
+      "sha256": "324e58926a7e390a8b204ba721e397331876f9e8984443690fc59b65675f8e9d"
+     },
+     {
+      "path": "models/terzo/preview/spin_28.jpg",
+      "size": 31830,
+      "sha256": "b9d93ba5f5a8a1b5fa95d160d671a09bc7e3c1e77198cb8a4987f5aab92acc00"
+     },
+     {
+      "path": "models/terzo/preview/spin_29.jpg",
+      "size": 32585,
+      "sha256": "7ff7b6b2ad3fc03f715f67d66e9e9f6f6d1748e76f477b6e76dcfb35edf9ee80"
+     },
+     {
+      "path": "models/terzo/preview/spin_30.jpg",
+      "size": 34135,
+      "sha256": "411c5941333708a83686ddfdddacbb05e54123cb5607be16c803d33a28e4454a"
+     },
+     {
+      "path": "models/terzo/preview/spin_31.jpg",
+      "size": 35412,
+      "sha256": "a8e81342c83babd8ef732f160713df98ac9e05e1ecde4fe5e26773f052895028"
+     },
+     {
+      "path": "models/terzo/preview/spin_32.jpg",
+      "size": 36195,
+      "sha256": "2e616f933f3a91cc6cbd299f054426b2e06b4848801a80180979b4aa3f965add"
+     },
+     {
+      "path": "models/terzo/preview/spin_33.jpg",
+      "size": 36945,
+      "sha256": "6f343cfacddaa053d7a6e55205d79c6519436799edc6276685b25a802c4f6d71"
+     },
+     {
+      "path": "models/terzo/preview/spin_34.jpg",
+      "size": 37445,
+      "sha256": "17d7eacdf0d4456b751c7183c3ac35cd54c03cf43c0739e1129ce7e2203505cf"
+     },
+     {
+      "path": "models/terzo/preview/spin_35.jpg",
+      "size": 38149,
+      "sha256": "882958e33ab79ee0fdf15a295e216036f74e7011137ec11cf2384b0dd15b51e5"
+     },
+     {
+      "path": "models/terzo/preview/spin_36.jpg",
+      "size": 38637,
+      "sha256": "7334d818d7663a476e004fe98d44b58202f877f8cf60a995fc090b9d4c247fb5"
+     },
+     {
+      "path": "models/terzo/preview/spin_37.jpg",
+      "size": 38789,
+      "sha256": "1c1ff818aa148e144c7f2266b7807396dec0a8834e76a50995222bfc3e252d06"
+     },
+     {
+      "path": "models/terzo/preview/spin_38.jpg",
+      "size": 38698,
+      "sha256": "a7c5827bfeddb9d539685a91866ba6dc267f38073d96dfef7899bb935c6f8585"
+     },
+     {
+      "path": "models/terzo/preview/spin_39.jpg",
+      "size": 38563,
+      "sha256": "464a8d2519bea77fd8e573dc09808e74bad5ed2846ffb6aec1680a17ecf6aa41"
+     },
+     {
+      "path": "models/terzo/preview/spin_40.jpg",
+      "size": 38538,
+      "sha256": "fccf14d159c1dd623059d903e43332e03566ac88802211e7a514e0b64ac68cbb"
+     },
+     {
+      "path": "models/terzo/preview/spin_41.jpg",
+      "size": 38529,
+      "sha256": "27c2ac0b36d8399efe78584ac571b72ba3175bf3eab531f9020eae7e2695a6a3"
+     },
+     {
+      "path": "models/terzo/preview/spin_42.jpg",
+      "size": 38907,
+      "sha256": "6ffcea65fc11d9cad40e7c82f698c933d8a36c38d37ddfbcf906393389858ba8"
+     },
+     {
+      "path": "models/terzo/preview/spin_43.jpg",
+      "size": 39160,
+      "sha256": "55120e684cf12f0c6104dcdf955182f64dd8bbc4a9457af4ea9de43788ed3fc5"
+     },
+     {
+      "path": "models/terzo/preview/spin_44.jpg",
+      "size": 39183,
+      "sha256": "416c09bc100a836abca74781a482e0cb0f34f3679c6812fd20e29d78bd1db235"
+     },
+     {
+      "path": "models/terzo/preview/spin_45.jpg",
+      "size": 39304,
+      "sha256": "0ec29484dc8eaf9399f382afeb45d9a4c6ada1ad40ed05a66c465db562bb066d"
+     },
+     {
+      "path": "models/terzo/preview/spin_46.jpg",
+      "size": 39389,
+      "sha256": "bad7f7e57c4b7be034c62258b97b74d61c3ea55438572393352fe527ad658a8f"
+     },
+     {
+      "path": "models/terzo/preview/spin_47.jpg",
+      "size": 39460,
+      "sha256": "8040868b465633cdb5cc4faecd0d5d5e1e0a2e73ee089b1407ced9866381f5f0"
+     },
+     {
+      "path": "models/terzo/preview/spin_48.jpg",
+      "size": 39518,
+      "sha256": "4b719bea11a45d0e2bdf54266587575a4268b3a6cdec8b6b7732b5da5ad38b7d"
+     },
+     {
+      "path": "models/terzo/preview/spin_49.jpg",
+      "size": 39365,
+      "sha256": "0c2e8fe4694345c449db7a5e5ed63ad4ffbc541c7a4e1ab3cabde648b72495bd"
+     },
+     {
+      "path": "models/terzo/preview/spin_50.jpg",
+      "size": 39376,
+      "sha256": "f4f96d998d51cd02e66029b2a449db3ab03ef146eede8a01a7d2861eb66b4d2f"
+     },
+     {
+      "path": "models/terzo/preview/spin_51.jpg",
+      "size": 39218,
+      "sha256": "05dfcd3a59f7aad93e89dc5371c983106d00cff9a7f77420bf1e76db9e13f5ba"
+     },
+     {
+      "path": "models/terzo/preview/spin_52.jpg",
+      "size": 39085,
+      "sha256": "196613fe15c23806cb971b338c45695b03d44037714fc1f7cf6fcbacd3ffebb9"
+     },
+     {
+      "path": "models/terzo/preview/spin_53.jpg",
+      "size": 38836,
+      "sha256": "2540cfd9836ede0aa34ffc816f5a5b932849f3a48a4229cc29753f6ba2d132cd"
+     },
+     {
+      "path": "models/terzo/preview/spin_54.jpg",
+      "size": 38400,
+      "sha256": "6b0268e33f7ee0f87dfc28db6227fd93ab167c3523996adef50ea33b7c461377"
+     },
+     {
+      "path": "models/terzo/preview/spin_55.jpg",
+      "size": 37746,
+      "sha256": "b8f2eba8972a467aa5989fb1f2359dc2206cebb7c2253b2b95859a14ba95c983"
+     },
+     {
+      "path": "models/terzo/preview/spin_56.jpg",
+      "size": 37118,
+      "sha256": "7fa1fe3f88a7ec1023dfa3e8a9af027adaf98521a984fb1b3416741a9112c287"
+     },
+     {
+      "path": "models/terzo/preview/spin_57.jpg",
+      "size": 36279,
+      "sha256": "ab017c61fe31eddb8c8e82952614d238cd9e5ecc97b029a451957bbb5c4eba1c"
+     },
+     {
+      "path": "models/terzo/preview/spin_58.jpg",
+      "size": 35175,
+      "sha256": "44036369792aa4595830c425afe12d6fdf0984c7a07d1e9a2e57febecf44bd7e"
+     },
+     {
+      "path": "models/terzo/preview/spin_59.jpg",
+      "size": 34321,
+      "sha256": "279f28b8dab14d6afd1f2f8951f381ace83e46dc427603fa6467c21e275299f9"
+     },
+     {
+      "path": "models/terzo/preview/spin_60.jpg",
+      "size": 33532,
+      "sha256": "fc2e2ace7db6d07ce674c99a6e80a8f4da9d08b04ae1a1ec480b8da71e7ede8b"
+     },
+     {
+      "path": "models/terzo/preview/spin_61.jpg",
+      "size": 32690,
+      "sha256": "8e8a5e901bbc04e28db835345fca1d68d0404cf173276ad780322bd803800193"
+     },
+     {
+      "path": "models/terzo/preview/spin_62.jpg",
+      "size": 32267,
+      "sha256": "fc08d656d0cead286c4679ec6edc9f8682cf210c553d668a2af645aa62923193"
+     },
+     {
+      "path": "models/terzo/preview/spin_63.jpg",
+      "size": 31957,
+      "sha256": "294b914f65db2628f76a65f246c84f2473c72020147a329513d04c4469b84367"
+     },
+     {
+      "path": "models/terzo/preview/spin_64.jpg",
+      "size": 32039,
+      "sha256": "f9e2ca389f5ec2628d079268895f06b1e0471cb3f8c6ea3d7a054a19ab06267c"
+     },
+     {
+      "path": "models/terzo/preview/spin_65.jpg",
+      "size": 32537,
+      "sha256": "9e158ce6ca3fc78db1053d1eb9197f8f1b0d857e40acda262895b577c64cbd4e"
+     },
+     {
+      "path": "models/terzo/preview/spin_66.jpg",
+      "size": 33804,
+      "sha256": "288febcd947755c938131c70550b3041fae2f3b1bfa5da6301971b65ccbc65e0"
+     },
+     {
+      "path": "models/terzo/preview/spin_67.jpg",
+      "size": 34659,
+      "sha256": "29ebd702d598f8f24388c77bbfb23283c85c68f18bfc330002d1c4074b000ba2"
+     },
+     {
+      "path": "models/terzo/preview/spin_68.jpg",
+      "size": 35924,
+      "sha256": "164aa0d1a00226610aee0d261c3a1cd8455dec7c2f83d17fe2b8a79dc23182f8"
+     },
+     {
+      "path": "models/terzo/preview/spin_69.jpg",
+      "size": 37547,
+      "sha256": "acb7d375b716168a76fef18beb8fb1a4958f462ac7e9b1792176dc375e95f97e"
+     },
+     {
+      "path": "models/terzo/preview/spin_70.jpg",
+      "size": 38413,
+      "sha256": "01ee0fba79ffaa1fbaac90b104bb6f4ef5f2f2fd80edfe0e7902c118b5d93f24"
+     },
+     {
+      "path": "models/terzo/preview/spin_71.jpg",
+      "size": 39134,
+      "sha256": "08e0ffdd4a4847b61642e61bcaa43a6c314c5f1196f9480a4aab3a5c05e82e74"
+     }
+    ],
+    "shots": [
+     {
+      "title": "刹车",
+      "path": "models/terzo/preview/shot_brake.jpg",
+      "size": 88954,
+      "sha256": "5c650674f6cac85978c1cd8e79770015fc21f93a193ef8cfef40ff53f1bc6744"
+     }
+    ]
+   },
+   "download_size": 8031379
+  },
+  {
+   "id": "porsche",
+   "name": "Porsche 911 GT3 RS（Custom，老款 Model Y）",
+   "version": "1.3-y-old",
+   "author": "TEJAZ_GTR / old-Y 适配",
+   "description": "Custom Porsche 911 GT3 RS 模型 by TEJAZ_GTR (Sketchfab)，CC-BY-4.0。适配老款 Model Y：保留原车贴图与颜色，金属度按车机环境压低；所有车轮静态，无动态门灯。",
+   "changes": "v1.3：加入大灯与刹车灯联动；灯组按源模型材质分离，几何常显并在点亮/熄灭材质间切换；动态轮毂保持。",
+   "root": "models/porsche/resources",
+   "pictures": "models/porsche/preview",
+   "requires": {
+    "cars": [
+     "MODEL_Y"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
+    ]
+   },
+   "files": [
+    {
+     "path": "Ego/Porsche/Black_Car_Paint.material",
+     "size": 1632,
+     "sha256": "2e34e6bd6917331dfee132c98e83942bb31efae0927d837a15f393452abf40f2"
+    },
+    {
+     "path": "Ego/Porsche/Empty.tres",
+     "size": 784,
+     "sha256": "ab960a12bf1bbb763829f5653606fddf225ed4a58cffe21b485ccba3126a4419"
+    },
+    {
+     "path": "Ego/Porsche/EmptyBrake.tscn",
+     "size": 64,
+     "sha256": "5a1f60079610fa77c1a04c654149688fc669b964355c72ae05067c196fedd880"
+    },
+    {
+     "path": "Ego/Porsche/EmptyWheel.tscn",
+     "size": 359,
+     "sha256": "4b1e22c92d40f0c6b1239b47751741bb31b9aca579ac622bc0a4a3265b5e7e88"
+    },
+    {
+     "path": "Ego/Porsche/Hidden.tres",
+     "size": 206,
+     "sha256": "e717e1778e7e975aee2014b64d8bdd9f368e843aa2406ca51a7ccd823dac1478"
+    },
+    {
+     "path": "Ego/Porsche/Material_002.material",
+     "size": 1638,
+     "sha256": "6017fffebeeb5f2a45dac725bfffcee197176a36031561e664b4df10b44bb575"
+    },
+    {
+     "path": "Ego/Porsche/Material_003.material",
+     "size": 1638,
+     "sha256": "4dac91416efe0235785394a60805488f4ab1601656610c95c51876b9e7b50de8"
+    },
+    {
+     "path": "Ego/Porsche/Material_004.material",
+     "size": 1638,
+     "sha256": "9784964b4abdfc399994260b81dc601148c912e4f21ae96bc93e47170407492a"
+    },
+    {
+     "path": "Ego/Porsche/Material_005.material",
+     "size": 1662,
+     "sha256": "e7d952b36a76260eacfb1e3cef3d4c9568ed55041d40e933295f3c02dccdef37"
+    },
+    {
+     "path": "Ego/Porsche/Material_034.material",
+     "size": 1626,
+     "sha256": "d6c0c73c07432114634e1d320fae48bfd4397ba49126176dfcc31f01358cb2a0"
+    },
+    {
+     "path": "Ego/Porsche/PorscheBrakeLights.scn",
+     "size": 728,
+     "sha256": "899bef61bebfb7833d09966cbd5440d6d622d5b3c461178694e00c5d782b5636"
+    },
+    {
+     "path": "Ego/Porsche/PorscheHeadlights.scn",
+     "size": 732,
+     "sha256": "4a6b7705f451907fec627edcaa9a2103ea6b81c3d8c11220d904678781ab7835"
+    },
+    {
+     "path": "Ego/Porsche/PorscheLightsSync.gd",
+     "size": 704,
+     "sha256": "1ad0118ef1f49dfd9daf6a1350aa0f05f9fd27e102c3e63757176c51c1707497"
+    },
+    {
+     "path": "Ego/Porsche/PorscheVisual.scn",
+     "size": 8711159,
+     "sha256": "a1a1203d77590e030de82bf0117a1aacb09fe75ce4fee70b93d2734207c58451"
+    },
+    {
+     "path": "Ego/Porsche/PorscheWheelDynamic.gd",
+     "size": 329,
+     "sha256": "603ebc7b1588731b59870be962721afc6aaaa00b9e69460263bf5cf9153f2551"
+    },
+    {
+     "path": "Ego/Porsche/PorscheWheelDynamic.tscn",
+     "size": 21924810,
+     "sha256": "033b5a53e16c1c97c6227e575f8bab0a1e3c523885264ea89c4072673a3edb09"
+    },
+    {
+     "path": "Ego/Porsche/Tire1Mtl_001.material",
+     "size": 1712,
+     "sha256": "841ecd20a6429d9b1fd0e10c6743d1bc433a781aa51b62d57840ead6ec51766d"
+    },
+    {
+     "path": "Ego/Porsche/Tire1Mtl_001_0.material",
+     "size": 1642,
+     "sha256": "0acc7f29e843a98ff9b8f2522e42f5f36b378b86e016698c2fc7f1b756d61d68"
+    },
+    {
+     "path": "Ego/Porsche/Tire1Mtl_001_1.material",
+     "size": 1899,
+     "sha256": "eb0cdecd7eba9177c66149cb6c7b3b172dea6cd96115ccc08886017a93466ae2"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID01_plastic_lgl_010101FF.material",
+     "size": 1686,
+     "sha256": "72217b0b9ca02f87acc108faadb65b87ea38c5732ca22e1d772ca44a9120ab2a"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID02_leather_MGL_003.material",
+     "size": 1676,
+     "sha256": "2849f4ffd1ec16e7bc9235b90151b0bf5a392e33c238eb7e1bada97373fcbedb"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID03_stitch_001_111111FF_006.material",
+     "size": 1850,
+     "sha256": "3e824e03495580c221bbdcbf80470b48fb74f256f301b787f4493c9c58789d8a"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID03_stitch_001vents_a_004.material",
+     "size": 1688,
+     "sha256": "77cd269ecdcb9ce40d1487595f6728c2ce6a9130db4740058382497f05292bd0"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID04_plastic_textured_001_060606FF_001.material",
+     "size": 1712,
+     "sha256": "c39947826a6493c44b7b7bbf1b3cf36ffb79d3b30935f53ffbdd013685b3e24d"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID04_plastic_textured_001_060606FF_002.material",
+     "size": 1688,
+     "sha256": "8ae7e6f2d340751eac6af02472c59822660f97e7f87512a61ef47d0646895258"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID04_plastic_textured_001shifterassy_a_003.material",
+     "size": 1720,
+     "sha256": "56753f1fe6e7ba7c5bdab284016dc5a9be3a860f7380895488245ac053d1c4ba"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID05_leather_coarse_mgl_FFFFFFFF_001.material",
+     "size": 1708,
+     "sha256": "a13b32f7de82ed88dafe8d0b863e0e3fe9c754b3448ebf461b78df1cbb7564da"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID05_leather_coarse_mglshifterassy_a_2_002.material",
+     "size": 1720,
+     "sha256": "9b5108abb903afd41b69690d0f60fbd725c8c37706c3ecfcac0aa5457ede8c2e"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID05_leather_coarse_mglvents_a_003.material",
+     "size": 1680,
+     "sha256": "7265d3433ee0e233277ea2839cff3132c2596dc9422a87cb28e9474b6170d6d9"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002_001.material",
+     "size": 1662,
+     "sha256": "ec547f20ffdcf400a46fe56d82aede6b1cb02e6a6a8877721b0efdc86ce46b64"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002_B60000FF_001.material",
+     "size": 1692,
+     "sha256": "d7a5372bc5da45ff085131e03f0abc9ab3e3c2eee7d961905082ee285a716328"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002_FFFFFFFF_003.material",
+     "size": 1692,
+     "sha256": "4ba4f855ba401a1c403a3c760bba367137a9aa709e7508e94722907e22291fa4"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_ID08_fabric_002centerconsolestructure_a_003.material",
+     "size": 1698,
+     "sha256": "eeb6d693fbf9c10fec3bbb6f5bbd8fd548a172f467af075ed1e865ce348746fc"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_Interior_D.material",
+     "size": 1644,
+     "sha256": "73a212bac4b9553abdcc61516f8a20c506cd25d40331a6f4cd0f0ca504149a7a"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_antichrome_001.material",
+     "size": 1664,
+     "sha256": "639bd2f5709e3bab5a6779740bcd5e5a0629251c268a77230f560c3e2eef5b6e"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_antichrome_002.material",
+     "size": 1688,
+     "sha256": "1fe547b7bdd2959cabd7ca9fe2b0af8ed5e66baf55984cd2c9e79ca5f56bbea8"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_blackGlass_001.material",
+     "size": 1664,
+     "sha256": "25fe47d8fd6d1c0983a58ffd9cf511d17431859701f6dcbab7ce4c2cfd3f7dae"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_carPaint_008.material",
+     "size": 1648,
+     "sha256": "d3b50c6e8e5ee73d15144f750d2130bf83ac4ef1ed0d3da483fe9a1bfd3a39f9"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_carpet_001.material",
+     "size": 1644,
+     "sha256": "dace144dfb06f018b352503dda248c7686f98546306cdadb9dca51ab803c1e32"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_chrome_003.material",
+     "size": 1787,
+     "sha256": "2af3d502db52f0ebc6bb9f2410c62ead477ed7c005dbb62d37e2d3320caefec5"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_dash_clock_1_001.material",
+     "size": 1668,
+     "sha256": "f86adfa6fa6676fd9fe6eb5e242da19223760e648e7de5ac04a44adae38580f9"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_engine_001.material",
+     "size": 1656,
+     "sha256": "eacdac5b8c51d1be751f179264ca6db071a1eda56c67e758157eb5f614a58f28"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_gauges_1_003.material",
+     "size": 1660,
+     "sha256": "7d9fc74fe81ed80b7a03edffd8f0e067b3584eaf2eb1a64a1ba80070547e6cb0"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_gauges_9000_001.material",
+     "size": 1666,
+     "sha256": "8650170e741e595d8146c04ef16607859f23161fea443f078a59fe29f023d86a"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_gauges_chrome_2_001.material",
+     "size": 1674,
+     "sha256": "9ca5b904ea68d0cd71465d64c4a2a82cd3717e1ad9bd5e45b75de816bb6a71e6"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_gauges_screen_001.material",
+     "size": 1708,
+     "sha256": "ef68b80db7929ab9f61fa484a15e5f1dd90548eb2af662e7094dfa80ffca11be"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_glass_002.material",
+     "size": 1678,
+     "sha256": "93a1e7195fe8cc8cef3e5d3751f5170d096646d689d786c74605693a8283ee5a"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_glass_004.material",
+     "size": 1666,
+     "sha256": "d38cd7074637764ce61d82998ec37223d5a13c5e7c81d1cbb2da778ff025f1b7"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_glass_int_001.material",
+     "size": 1674,
+     "sha256": "1ad37036b606c1ceee7570b6041862ee453c2e183e18a4eb9dc4099f1a038e7c"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_gps_screen_003.material",
+     "size": 1664,
+     "sha256": "b4b06d868676ef7b8ab7d5e497b2e2e3c1033dafac3dc70b8a25fb035ad3e526"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_headlight_1_001.material",
+     "size": 1678,
+     "sha256": "3813db4b7c50265ae9a697070bbc1d851d40d201406a81e1637c128a67c67fd8"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_headlight_1_002.material",
+     "size": 1834,
+     "sha256": "a2aebe1e533302777e2bdb127c5734225b271ce8b73acb7dd9d59ff057260e78"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_headlight_1_003.material",
+     "size": 1858,
+     "sha256": "dd84cdf28566415c1997a3ca80733c93fc8ebfc731e75e012bee0b1e3ddbecc5"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_int_chrome_003.material",
+     "size": 1664,
+     "sha256": "de8359e328437ca9151ccea04001f4fdb6a8701d92a8ce7cd8ae86e70137eff7"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_int_chrome_005.material",
+     "size": 1664,
+     "sha256": "d33d6412126878b1ffd4795c6fab6c704d09e3b1b2cc7773a95774fe31e74a16"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_int_chrome_007.material",
+     "size": 1664,
+     "sha256": "9d9b44a181e27d7da8328341b023ffb7fdf2881e1b54018ebc30cadd96ff7204"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_led_lights_001.material",
+     "size": 1664,
+     "sha256": "bc5f161e6a272ace8933706a1917e3a8cd0cc1b03770ade23b1c887edad69f8e"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_metal_radiator_002.material",
+     "size": 1672,
+     "sha256": "133624509f769c706d1282b363acbdc0d756bae910c3c812dc79f28c6d3f974a"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_plastic_004.material",
+     "size": 1799,
+     "sha256": "b4642a4419915ab2e8d37ed9f3d6b19f2de391a86dbca5824421515598d9e4f1"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_plastic_1_001.material",
+     "size": 1662,
+     "sha256": "71ed71a060bf7eefcd26991b3dc05233c0d8529361e94304af328a9499b78977"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_plastic_2_003.material",
+     "size": 1662,
+     "sha256": "9571b894118275c11d7cc678d215700716564a0b0297e2e121fbc73e52f469d4"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_plastic_mgl_001.material",
+     "size": 1666,
+     "sha256": "3800039cf0a2ab85dcce2b3143f0e184d040852c303f1ef756e0b8ab4679d87d"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_plastic_mgl_002.material",
+     "size": 1666,
+     "sha256": "08f4f1034e17d134446c17cb81a564da2902073483f8eaf99e09265e282d6e75"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_plastic_mgl_060606FF_001.material",
+     "size": 1684,
+     "sha256": "412dc7820a380af26b09a12b4eae01b443b1c8e1f81a00dd062e79a93ed298e3"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_plastic_mgl_060606FF_002.material",
+     "size": 1660,
+     "sha256": "af2b8bf302a847b3bd5f7b7e252f57e42514983477a5c4a7c930eeff6b31deaf"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_plastic_smooth_001.material",
+     "size": 1672,
+     "sha256": "300013ad303429351cba553b9253e6d459d15599d859702d05862acfbf6c4256"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_red_001.material",
+     "size": 1650,
+     "sha256": "93a341616454fdd43f2bf70cdd4ef0abb7032edad1ff819c8ca4c68eabef8bb9"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_rivet_001_747474FF_001.material",
+     "size": 1668,
+     "sha256": "7f600d481e49d9489cce4f6e3e4f036fb9486f35253607ab8b9f347abc7f85ae"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_rubbertrim_008.material",
+     "size": 1664,
+     "sha256": "10d5d25027ab6489dd3fcdf21292a1f40cc80bc662383cd6fa50b51196ac4eaf"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_rubbertrim_009.material",
+     "size": 1664,
+     "sha256": "38ec22e0ce25ab8ad29764ffa3bea58508df20d96af744dafea8aeb063be27fb"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_rubbertrim_011.material",
+     "size": 1664,
+     "sha256": "071c586a80bca26c6318296e45d44261cf9f6cf2e8286d0d9f0106fea8e355f1"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_seat_leather_004.material",
+     "size": 1814,
+     "sha256": "a2e37b42f064bd809c970326e4566a4bcccc0823e3ae5924295f53d85f88ff7e"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_seatbelt_001.material",
+     "size": 1648,
+     "sha256": "28a7683503613b056662de24a074d36ee7ee7a9451b18cc618921f2582d3d03b"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_speakers_001.material",
+     "size": 1648,
+     "sha256": "7444d0654a2a154e44026220c2ff26303469f0500a6548550fda66c7eba06c71"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_speakers_002.material",
+     "size": 1648,
+     "sha256": "253ae601db1b982d35a28cc8e6fc7eacba3c33570d5e8eb8db162d37d86b7355"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_symbols_1_003_0.material",
+     "size": 1654,
+     "sha256": "ab50dfb0fab20a7b89a7aefb48bd7dc9e326f40042d3fd079bd7a9bdf01380e3"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_symbols_3_001.material",
+     "size": 1662,
+     "sha256": "4f16bb1641ded66bd09d518669b723112d854648ee5b534701823c1921fdb7c8"
+    },
+    {
+     "path": "Ego/Porsche/TwiXeR_992_upper_leather_004.material",
+     "size": 1816,
+     "sha256": "840a6f24547bf333fe87c3a2c472c6786c0f4cb5eef53e81180c0733f98fc558"
+    },
+    {
+     "path": "Ego/Porsche/Wheel.gd",
+     "size": 320,
+     "sha256": "412ebe34f1374e6841cbe3e31b633e98bb94d3c7f38ad964bc2f738c66134065"
+    },
+    {
+     "path": "Ego/Porsche/material_0.material",
+     "size": 2105,
+     "sha256": "b51c036ca8a119ff0ce09402082a8ba7ffd1bd067f84742297c7e375d934592f"
+    },
+    {
+     "path": "Ego/Porsche/material_0_0.material",
+     "size": 1614,
+     "sha256": "8991c05baf02180fbb431c76f818538b84a3c4e8e727cbca3217c539d2f7c86e"
+    },
+    {
+     "path": "Ego/Porsche/material_0_1.material",
+     "size": 1821,
+     "sha256": "65ed5e2af124f1036d13b5f4c6a0d5d88149fdcf28ef04fcd5d5fe14ea21e6f6"
+    },
+    {
+     "path": "Ego/Porsche/material_0_10.material",
+     "size": 1680,
+     "sha256": "335253540e4b8bab38945029218c00892cb7f470d3c6249a95922feb4d329926"
+    },
+    {
+     "path": "Ego/Porsche/material_0_2.material",
+     "size": 1688,
+     "sha256": "ce69251ec4b008c692ea19536d48f00e02048829a45a78f784015a8516f114dc"
+    },
+    {
+     "path": "Ego/Porsche/material_0_3.material",
+     "size": 1688,
+     "sha256": "e0f057ea6fbd32a95175b38d0787308aaa54c271cea2cadfb71b50da07623e99"
+    },
+    {
+     "path": "Ego/Porsche/material_0_4.material",
+     "size": 1700,
+     "sha256": "8c6cc6cf0e4b42b9b9b5850ecb05c1c5371051b8d915c28621190256a06271bc"
+    },
+    {
+     "path": "Ego/Porsche/material_0_5.material",
+     "size": 1688,
+     "sha256": "0a731efb63c29ac2b7eefef897e7dd5a7cee9f7c27e84a52fe3ac13b2ff37480"
+    },
+    {
+     "path": "Ego/Porsche/material_0_6.material",
+     "size": 1688,
+     "sha256": "12b1d4f0989eb89ff1495d7394bcdeacd83b236de4d4a024134d3f184187c6c4"
+    },
+    {
+     "path": "Ego/Porsche/material_0_7.material",
+     "size": 1700,
+     "sha256": "175f1f08afb3c0af8ddb19b913054d5cfd538a10c39111ea21438593c9d1dbc3"
+    },
+    {
+     "path": "Ego/Porsche/material_0_8.material",
+     "size": 1700,
+     "sha256": "e1a39e412c8f3e7316675bb5570019cb60f9438bb747578e0d9ed180b9117170"
+    },
+    {
+     "path": "Ego/Porsche/material_0_9.material",
+     "size": 1676,
+     "sha256": "5b2f5da44a4f2779b178d97002dbf0e2f5339b6bb87f0717c993edc9383fa7bc"
+    },
+    {
+     "path": "Ego/Porsche/textures/Tire1Mtl.001_1_metallicRoughness.png.import",
+     "size": 781,
+     "sha256": "2381dd573734c764950f1ffe4c96fa2ba3fa7b87d1bc6269c69b593931573d0f"
+    },
+    {
+     "path": "Ego/Porsche/textures/Tire1Mtl.001_1_normal.png.import",
+     "size": 748,
+     "sha256": "bde923c453d393c657a5deea5b213c661e31076f421db5cc520362a2ba8f7fec"
+    },
+    {
+     "path": "Ego/Porsche/textures/Tire1Mtl.001_baseColor.png.import",
+     "size": 751,
+     "sha256": "099f73d0412adb1afcb9082fc39aef9b59c4861f704ddfe56fab841ad62ebf66"
+    },
+    {
+     "path": "Ego/Porsche/textures/TwiXeR_992_ID03_stitch_001_111111FF.006_specularf0.png.import",
+     "size": 835,
+     "sha256": "6e2996477922ee35bc025c89fb311a71aba22694f2e91f7fbd28dae4ba833dd6"
+    },
+    {
+     "path": "Ego/Porsche/textures/TwiXeR_992_chrome.003_metallicRoughness.png.import",
+     "size": 802,
+     "sha256": "64b8ac00a96bac889203393f3ae58af4dda4c3a4ab59732e9958ea62fcebd154"
+    },
+    {
+     "path": "Ego/Porsche/textures/TwiXeR_992_plastic.004_normal.png.import",
+     "size": 772,
+     "sha256": "e0b06c913f9fc27ba0f9f289a47e3c7199b66c80df3629d9dfc883852286de05"
+    },
+    {
+     "path": "Ego/Porsche/textures/TwiXeR_992_seat_leather.004_normal.png.import",
+     "size": 787,
+     "sha256": "1a32a676b2ab4edb5fd6893e65dc08ecbebd0b5cbfad8457a1b67452e957d871"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_10_baseColor.jpeg.import",
+     "size": 757,
+     "sha256": "a18df77708f15d0f7cc7d82667b58146ef57d01ac351888ffdbf82e9f36323b6"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_1_metallicRoughness.png.import",
+     "size": 775,
+     "sha256": "92119e54dbcb7d8e7b39c0420d60966d87d1e7b53c12a1742f6d21ae404c82cc"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_2_baseColor.png.import",
+     "size": 751,
+     "sha256": "22019f709c89f5e4dbff6e56f0b004c4dc0a2b456b2b904ee20f8b1a4fb966ee"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_3_baseColor.png.import",
+     "size": 751,
+     "sha256": "19ae505ac61161acd33d4ad925200b33e9c95898929f7fb92871256fa5b9b5d6"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_4_baseColor.png.import",
+     "size": 751,
+     "sha256": "a874fcb9590eac13645013f24e9d4a199af30f69513f0c7c28d50f4a9f3d64c2"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_6_baseColor.png.import",
+     "size": 751,
+     "sha256": "b719d21af3a2b8e5501d99b076c9ac5b3b8d9b13b28f73edf4fda1a1f204c378"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_7_baseColor.png.import",
+     "size": 751,
+     "sha256": "ae4f49ae95545fd1fe94f1dc9718d8d128acf9dda2fca9a2b9755acbd29c7392"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_8_baseColor.png.import",
+     "size": 751,
+     "sha256": "7f4460b21272307c7250f3f09221ec8ae879825d2d898424416eb34472bfceba"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_9_baseColor.png.import",
+     "size": 751,
+     "sha256": "8942ea2d7b6e9e6fe22707324b930aad2081a0fbff2c58a5c9b926de70e1fc72"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_baseColor.jpeg.import",
+     "size": 748,
+     "sha256": "b22bbc68214d28c9c92b32183f46c8af0d06911d5c2257d45601b1e221dc95e4"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_metallicRoughness.png.import",
+     "size": 769,
+     "sha256": "f627110f433b29163c343b9e774a7a698c9e79e8d0f253bfadf982aa8f2c534f"
+    },
+    {
+     "path": "Ego/Porsche/textures/material_0_normal.jpeg.import",
+     "size": 739,
+     "sha256": "eccb1d24f465ef1843d39c00815fb654b7006d81272cfa8d1162b79d8ac50231"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/Tire1Mtl.001_1_metallicRoughness.png-2dee2af1e7b2c4518abb06c00f81944d.stex",
+     "size": 23857,
+     "sha256": "b6dd869d98a5ec22388b784b5ba4a25e7ed057cac906e6c8b2b1418c1a8ed559"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/Tire1Mtl.001_1_normal.png-970c3d1949b7b52a62d9d7cb93ce5e23.stex",
+     "size": 1068655,
+     "sha256": "1b5573a02f614d16d43afb7cc9874b9696d4ee4f5e9fc425982b4f9df5043f4b"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/Tire1Mtl.001_baseColor.png-11d9ee198df7c5c460252b000f8daac3.stex",
+     "size": 115781,
+     "sha256": "32c85aafbf24f1448306b2e1fec615049b7d7c101d237acdbd0a407aab2df275"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/TwiXeR_992_ID03_stitch_001_111111FF.006_specularf0.png-d5d66d3da64074d81b2cc3ecfa1cc834.stex",
+     "size": 17528,
+     "sha256": "dfec61d1eaebd4f0b6d87cd8d2d5724849d9e576dea101e073a4be5f788ebe4d"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/TwiXeR_992_chrome.003_metallicRoughness.png-6603974c6ef7d41cb0ec5383a617ccb0.stex",
+     "size": 892931,
+     "sha256": "10f6241ba485dc70aaa79bbf3aedb69b98c134fac2bbf30ca68b894265756f22"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/TwiXeR_992_plastic.004_normal.png-83cb3f376bc5d9e8b667144de578b263.stex",
+     "size": 33511,
+     "sha256": "3f8ef9ad09c58d554f3208fa7affed729b7667e36704fd86e5d207e637a1daa4"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/TwiXeR_992_seat_leather.004_normal.png-836361c40a342cfa80c424ac4c67f750.stex",
+     "size": 33511,
+     "sha256": "3f8ef9ad09c58d554f3208fa7affed729b7667e36704fd86e5d207e637a1daa4"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_10_baseColor.jpeg-f1475a9e1a920d2502eb24ec1f1d94f2.stex",
+     "size": 5794059,
+     "sha256": "c8b2621c8df6adb55516274fc5806f1167b8af124ccf0886c88883947538424d"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_1_metallicRoughness.png-1f25435bbacba5e0d89a5dd84a16665c.stex",
+     "size": 1923195,
+     "sha256": "401aef252cd5b9f3fafae7ef4a11004b170e805c201a52bc4934c1111b5a73e5"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_2_baseColor.png-7aee94b94f1662242b910b07ddac3167.stex",
+     "size": 56681,
+     "sha256": "b18d41794043e0569d7d525a758e924124cde715e0014d09a430362e92ff9639"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_3_baseColor.png-20a8fbc07bb664e19b2d1388fd324667.stex",
+     "size": 718098,
+     "sha256": "1ad200d6246c5de47c87b469f0433105ced5c88c3937cf578f4df983464d2fbb"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_4_baseColor.png-4abe0cf616eb9df0e5336a6ca365845e.stex",
+     "size": 304408,
+     "sha256": "cab4bfaba2244f0ce69e926ce98af78b60ff7c69ba9753ab49cbc2dda2fd169c"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_6_baseColor.png-c4fb289b26b926f051ed7df962ab43d8.stex",
+     "size": 342926,
+     "sha256": "d4b1f0ad77f0dfc04924968e24485e69f28f2f564d962e66a01ba2aa61d400e8"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_7_baseColor.png-5931f98b55700f5b44564490273a4afd.stex",
+     "size": 160676,
+     "sha256": "3b0da7b8c18b8d9cf2bdcc13acead0d30e97d6176217484ac504e1c91e87a42b"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_8_baseColor.png-e2d3d9f5dc331b4b2ffb79879bf868fe.stex",
+     "size": 160676,
+     "sha256": "3b0da7b8c18b8d9cf2bdcc13acead0d30e97d6176217484ac504e1c91e87a42b"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_9_baseColor.png-6c55ea71e3e3f0647b5dee7e17690184.stex",
+     "size": 342926,
+     "sha256": "d4b1f0ad77f0dfc04924968e24485e69f28f2f564d962e66a01ba2aa61d400e8"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_baseColor.jpeg-da58b72f63a6e0fec5779fe758654343.stex",
+     "size": 3665035,
+     "sha256": "a36177f349f2989a65b697dd852ba232b87a002c8320d73a4dc09035b645b052"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_metallicRoughness.png-a1e20e2178d044db01d0f8049c6c5fd2.stex",
+     "size": 2042581,
+     "sha256": "88c710f16e9df997d89d96aeeac6abc67fecca5393120f9a55d515f00dee898c"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/material_0_normal.jpeg-4eef178c54a4d45f01f583ab8386a7d8.stex",
+     "size": 3994952,
+     "sha256": "cfdd295e22293215a53bd477f648270c6fb291cb6925df3fd13bbcbeae020f88"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/wheel.007_baseColor.png-025b5fd9b12f927cbebb017377669035.stex",
+     "size": 178402,
+     "sha256": "9a2ca9c3c4ca637fdcd8a483795c27edfe8b05816b8221d30fbca4b6451bb0a5"
+    },
+    {
+     "path": "Ego/Porsche/textures/stex/wheel.007_transmission.png-e293169a5dc737a04cab8e62037f8df9.stex",
+     "size": 150633,
+     "sha256": "04f746ebee7fe1743e83a9bd99c4f5bd6e652b478d7b14448d2bc197ba4505e8"
+    },
+    {
+     "path": "Ego/Porsche/textures/wheel.007_baseColor.png.import",
+     "size": 742,
+     "sha256": "1f1b89abdca0a8ca05b1665189766e595cae47482b907e8e9737fe972a4b203a"
+    },
+    {
+     "path": "Ego/Porsche/textures/wheel.007_transmission.png.import",
+     "size": 751,
+     "sha256": "b8ca04e47f30b52960575c41058ab903edc1dffea1e6d9ee57edb5ff4de3a9bd"
+    },
+    {
+     "path": "Ego/Porsche/wheel_007.material",
+     "size": 1739,
+     "sha256": "544ce814b87e727cde8121aaf9ca59e31af8222b00a3a3a66e60a0d9b4857e11"
+    },
+    {
+     "path": "Ego/Y/Model_Y_High.tscn",
+     "size": 40251,
+     "sha256": "5db05216be8326317b0042916e7ee6495af8dc388e16345f96c188e079b92ec8"
     }
    ],
    "needs": [
@@ -2254,21 +3820,1234 @@
    "preview": {
     "spin": [
      {
-      "path": "models/terzo/preview/spin_00.jpg",
-      "size": 91765,
-      "sha256": "a95768dac5475baf7c99fade14c152dbd83e5fcecf813db5050cfe6d187f3222"
+      "path": "models/porsche/preview/spin_00.jpg",
+      "size": 49630,
+      "sha256": "9be7ecfdb9b29b57b58e0009c26db36b5626ca81d4fc9a40e0013641d4426ad7"
+     },
+     {
+      "path": "models/porsche/preview/spin_01.jpg",
+      "size": 50752,
+      "sha256": "ffd91dffadd1d446a3d5884ea96519ed68782e981449000d1c9804ec3b5fe593"
+     },
+     {
+      "path": "models/porsche/preview/spin_02.jpg",
+      "size": 51256,
+      "sha256": "3fcdaf46e4739964d03823f7739163a34a16cd486e6563293efdef7c2e50d5f2"
+     },
+     {
+      "path": "models/porsche/preview/spin_03.jpg",
+      "size": 52006,
+      "sha256": "4b63d3625c4e5b517583fb2865b99785af6350fc21ad22450d30e99c12ee7b7b"
+     },
+     {
+      "path": "models/porsche/preview/spin_04.jpg",
+      "size": 52461,
+      "sha256": "f5f0e9770d8c01f38fc1c828cd05d1c7e48978306dfec08b06dee54c60c05fb9"
+     },
+     {
+      "path": "models/porsche/preview/spin_05.jpg",
+      "size": 53210,
+      "sha256": "bb2036de6d0498cd9f4978a4f6a9afe0488760ced13d80ca4e281fc6b582d776"
+     },
+     {
+      "path": "models/porsche/preview/spin_06.jpg",
+      "size": 54009,
+      "sha256": "a5e53cb630b793996b52268a2c9cab9f10dff927a286792f32d45e7ebd1d71a8"
+     },
+     {
+      "path": "models/porsche/preview/spin_07.jpg",
+      "size": 54095,
+      "sha256": "0c28a1f2b17a5a88e0a57d8e951582c3cdd215201e2fb4194a712ec6e10b97d5"
+     },
+     {
+      "path": "models/porsche/preview/spin_08.jpg",
+      "size": 54034,
+      "sha256": "7ba771141e588fcecbc05feb66db3ccc01fbb98390b41b3a94ba1eda9b851e27"
+     },
+     {
+      "path": "models/porsche/preview/spin_09.jpg",
+      "size": 53267,
+      "sha256": "4fafc33e6a4de24ff2475a3fc16d062a987287dd0dfb10615ea086ee8ef5dbe4"
+     },
+     {
+      "path": "models/porsche/preview/spin_10.jpg",
+      "size": 52783,
+      "sha256": "3dcc343dc4847851f539670ffef4e27aab851f31b23e7c0b8d1d3367fcce9114"
+     },
+     {
+      "path": "models/porsche/preview/spin_11.jpg",
+      "size": 52144,
+      "sha256": "a76ad315811870dd9faba305bb5f458e499fa782b9d7621fa48a95144a2e7a47"
+     },
+     {
+      "path": "models/porsche/preview/spin_12.jpg",
+      "size": 51538,
+      "sha256": "dcf8e904627120f2147e6017022eca595b641419d40b9820b5a761b4e6a8ffc5"
+     },
+     {
+      "path": "models/porsche/preview/spin_13.jpg",
+      "size": 50847,
+      "sha256": "2f2db311dc7a216e46edb59dcaea8e5287595afe74413f1769b82e688ed35fcb"
+     },
+     {
+      "path": "models/porsche/preview/spin_14.jpg",
+      "size": 50100,
+      "sha256": "ad058aa3abd6dd47f73eb7e77a241353bbaff36c25cca70844cfbae6b032ebed"
+     },
+     {
+      "path": "models/porsche/preview/spin_15.jpg",
+      "size": 49705,
+      "sha256": "1cdf874a5e1e0ee6486955cd93f17564943e792487604506aad1d0459321ff9d"
+     },
+     {
+      "path": "models/porsche/preview/spin_16.jpg",
+      "size": 49036,
+      "sha256": "8d1f31573c4f9778460aabb2a220a498393360827be92c95ca83af6eabd3267c"
+     },
+     {
+      "path": "models/porsche/preview/spin_17.jpg",
+      "size": 48146,
+      "sha256": "f85823b7477dd6771ba947d299f4448a529f6bf6ec64ee607f91519b2c585de0"
+     },
+     {
+      "path": "models/porsche/preview/spin_18.jpg",
+      "size": 47572,
+      "sha256": "bd5be718d81603f3484cf8f7d6018ab486ff883959358d9284f18a777b3c2671"
+     },
+     {
+      "path": "models/porsche/preview/spin_19.jpg",
+      "size": 46579,
+      "sha256": "c8f7b8bc093c7f67e37c1b90976cae02f9b6eaa91d542f1972370b155393eda0"
+     },
+     {
+      "path": "models/porsche/preview/spin_20.jpg",
+      "size": 45719,
+      "sha256": "6923e09ead592d937df0165a7de8a2804bea2ff09c54b735af517502cb7f9b77"
+     },
+     {
+      "path": "models/porsche/preview/spin_21.jpg",
+      "size": 44544,
+      "sha256": "2967aeea09df59320ae33246dda6ff54d0ccd1a7fcfd0549952fd3e1bf269fbc"
+     },
+     {
+      "path": "models/porsche/preview/spin_22.jpg",
+      "size": 43394,
+      "sha256": "4e5018265e69e517d1c8439b222f63fa1b17cf5f913d4b0008fd12b956e9ed30"
+     },
+     {
+      "path": "models/porsche/preview/spin_23.jpg",
+      "size": 41893,
+      "sha256": "9873405d4a7662b8b6f602de09b1d49b0fff0f5a181601ba5d3cd6a22f3889b9"
+     },
+     {
+      "path": "models/porsche/preview/spin_24.jpg",
+      "size": 39973,
+      "sha256": "14fba56ce5a10a8d9c4689f895704d5fab51e15a9e8d31317b07c62c71dc5f0c"
+     },
+     {
+      "path": "models/porsche/preview/spin_25.jpg",
+      "size": 37837,
+      "sha256": "2ad7275fbf25b8bdd5618af7543f2ed00bedff1332b3ddd23e8948a2d2d8590e"
+     },
+     {
+      "path": "models/porsche/preview/spin_26.jpg",
+      "size": 36375,
+      "sha256": "2d77a67b91163e92ee011104bbf2d23d05727181508b5255157c0ba45e99b220"
+     },
+     {
+      "path": "models/porsche/preview/spin_27.jpg",
+      "size": 35922,
+      "sha256": "0f03b96632f7a01e12f51bbf29d9aa5da5fafe7c18db88cb8454f43840307a94"
+     },
+     {
+      "path": "models/porsche/preview/spin_28.jpg",
+      "size": 36259,
+      "sha256": "acc8c67efd696d639efcfbfdfb1008bc2812e49a1611d678ed9b2691ec4d866e"
+     },
+     {
+      "path": "models/porsche/preview/spin_29.jpg",
+      "size": 37222,
+      "sha256": "9373e1d7ee4936352499dd1d0c91aa16a67e351416b518ca6cf967309b9073e5"
+     },
+     {
+      "path": "models/porsche/preview/spin_30.jpg",
+      "size": 39937,
+      "sha256": "a5b6256d2f0a4fc5e6051b13ea24c968775bf23f298d6a1a245c8cd3fda28249"
+     },
+     {
+      "path": "models/porsche/preview/spin_31.jpg",
+      "size": 42033,
+      "sha256": "434a34693b9bbd8bd1540ed6662c2fdab35c5b592627eab5686501214e9ba55a"
+     },
+     {
+      "path": "models/porsche/preview/spin_32.jpg",
+      "size": 43764,
+      "sha256": "55b986ba9656a16daadbccf33899d80978a34f725fdeb0ef5fc15a0eee99ed93"
+     },
+     {
+      "path": "models/porsche/preview/spin_33.jpg",
+      "size": 45066,
+      "sha256": "732f4edcb12a255478d66316d4aaa596fbc582a31508184dfa7aecf487536e1d"
+     },
+     {
+      "path": "models/porsche/preview/spin_34.jpg",
+      "size": 45430,
+      "sha256": "0dc16273cce7d9169a021fb6966fa3b95b1491c927a718d012f918cd704cdeb2"
+     },
+     {
+      "path": "models/porsche/preview/spin_35.jpg",
+      "size": 45981,
+      "sha256": "6467ba7d699dc29f5efe44c79cc0b9b7c978609d659e2efa4e64bd5de03ce0ef"
+     },
+     {
+      "path": "models/porsche/preview/spin_36.jpg",
+      "size": 46700,
+      "sha256": "835853aae8793df86c6133c491bc24982274fffd0d6818f75c7ca1909a5e3a83"
+     },
+     {
+      "path": "models/porsche/preview/spin_37.jpg",
+      "size": 47103,
+      "sha256": "2ba6e1833e181599adebb9beda71d167989b9549b32c7fd8b5b0bbf506a39d86"
+     },
+     {
+      "path": "models/porsche/preview/spin_38.jpg",
+      "size": 47304,
+      "sha256": "a188a90ea9ee9196edce4b9aa2e5084a3e1e744a301e3cb97af5ea0afbcc2e12"
+     },
+     {
+      "path": "models/porsche/preview/spin_39.jpg",
+      "size": 47539,
+      "sha256": "59b7b9a49718f62996614a001aa9e3516c185fa8069163a49b94885d086bb81c"
+     },
+     {
+      "path": "models/porsche/preview/spin_40.jpg",
+      "size": 48243,
+      "sha256": "6b0f7cd4d35a312afa9bb6e511a9c60da02d5f207fd447ee1e0c46d889008ef1"
+     },
+     {
+      "path": "models/porsche/preview/spin_41.jpg",
+      "size": 49100,
+      "sha256": "e9122e9dcf41d8456e3f6794eab3980a6dcc832d45b15e2c20100b46c5be40ad"
+     },
+     {
+      "path": "models/porsche/preview/spin_42.jpg",
+      "size": 50396,
+      "sha256": "0e64a160c3cea726b00b80fd8f444625d270b7642e33007c50e5ee594914d880"
+     },
+     {
+      "path": "models/porsche/preview/spin_43.jpg",
+      "size": 51173,
+      "sha256": "bcfe87d959f4943e4a44bf23de65728d92f11ad0a78cc5c2b4797c2245116e71"
+     },
+     {
+      "path": "models/porsche/preview/spin_44.jpg",
+      "size": 52146,
+      "sha256": "daaeffb945adcbcee97f8156aee6d65ca96109ea6f6900c4f0ac5dcf36dfb465"
+     },
+     {
+      "path": "models/porsche/preview/spin_45.jpg",
+      "size": 52513,
+      "sha256": "4599824c229dc897587fef4382033cff2919f20253dc63275d9822f86156efc7"
+     },
+     {
+      "path": "models/porsche/preview/spin_46.jpg",
+      "size": 53424,
+      "sha256": "d5c835decb9a0428a258b2d42a690bcfe5bfd08bd9e095349649a6dc9571a819"
+     },
+     {
+      "path": "models/porsche/preview/spin_47.jpg",
+      "size": 53810,
+      "sha256": "8904485181989e46e5e4ef3ad0dd3e2164c5214f2d88665546f3d5fbf3dc8018"
+     },
+     {
+      "path": "models/porsche/preview/spin_48.jpg",
+      "size": 53706,
+      "sha256": "091dffaa60e79fc5d823c177cedbee1651c1df5ea5ac1898d15052782c404e0c"
+     },
+     {
+      "path": "models/porsche/preview/spin_49.jpg",
+      "size": 53754,
+      "sha256": "c1b5782bc97a40062166b0a431dce6bfc3f32a9804f597ab3bc8c7b790b360fc"
+     },
+     {
+      "path": "models/porsche/preview/spin_50.jpg",
+      "size": 53558,
+      "sha256": "008ea78bc96127c0b3fb5004b2c02084f36a76f82c6f9421b9e55da283fa8521"
+     },
+     {
+      "path": "models/porsche/preview/spin_51.jpg",
+      "size": 52971,
+      "sha256": "562ea0f3726305b95544cd116ee376c36d9df6174542dfddd30930f9b9f45c1c"
+     },
+     {
+      "path": "models/porsche/preview/spin_52.jpg",
+      "size": 52031,
+      "sha256": "4dcf2eb5aaf1befb63443843cf8ac4f1bf7d4faf4928eadc5ef7c3eb99d773ba"
+     },
+     {
+      "path": "models/porsche/preview/spin_53.jpg",
+      "size": 51307,
+      "sha256": "adf4dc363912110b7b1209b048b47d5c2a9403a972682ec45b7008ac01e30719"
+     },
+     {
+      "path": "models/porsche/preview/spin_54.jpg",
+      "size": 50151,
+      "sha256": "032e0801c6f81c497103003fba313a42a21dbb011d34d78623815be76e4a0062"
+     },
+     {
+      "path": "models/porsche/preview/spin_55.jpg",
+      "size": 48788,
+      "sha256": "947fd00537b2ce37c877ba429f4b95bdffe95428f09f9d5696088176f18aa575"
+     },
+     {
+      "path": "models/porsche/preview/spin_56.jpg",
+      "size": 46944,
+      "sha256": "946cf4415222b2c1dab2468a2d02495b8262ea7fee32d0434b8763e24d3ce482"
+     },
+     {
+      "path": "models/porsche/preview/spin_57.jpg",
+      "size": 45175,
+      "sha256": "cc81b6d409144045b71b18aad9f746d8cda9336e28aec551da5ace090d0aecc3"
+     },
+     {
+      "path": "models/porsche/preview/spin_58.jpg",
+      "size": 42919,
+      "sha256": "10164434cc0340eb010d4bdfa59c93d13abe5f132dfef618923e77268e7e5c28"
+     },
+     {
+      "path": "models/porsche/preview/spin_59.jpg",
+      "size": 41221,
+      "sha256": "5eac6e35b8ac6382cb4fc4a83ffa7c25c623f0bd17d6b4cb0a8d8a4daff04639"
+     },
+     {
+      "path": "models/porsche/preview/spin_60.jpg",
+      "size": 39114,
+      "sha256": "4b34d556b068319b4b2e35de446111c9ceebc07b1f2e94fecbe4fe5628c0534f"
+     },
+     {
+      "path": "models/porsche/preview/spin_61.jpg",
+      "size": 36699,
+      "sha256": "4eff5ad0ba538e93c28cd5faf2795861ceb44e09fcb4b970eb7253b1c51f544d"
+     },
+     {
+      "path": "models/porsche/preview/spin_62.jpg",
+      "size": 34978,
+      "sha256": "43104838ba5b5be87623cc6dd01584ffb1b2340baa1ca726781ff985c432b8eb"
+     },
+     {
+      "path": "models/porsche/preview/spin_63.jpg",
+      "size": 34873,
+      "sha256": "a58b23164fa500fea8ee7dce5a77714aaec3bc495ade97b85b47413d21147702"
+     },
+     {
+      "path": "models/porsche/preview/spin_64.jpg",
+      "size": 34808,
+      "sha256": "23cd9aad64499eced887fb2f5ca9c320f7c76fbda09fd5f3559784941955fc34"
+     },
+     {
+      "path": "models/porsche/preview/spin_65.jpg",
+      "size": 36042,
+      "sha256": "996b6a7962a52856cc070c5ce94356ed8c10a441c0a440e03637f37ca8898839"
+     },
+     {
+      "path": "models/porsche/preview/spin_66.jpg",
+      "size": 38205,
+      "sha256": "7c17eab0da0232c39fa24aebb56cad242bc159f054f0823dd7fccb180de3b3f5"
+     },
+     {
+      "path": "models/porsche/preview/spin_67.jpg",
+      "size": 39767,
+      "sha256": "980ae15eab9557c7fd54fa19b40f594e3d9bc30d19b78c78954a6a47275a34a8"
+     },
+     {
+      "path": "models/porsche/preview/spin_68.jpg",
+      "size": 41941,
+      "sha256": "861916d99ebb0142751bce3f534c2a7d257d7ef119cf4f3cb1d9077e6dcc2480"
+     },
+     {
+      "path": "models/porsche/preview/spin_69.jpg",
+      "size": 44179,
+      "sha256": "cd7c14932ad7d2e0b7fe2e936fa72d68389ae9be05c3c1356f1e582662b299a3"
+     },
+     {
+      "path": "models/porsche/preview/spin_70.jpg",
+      "size": 46192,
+      "sha256": "ac1b5a623d62f158fc38dafd5ea424638a25d1ec959ba5d2ce57740048c3c2e9"
+     },
+     {
+      "path": "models/porsche/preview/spin_71.jpg",
+      "size": 48018,
+      "sha256": "7e3387d768dd2444ee0af7b9d4c52d4c7486614f268c588ed33c4cf327b6d34d"
+     }
+    ],
+    "shots": []
+   },
+   "download_size": 33082156
+  },
+  {
+   "id": "dallenbach",
+   "name": "[Dirt 2] Dallenbach Special（老款 Model Y）",
+   "version": "1.5-y-old",
+   "author": "VuckyZ / old-Y 适配",
+   "description": "[Dirt 2] Dallenbach Special 模型 by VuckyZ (Sketchfab)，CC-BY-NC-SA-4.0。适配老款 Model Y：保留原车贴图与颜色，金属度按车机环境压低；车轮静态。",
+   "changes": "v1.5：补尾部刹车灯/转向灯/倒车灯联动；源模型没有独立尾灯件，因此在车尾增加了小型灯组并随老 Y 灯光信号亮灭。四门/机盖/尾翼/大灯/动态轮毂保持。",
+   "root": "models/dallenbach/resources",
+   "pictures": "models/dallenbach/preview",
+   "requires": {
+    "cars": [
+     "MODEL_Y"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
+    ]
+   },
+   "files": [
+    {
+     "path": "Ego/Dallenbach/DallenbachVisual.scn",
+     "size": 510047,
+     "sha256": "020831f1b3f1fcf1087a0838c34c5992a762c21f6cf6a4277744c698c8d3b944"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtBrake_Off.material",
+     "size": 1559,
+     "sha256": "860f750aaea8572de240a14eda6d45e27c95015706ee223b467149181b86ad68"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtBrake_On.material",
+     "size": 1739,
+     "sha256": "7ee4a3d5cb8cf717409e8e3fc8013df4be313f3bebbf79983273d43ba6c5be14"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtDoorLF.scn",
+     "size": 29885,
+     "sha256": "3547290338457d73134dc9c1f28ca30666b515ee1fd9858782e8ea340d6a2a39"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtDoorLR.scn",
+     "size": 21045,
+     "sha256": "93f0412f28d373189c89c3776c77a50ce733294a8b6a7b4d9ac3f2e07adf78ad"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtDoorRF.scn",
+     "size": 32117,
+     "sha256": "897a161005fa40d9c424c955a8839d35c1a5ca2bd1d515f63e498442f3530394"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtDoorRR.scn",
+     "size": 21165,
+     "sha256": "0a67e9fed10a1c598dbfc25c09abaf25ef307e1d2a84510196b49b248bf529cb"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtHeadlights.scn",
+     "size": 19409,
+     "sha256": "4938277296b681cd244cd81c7f84ec0d6e0eebfe34f8036ba7ed3337bf276307"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtHood.scn",
+     "size": 18475,
+     "sha256": "95854e2c73feddea176fcd121abeb6660a6653346cd1b3ded3a3de76176e5ec3"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtRearLights.scn",
+     "size": 3571,
+     "sha256": "661c10fa8a3d0f98a495eafe6419baf55196dbb90229691510cc0a3d8db05e2e"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtRearLightsSync.gd",
+     "size": 823,
+     "sha256": "567f514296cdae284c27cabe16c3ec5b4ed1a3f2f27560c99a804fc474c2e8d2"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtReverse_Off.material",
+     "size": 1559,
+     "sha256": "2cafd60d8dc2aaf390b8ba5c399a1886e63a02ad400654669529a3ed6773be54"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtReverse_On.material",
+     "size": 1739,
+     "sha256": "d3e1bc13bb1d2e162a8a26a918518749d519a7a087ac63996d0e83ff957b9645"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtSpoiler.scn",
+     "size": 93455,
+     "sha256": "2c1128277e15acec3eedce30ebfb32929b726987da082e93730a7d3c249a00d5"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtTurn_Off.material",
+     "size": 1559,
+     "sha256": "7be8bbf2e364dfe360a0a69e652e873abc98aa0c23d9d647ad1dd01760e34038"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtTurn_On.material",
+     "size": 1739,
+     "sha256": "17b16e0c8fa5203c9f750c44b0274f29996cf3ef901057ccb358c907b8931b5d"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtWheel.gd",
+     "size": 329,
+     "sha256": "603ebc7b1588731b59870be962721afc6aaaa00b9e69460263bf5cf9153f2551"
+    },
+    {
+     "path": "Ego/Dallenbach/DirtWheel.tscn",
+     "size": 638792,
+     "sha256": "9c842a3e90c996310d592ab90ca78bd7bb1913cb0f3c2b35e5859ffc061b5499"
+    },
+    {
+     "path": "Ego/Dallenbach/Empty.tres",
+     "size": 787,
+     "sha256": "6e55bc9dce537baf963ec845a228ffafb4a4baf0ae647561430f3d6f31a6bc35"
+    },
+    {
+     "path": "Ego/Dallenbach/EmptyBrake.tscn",
+     "size": 64,
+     "sha256": "5a1f60079610fa77c1a04c654149688fc669b964355c72ae05067c196fedd880"
+    },
+    {
+     "path": "Ego/Dallenbach/EmptyWheel.tscn",
+     "size": 362,
+     "sha256": "322e1cf4a0936e88484515ba173994701bb5c9350eef8871ce5b8e45d2b499a0"
+    },
+    {
+     "path": "Ego/Dallenbach/HeadlightsSync.gd",
+     "size": 334,
+     "sha256": "66a741c71571627060c5d8c8bd05e2ff07bc37a6c26f31f1e61a1ad5856c8e31"
+    },
+    {
+     "path": "Ego/Dallenbach/Hidden.tres",
+     "size": 206,
+     "sha256": "e717e1778e7e975aee2014b64d8bdd9f368e843aa2406ca51a7ccd823dac1478"
+    },
+    {
+     "path": "Ego/Dallenbach/LightOff_mat_2.material",
+     "size": 1822,
+     "sha256": "0d32048dc3f210053621a2c9a605281de82fed74f9399cc639d9d513f23d7c1f"
+    },
+    {
+     "path": "Ego/Dallenbach/LightOff_mat_8.material",
+     "size": 1786,
+     "sha256": "dbd6acba4b9e721f51b86cf2b1c1a83726638d3fb499f4b97a5e783d9427fd10"
+    },
+    {
+     "path": "Ego/Dallenbach/Wheel.gd",
+     "size": 320,
+     "sha256": "412ebe34f1374e6841cbe3e31b633e98bb94d3c7f38ad964bc2f738c66134065"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_0.material",
+     "size": 2078,
+     "sha256": "8431d52304eb9bb569f17b9e691e2e7586c3f271771cbcb69885a14b3785de6f"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_1.material",
+     "size": 2078,
+     "sha256": "c4aa24bfe1f93a4582b82f0580269555ec93d2d5ba310a222e3ce97fdea528d4"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_10.material",
+     "size": 1664,
+     "sha256": "fe0fae658887c3342a799a1e367fd8eb9984e84dd33c31681ce6f29757ef9124"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_11.material",
+     "size": 1947,
+     "sha256": "c06b38a9045879302c2dd237d5e05727c2c91b41c5e8f29c84713b2a58488a87"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_12.material",
+     "size": 1935,
+     "sha256": "ecf8c0673c22d0fe33a68bc792c16f15002cd0b8c81cecbd2d09a0247f68847d"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_13.material",
+     "size": 1935,
+     "sha256": "5440aa2a29af0764a8b115a72123ed52e1a99b60507476e240a6ac92d8f57b64"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_2.material",
+     "size": 2097,
+     "sha256": "678ea01714e5841afccef953c3a064019c23b561556571379c2139efb90c26ed"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_3.material",
+     "size": 1927,
+     "sha256": "d13dd0bdba7f8566c3e872f0dd032a83fb5cb97f20736eab7f5c794b35dd346c"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_4.material",
+     "size": 1812,
+     "sha256": "ef3ea31d9d554af6f309e039957c18663aa03928b90e20e88a9d7c7abb2e9576"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_5.material",
+     "size": 1591,
+     "sha256": "40a9b324acf90f4501e251e365f29a2b8c25d21194fa16d69c08b63f37561bb5"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_6.material",
+     "size": 1824,
+     "sha256": "eaa5fe3300bb0892218ea0c9e46af24eb098b6ea6c437238ebc5089509026eb7"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_7.material",
+     "size": 1591,
+     "sha256": "616fe8c019801ebd5f9203086aa61eff8721026e0e3d5df4ec284af28758890c"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_8.material",
+     "size": 2061,
+     "sha256": "abfd721d9f28f80d4b71303d3e4349c0c52eb9b0c1a683bba0aa17878bbd93b9"
+    },
+    {
+     "path": "Ego/Dallenbach/mat_9.material",
+     "size": 1697,
+     "sha256": "a79901d6d7ef96da0d29d13a692bb17964aae51b070202f987dc432f66b2b8a0"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_0_baseColor.png.import",
+     "size": 739,
+     "sha256": "05dae5593696afdf44228bd935e68bb15cff8b9d7587a51723618a680f3c2772"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_0_metallicRoughness.png.import",
+     "size": 763,
+     "sha256": "6ef39abe64267df4980ce7d4d087d85700fd25948b676d7fb4db2a18a13a358b"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_0_normal.png.import",
+     "size": 730,
+     "sha256": "f982abd2940dffe549091e212f1201e7363bf76556820569c6ec902adc4267b8"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_0_specularf0.png.import",
+     "size": 742,
+     "sha256": "2776230457f98e033510a81ceb823a29f90a0a8455643bbeabf4c8aa84f24536"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_10_baseColor.png.import",
+     "size": 742,
+     "sha256": "a764e2fef079d533519db2e4d37104f31c7a183a5d8b65e559d1a62fa95606bf"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_11_baseColor.png.import",
+     "size": 742,
+     "sha256": "1e8640e8fc501a92e5dc49bad95026dfa300d3c064a0a312604799b47608d28f"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_11_metallicRoughness.png.import",
+     "size": 766,
+     "sha256": "a1a7e2ee91c9431763ec7b5ae4c1a7a85dbe01e014edd8e9a1b4dd2cbc96ff25"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_11_normal.png.import",
+     "size": 733,
+     "sha256": "d21a62bcc314ea09a5566c7bd08b3e49ac590fbef5359df441cb6ed3b5d297f2"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_11_specularf0.png.import",
+     "size": 745,
+     "sha256": "76d3f5254b2ca0dfc9a1a2fbb46d90fb30ac72b88436c3051b56321d1d66fb5a"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_13_baseColor.png.import",
+     "size": 742,
+     "sha256": "cec76c1783c44b8ae820c320722eeb7f8a3759ae7019fc71ba4ec6c8ced4acca"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_13_metallicRoughness.png.import",
+     "size": 766,
+     "sha256": "badbe42f0537f38790e0f4c82c5a5faeba8afe74d7c2058ff4a1f831c8c81194"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_13_normal.png.import",
+     "size": 733,
+     "sha256": "92bf936345e2711b167356f938f8038a090bf371f24b7a7fdae0567462a1ba8a"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_13_specularf0.png.import",
+     "size": 745,
+     "sha256": "d4a7a37a9b9919700630f0456a92a3478df731a619b875d949f42a0b210c67c1"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_1_normal.png.import",
+     "size": 730,
+     "sha256": "fc9143e8bc43fcab94344bd4da95b958ca2f25b48e3ee2c6a73657311e8d0660"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_2_baseColor.png.import",
+     "size": 739,
+     "sha256": "93f495b507c99f6e6dd458e80948383f408d7ef44581976547f7ecdd20051ac1"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_2_emissive.png.import",
+     "size": 736,
+     "sha256": "950e63a4b05870d516e45a417bcc4970580334c0711e70624cbf80d732c96f8c"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_2_normal.png.import",
+     "size": 730,
+     "sha256": "d3f45b1f821c646a1f5c2afe8b08b8496c390bd100223a4f3f15fbad674d40d6"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_2_specularf0.png.import",
+     "size": 742,
+     "sha256": "0874d48f992946528a909159e032e8c3912bc8369a8f54e34293cfb243ad7e47"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_3_metallicRoughness.png.import",
+     "size": 763,
+     "sha256": "9227b2a88ef7bffea28f1e9ad9fd46dded8b91201a199ac2bd0ec9c538b316e1"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_4_baseColor.png.import",
+     "size": 739,
+     "sha256": "6a18969a3ded9378bcc7f4c9f45b665f7d192ba8cef08b5eb25b8625fcbba81d"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_4_normal.png.import",
+     "size": 730,
+     "sha256": "5a7f52ca605ea91ef44bd3bd56fcc40910536bcc2a67e640e44cfe626113fed7"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_6_baseColor.png.import",
+     "size": 739,
+     "sha256": "0b5aeb1b554503359570ed279a802357cf6337b6fe6ea90066daa5a698686b0c"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_6_normal.png.import",
+     "size": 730,
+     "sha256": "27284f434c1ae060571a434c3e511ccba22f1e4ef7b935aa4d59cdfc2f81b0ae"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_8_baseColor.png.import",
+     "size": 739,
+     "sha256": "aea30bca6d5311866a60a5dc2ae6211383f241643cd5e24da1e5f1d8b8744974"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/mat_9_baseColor.png.import",
+     "size": 739,
+     "sha256": "2559bad3684f7e0f1de06cb3190f4240783b8cc0e09d04c0d34e94439973e9b8"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_0_baseColor.png-e01df61027d226d46954dedbc2a2168a.stex",
+     "size": 3074831,
+     "sha256": "face919872bb4093d04feddf44f1d0c704d0b41a9460a71fe02b5c0d1e5beb47"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_0_metallicRoughness.png-7a619769f283a83709bb89f9593c8b53.stex",
+     "size": 357159,
+     "sha256": "6555c9afb54f54488d79122ac6536f3d6839ec83deb90ce3f81a0bf82f6a4ecd"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_0_normal.png-830df8c1c3cae8302403b7eb01983047.stex",
+     "size": 436177,
+     "sha256": "0a4d01429dadd6f242dd27361f1443bb6104ce2dac31eedd930b21ff96dcf48f"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_0_specularf0.png-75bc8dc62c35194b5454015ab0a61b4e.stex",
+     "size": 306538,
+     "sha256": "4af557b30b6af2877f995e84410ca930dac25c5003648d39d9dff89d48efb302"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_10_baseColor.png-b2b5836dbebbc4385c8a796829576c39.stex",
+     "size": 209600,
+     "sha256": "135f9b5518309096b1b4e5fed1c3b83421bf6a7fd1a74787752745763aa0e0ed"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_11_baseColor.png-1875800c964697682fd06d0c93724429.stex",
+     "size": 302303,
+     "sha256": "4265a9cc7c8cb68a0c38900ef08599d44bdeb9264cb830d4c7196b042927ca66"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_11_metallicRoughness.png-0b28a20d5ac6984ee77efa4a5500871f.stex",
+     "size": 61443,
+     "sha256": "7379fc73cc41b9859543fe682568494c7a58c037edac5502387029230493cdb3"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_11_normal.png-52360f4f22f0183ea6547b1567b29693.stex",
+     "size": 145852,
+     "sha256": "d258fb5b0bae18178650f6b4a8d60e8a826cd88e4c52b06cbc70cabc8528d686"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_11_specularf0.png-8ffeee65b6efa7dc2927764a6250a45a.stex",
+     "size": 162044,
+     "sha256": "41ffdc2beeb0b0036786730fe51525bf6cb44aeca40a72e3ce9c5133dd2906f4"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_13_baseColor.png-46d49c77b98a917996c6befec027d132.stex",
+     "size": 180697,
+     "sha256": "5e403073ff5a3961ad5196ad7d0730f914419c2cc16cad6177cc80226d9ba1df"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_13_metallicRoughness.png-0f78ac6bed6fa6a9231667bb341201ce.stex",
+     "size": 29407,
+     "sha256": "70e9073021f79ea1bf8efd12159965dbc0b10aea3f841d42456de464bbba5ae7"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_13_normal.png-5df899b07da5c3f36427a5e02af6ba7a.stex",
+     "size": 66153,
+     "sha256": "a1507a88844e30a3505d0d7744ac8e51cdd62237706a13d1ef86bf24ed227665"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_13_specularf0.png-2397262f31cae4b7602d01806432bfff.stex",
+     "size": 91015,
+     "sha256": "db6027262332ae6a440c6a81c199afb4011b4e456b3c682917f64cbedd1a6c70"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_1_normal.png-87c666cba30cb4acb15fb46d1f7ea123.stex",
+     "size": 436331,
+     "sha256": "cf6395fdbf45570194acc133e3a8355a77f61c49b6779ef59a8220505775b22a"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_2_baseColor.png-5401a90e48ecf1ab2a5fa029e8907484.stex",
+     "size": 248112,
+     "sha256": "9a3203a21ebdabceb02b685fd57b9efd242d318ec6654366fae54b877c55063d"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_2_emissive.png-b20951db1490af5b550e1ef4231422b2.stex",
+     "size": 22945,
+     "sha256": "652c89b535a74f330a6b908b2611ce66ed07b0d5bc82a54cdb733cabc94d6648"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_2_normal.png-4aadf8a0433310d633fe463e532d4276.stex",
+     "size": 38360,
+     "sha256": "1b92e1f105cbc0c4b5e76b4f10c454f18f90b08c53a31e0729c0849479a0ef37"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_2_specularf0.png-bdc42ced30929983e4018440852ce5ff.stex",
+     "size": 19810,
+     "sha256": "18e3012e4c0a08660af3ef2b56fb9e0a352a947d0b0e80fdd8642d4c543e3471"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_3_metallicRoughness.png-d3b1d406b3315e5e8ffcb787ec8c3529.stex",
+     "size": 639331,
+     "sha256": "bc39fbedbce395a6861ad7d102a5e036ad2a456a7eb30a3b3f66b587191ec471"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_4_baseColor.png-3c7a208ac39c8c6c29053819e525e54a.stex",
+     "size": 197550,
+     "sha256": "2dbaeab5a94123656aaa6d2ee4bcaa1c5d39ebf1b5546112617ad2af790f96bb"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_4_normal.png-fb7da1fb32e5bae427d7a7678ea4b92f.stex",
+     "size": 134238,
+     "sha256": "e962a0e276ad7c8e2bc5bf839a57cb8001e683b7594eee27c4fb4336984456bf"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_6_baseColor.png-45f4a31ca9fdfb6a7718f0a94de0503f.stex",
+     "size": 71862,
+     "sha256": "c7ed64d0cae243fb80559c0e64f12dcbcd888c2e76d5b8ca69db01989ba45577"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_6_normal.png-60458d00818d7fc4bcca55d25682aae4.stex",
+     "size": 79381,
+     "sha256": "7d35cf64ad3c4772b192bf43b5bd7d0a897979e337c4aaa6fabd7ba8496544d5"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_8_baseColor.png-08c6267668f6b45ee60f90b8793239c4.stex",
+     "size": 189852,
+     "sha256": "7bbe18a7d0336844b58616dfb67b486eb571a98f6246bb16c1cb0454f3a84ea3"
+    },
+    {
+     "path": "Ego/Dallenbach/textures/stex/mat_9_baseColor.png-2008194b54f06c2f267ecae06be058ce.stex",
+     "size": 407571,
+     "sha256": "93a3b6623870bb13e68c5929aa06328061616f1fb77f5c653f7834f0d26185a3"
+    },
+    {
+     "path": "Ego/Y/Model_Y_High.tscn",
+     "size": 42567,
+     "sha256": "74d24b6fd74da93643349ed955519386702f3c1afac29624744f63d8a3c80b4c"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_Y.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/dallenbach/preview/spin_00.jpg",
+      "size": 64915,
+      "sha256": "142d0e7cec463a6c83cc3d7524c466f025563fb89f942e832e532886d4111662"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_01.jpg",
+      "size": 65090,
+      "sha256": "1fc10379f0caa50da63986251ae0c8fbbbfe351a5de4b69d5d7f3f74ec7445dd"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_02.jpg",
+      "size": 65205,
+      "sha256": "a71c08d4790822881c0c4030c364afd283dce18b4d936e183b1e306acba9a95a"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_03.jpg",
+      "size": 65172,
+      "sha256": "98cc9d7e0647507cc0c84069b194d26eb0b963fab0baccb1594f578a7da23fea"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_04.jpg",
+      "size": 64206,
+      "sha256": "cac4c4b6fdc705340dada720aa70b134bcc00be9b0cdfeb7d0f4a4c63ec146d9"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_05.jpg",
+      "size": 63288,
+      "sha256": "e9a3a68b2c91c0889296094cdea0df44db71bbdcb6ef82e3e8c14b0c225efdc2"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_06.jpg",
+      "size": 62215,
+      "sha256": "9325f7352bc0c078d14ec282400fecd99ed11980206ee22af0c130e96c54b115"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_07.jpg",
+      "size": 60988,
+      "sha256": "da7f4d00215ccd3dcf3f9f05612af1f6acd8e259fd22ce18c5cf415cb126b711"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_08.jpg",
+      "size": 60216,
+      "sha256": "bd0d0dc22b545143b2bbaf28ff6e409a4e3f7bb274fef12d84aea25fe4534f2f"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_09.jpg",
+      "size": 58768,
+      "sha256": "3e3b04cb303d5b0acbd79c03de6d0dd24c0c2cdbdd5b01b3c070853c6537f922"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_10.jpg",
+      "size": 58185,
+      "sha256": "30a7e8f3534e3f9df264b72d709d1938cfea87f95bb30eb1bc462995504c8c8a"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_11.jpg",
+      "size": 57488,
+      "sha256": "7f6a27c01e8298f3b3e390c5b51814416e9b1c6845f38f57aa113771076f2029"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_12.jpg",
+      "size": 56310,
+      "sha256": "74a3a302833f4425eaf8cfb337785f449c3d8587ae3a6d5af7b4498484ba6894"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_13.jpg",
+      "size": 55570,
+      "sha256": "612f18e59c0935c39a684d2833290b27304080a7f496e6f15ca0b1acc23c49ee"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_14.jpg",
+      "size": 55468,
+      "sha256": "828c57a2537ec810ed0cc976b4fc0cd76470f1aa185acf3621b06f39e9d38819"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_15.jpg",
+      "size": 55381,
+      "sha256": "85c47d7b8aee9441bc616d1b5e82fa3ed0e1748ad053efc1994cef8915eb820a"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_16.jpg",
+      "size": 55438,
+      "sha256": "4f4ed70eb6e0f3abb008580b7c53c9a532b869bb17c04a7674f968a0e55cbbe0"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_17.jpg",
+      "size": 56421,
+      "sha256": "0766336ed36545221611dd1a081ec41590bb66143162b6ff15afbaa169510df2"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_18.jpg",
+      "size": 56613,
+      "sha256": "70d5972d30716bd33ea5e579690470f66880a6ce57ffc4356845b07f2f9d012c"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_19.jpg",
+      "size": 56988,
+      "sha256": "112bb0a28a54382cf78dbc44ef7d7c039d05316e93fcec56cf09501f09f67173"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_20.jpg",
+      "size": 56150,
+      "sha256": "d6769d06f20344ea8ebaa5bdb7d9b6036a35553c0952af359b5b6e2a18d89eb9"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_21.jpg",
+      "size": 55000,
+      "sha256": "2c10b5b46885d184b34b672908d8cb6961df20f82f5583961415fba5a3964118"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_22.jpg",
+      "size": 53553,
+      "sha256": "60d17dfcd58c9c8ca511bcb44ca7c5bfaea02ce86f93dd868fa43df50ccfc89d"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_23.jpg",
+      "size": 51722,
+      "sha256": "94c52615d1f94675cdcd2b6151651770dd5ea8e84b99be6f0c973732ba60f58e"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_24.jpg",
+      "size": 50723,
+      "sha256": "bd101b807c28d718e306bc2a6bf686c31c5943269c92f696501764efcd9fbb38"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_25.jpg",
+      "size": 49004,
+      "sha256": "d8244136fbf2736b58023c02fff54ab650c8b4fff12fd4634a38d54d16eb4772"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_26.jpg",
+      "size": 47485,
+      "sha256": "c7d8d914cc4ec7280a95c5a79c74d092b427b9d72746db1f2b40d2d3fe34ca5a"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_27.jpg",
+      "size": 47604,
+      "sha256": "c4c7d38e3f05f2617891123564e6301ee7c36811b18d471fa5c42e4fa2e93fc5"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_28.jpg",
+      "size": 47962,
+      "sha256": "8f6fb3deef7766efbbd6b74c6ed2f6a80859f2f367442579539efded02859fd9"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_29.jpg",
+      "size": 48534,
+      "sha256": "6daf3a1d41b46c3508e2ecaf2d91eeb947385d048c16f28d3a8e17c47f470a44"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_30.jpg",
+      "size": 50670,
+      "sha256": "c8f447aa32df1995cb46bf06533bf146588feaf2d53350bdf7a71d242b23c392"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_31.jpg",
+      "size": 52070,
+      "sha256": "20002d823c922f40b83283baf167bab6b79e4ffef692070559f0285dd97d0da6"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_32.jpg",
+      "size": 53769,
+      "sha256": "e4de11405b7bb041cd348e14c35c0555119593626efe23c703402244101c5903"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_33.jpg",
+      "size": 55365,
+      "sha256": "5d0099952fee011a0f588f70573600bb2215fe582cd4e4d4e1b3f99a52242bca"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_34.jpg",
+      "size": 55859,
+      "sha256": "13d22dc2b4ab8a6ec3ea22e490b7047ac9a180d8c0896e29a846f111a21c695c"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_35.jpg",
+      "size": 56700,
+      "sha256": "6d25474d63886814e6519e4431b3e78eb55ed21c3fcc975f73a8e57486b2083f"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_36.jpg",
+      "size": 56601,
+      "sha256": "2b9f0eec6bdf82ca1d2531e063d9af8f87b794dc8b853c19fc85007b93a640c2"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_37.jpg",
+      "size": 56069,
+      "sha256": "1446be8288a8652e770494c86c38049692f3efafd5ff8cafdfcb3c45b16d7be6"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_38.jpg",
+      "size": 55270,
+      "sha256": "6da1520e05d5a8f96ad29f623a105ab7fb361f84448e32807de2db32f918f67f"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_39.jpg",
+      "size": 54513,
+      "sha256": "fda6859c7903236d67e5ebb43287cc57ee42389c2deb4159eaefa5bb603826c0"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_40.jpg",
+      "size": 54361,
+      "sha256": "0e75e2e3543adbd78d16e1f937f99ec898440bbed8dfd5a0cd75649cfe0e5606"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_41.jpg",
+      "size": 54241,
+      "sha256": "e6aa26b82cd0f470d3098ce0eef96e6d6f0606d7c20149b8f6567faeac813720"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_42.jpg",
+      "size": 55008,
+      "sha256": "03b1e8461d5a7b93d90f2485b96de370b43bfc761ea262e7e4fab959baadf3e7"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_43.jpg",
+      "size": 56450,
+      "sha256": "4bad6db6ddf1ad8b3ae67ad79a95b43919fe4e69ce7a36c65167a7fcb39cc4aa"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_44.jpg",
+      "size": 56756,
+      "sha256": "41896942ef51e51103cc9828521d4d8bbc1a928cff313dc3677752b0204fcd8b"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_45.jpg",
+      "size": 57971,
+      "sha256": "ee3d88376bd752ae2ec96cd503323312f88be966426db10e92d06f8c8265dbf1"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_46.jpg",
+      "size": 59031,
+      "sha256": "b7da512f187f8722b6a5450bc90fcbe3c962f904cc1bb2a8fbd0720e17a73f02"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_47.jpg",
+      "size": 60535,
+      "sha256": "a8f8e14cb37799c2525c6c71047d572d617403f053cee1065272cfedb646703d"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_48.jpg",
+      "size": 61284,
+      "sha256": "2ea48e3b63637ddb206a23442402350bceb4957448e514a1b6bd0d716486812f"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_49.jpg",
+      "size": 62456,
+      "sha256": "76d2bf77b976cc54e48577837117a235511a6a7420fff8003ba46deb8696c56f"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_50.jpg",
+      "size": 63270,
+      "sha256": "fc9b9bdae8e09655e4e5fc0d12ddbebfe27294230bab6961eb4a52e1832eb8dd"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_51.jpg",
+      "size": 64229,
+      "sha256": "f2644159723e3582d1f28e31bce0624d987b1f10036033d37bf5a59eef2d2bbd"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_52.jpg",
+      "size": 64415,
+      "sha256": "f2732f531f1dac46998955db8ba70c03b7ee384efcf1861ff26ff071f920703b"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_53.jpg",
+      "size": 64680,
+      "sha256": "dce34549954d30bd4c595534771cf6552899649bbb26ca8309b7cc5a8d8ac615"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_54.jpg",
+      "size": 64224,
+      "sha256": "3492c6f257d333e955a37b19ecb5690baf90cdafcabb5a9be0a91bb1798942a2"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_55.jpg",
+      "size": 64116,
+      "sha256": "be7a4bf75f48c90efa417c39fbddb096fad8ed2c19b2ab060a895e92a712ad29"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_56.jpg",
+      "size": 63794,
+      "sha256": "a8f5e4cf09af43a320617e9c4667e5cc9a4d398f3dd94de6c571effe52402004"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_57.jpg",
+      "size": 62324,
+      "sha256": "8f643c7a8352d5bae5d65714a8452f47a04426a8464062898da4409ec812c684"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_58.jpg",
+      "size": 60966,
+      "sha256": "2e3ac18825e792f438190adeffb5cbf4431a593737765d2b3c245ef05ab190f1"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_59.jpg",
+      "size": 59204,
+      "sha256": "ab16564e1fb8e4af9c3b289b0b998dd0295748f246d163c8d6d976d3ed6a47dd"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_60.jpg",
+      "size": 56424,
+      "sha256": "f81215b3178db00623249d2ce84701b72519ddc86787b47c35796b9ae8fe740b"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_61.jpg",
+      "size": 54479,
+      "sha256": "8f0a686d269ee2ae828c77f89bc1160a8d2b98549d127cc7959c83af1d1df72e"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_62.jpg",
+      "size": 53034,
+      "sha256": "8a44cfd27910bc8c5f8a6584990849e10ae5d53e67facd090c5554b2b50b2d1f"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_63.jpg",
+      "size": 52367,
+      "sha256": "2c5becf2dc2641d11195161d824dddef2ea1cc4d1992697df431422c25666a85"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_64.jpg",
+      "size": 52689,
+      "sha256": "a0cde5dc306c0d1f1391ac7cbbb2b2750c590755b2e4f07c853ec5abd310aa28"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_65.jpg",
+      "size": 53685,
+      "sha256": "159aaff44953e47784346c5c369c5b3737e5dbd06bb8130f3862ab6eb1346e0e"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_66.jpg",
+      "size": 55326,
+      "sha256": "b9f57fba4e41b7452d246e907b9b15a2168678e72aa8f892f073ef4d7ea5b5a8"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_67.jpg",
+      "size": 57429,
+      "sha256": "cdf3f84318faec75f15a22e2cc39d38a599e36e6d2d8998bfb24be78e5aa360d"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_68.jpg",
+      "size": 59756,
+      "sha256": "a3e0197872bc2c5ee4e67b119f70e5b99526c64c91541717cb4b964b826ae2d7"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_69.jpg",
+      "size": 61742,
+      "sha256": "9c8c0a4932d93813332380af1c3535e60c3dd441d85068d5b331f39a93ad878c"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_70.jpg",
+      "size": 63189,
+      "sha256": "d3aafc98c9a81c42a5addabe960c394198a736b7f7a7a36c3801bce94503f7ac"
+     },
+     {
+      "path": "models/dallenbach/preview/spin_71.jpg",
+      "size": 64232,
+      "sha256": "588d1eb569bce1275ef60539a22702a17fbb8b183647aa99de4104262d5064ed"
      }
     ],
     "shots": [
      {
-      "title": "刹车",
-      "path": "models/terzo/preview/shot_brake.jpg",
-      "size": 87745,
-      "sha256": "62d2cba8ad3363ab1ac7b1cf8d259a34e6fa84197dbbf99bfa31b0ff355e4c73"
+      "title": "车门",
+      "path": "models/dallenbach/preview/shot_doors.jpg",
+      "size": 65219,
+      "sha256": "784e9454d92a3445d54a4a8a44ee12f323ce5ac648befac4252ea764ab4d58e6"
      }
     ]
    },
-   "download_size": 5555500
+   "download_size": 12200805
   }
  ]
 }

@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """Fills in and checks the apviz.json of a model repository.
 
   pack.py REPO           reads REPO/apviz.json, writes sizes and SHA-256 of all files and pictures into it,
@@ -38,7 +38,7 @@ def fill(repo, m):
     if not m.get('requires', {}).get('base_sha256'):
         sys.exit('"requires"."base_sha256" is missing: the SHA-256 of the car\'s own packages it was tested with')
     root = os.path.join(repo, m['root'])
-    files = sorted(os.path.relpath(os.path.join(d, f), root) for d, _, fs in os.walk(root) for f in fs)
+    files = sorted(os.path.relpath(os.path.join(d, f), root).replace(os.sep, '/') for d, _, fs in os.walk(root) for f in fs)
     bad = [f for f in files if not f.startswith(('Ego/', '.import/'))]
     if bad or not files:
         sys.exit(f'only files below Ego/ and .import/ are allowed: {bad or "there are none"}')

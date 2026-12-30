@@ -2,7 +2,7 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_emissive.png-3985502540b4a97a1072efd4249addb2.stex"
+path="res://Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_emissive.png-ab569ab5c06b94d92d5f3e2af076eb68.stex"
 metadata={
 "vram_texture": false
 }
@@ -10,7 +10,7 @@ metadata={
 [deps]
 
 source_file="res://Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_emissive.png"
-dest_files=[ "res://Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_emissive.png-3985502540b4a97a1072efd4249addb2.stex" ]
+dest_files=[ "res://Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_emissive.png-ab569ab5c06b94d92d5f3e2af076eb68.stex" ]
 
 [params]
 

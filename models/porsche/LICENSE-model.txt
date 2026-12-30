@@ -1,0 +1,11 @@
+Model Information:
+* title:	Custom Porsche 911 GT3 RS
+* source:	https://sketchfab.com/3d-models/custom-porsche-911-gt3-rs-864334d94a6b4e1dbb6f3cf93af5d768
+* author:	TEJAZ_GTR (https://sketchfab.com/TEJAZ_GTR)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Custom Porsche 911 GT3 RS" (https://sketchfab.com/3d-models/custom-porsche-911-gt3-rs-864334d94a6b4e1dbb6f3cf93af5d768) by TEJAZ_GTR (https://sketchfab.com/TEJAZ_GTR) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

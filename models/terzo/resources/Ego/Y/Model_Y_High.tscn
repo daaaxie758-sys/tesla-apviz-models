@@ -1,4 +1,4 @@
-[gd_scene load_steps=72 format=2]
+[gd_scene load_steps=76 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -32,47 +32,33 @@ extents = Vector3( 0.362, 0.278, 0.588 )
 extents = Vector3( 0.1113, 0.104716, 0.184272 )
 
 [sub_resource type="Animation" id=8]
-length = 0.4
+length = 0.8
 tracks/0/type = "value"
-tracks/0/path = NodePath("Hood_Spatial/F1_Hinge_L/Flap:rotation_degrees")
-tracks/0/interp = 1
+tracks/0/path = NodePath("TerzoWing:rotation_degrees")
+tracks/0/interp = 2
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0, 0.4 ),
-"transitions": PoolRealArray( -1.8, 1 ),
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
 "update": 0,
-"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 21 ) ]
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, -25 ) ]
 }
-tracks/1/type = "value"
-tracks/1/path = NodePath("Hood_Spatial/F1_Hinge_R/Flap:rotation_degrees")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/keys = {
-"times": PoolRealArray( 0, 0.4 ),
-"transitions": PoolRealArray( -1.8, 1 ),
-"update": 0,
-"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 21 ) ]
-}
-
 [sub_resource type="Animation" id=9]
-length = 0.4
+length = 0.8
 tracks/0/type = "value"
-tracks/0/path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk:rotation_degrees")
-tracks/0/interp = 1
+tracks/0/path = NodePath("TerzoTrunk:rotation_degrees")
+tracks/0/interp = 2
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0, 0.4 ),
-"transitions": PoolRealArray( -1.8, 1 ),
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
 "update": 0,
-"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, -155 ) ]
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, -50 ) ]
 }
-
 [sub_resource type="Animation" id=10]
 length = 0.01
 [sub_resource type="Animation" id=11]
@@ -243,12 +229,16 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 [ext_resource path="res://Ego/Terzo/TerzoDoorL.scn" type="PackedScene" id=239]
 [ext_resource path="res://Ego/Terzo/TerzoDoorR.scn" type="PackedScene" id=240]
 [ext_resource path="res://Ego/Terzo/TerzoBrake.scn" type="PackedScene" id=241]
+[ext_resource path="res://Ego/Terzo/TerzoTurnSignals.scn" type="PackedScene" id=242]
+[ext_resource path="res://Ego/Terzo/TerzoReverseLights.scn" type="PackedScene" id=243]
+[ext_resource path="res://Ego/Terzo/TerzoWing.scn" type="PackedScene" id=244]
+[ext_resource path="res://Ego/Terzo/TerzoTrunk.scn" type="PackedScene" id=245]
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
 script = ExtResource( 58 )
 has_perf_brakes = true
 has_us_plate = true
-wheel_model_path_override = "res://Ego/Terzo/TerzoWheel.tscn"
+wheel_model_path_override = "res://Ego/Terzo/EmptyWheel.tscn"
 wheel_type = 5
 max_skin_alpha = 0.454
 charge_cap_right_original_path = NodePath("Charge_Cap_Right")
@@ -674,6 +664,14 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
 [node name="Trunk_Bracket2" type="MeshInstance" parent="Trunk_Bracket2_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.81, -1.089, 0 )
 mesh = ExtResource( 236 )
+
+[node name="TerzoTurnSignals" parent="." instance=ExtResource( 242 )]
+
+[node name="TerzoReverseLights" parent="." instance=ExtResource( 243 )]
+
+[node name="TerzoWing" parent="." instance=ExtResource( 244 )]
+
+[node name="TerzoTrunk" parent="." instance=ExtResource( 245 )]
 
 [node name="HoodAnimation" type="AnimationPlayer" parent="."]
 anims/Main = SubResource( 8 )

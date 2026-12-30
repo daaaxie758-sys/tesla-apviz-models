@@ -1,4 +1,4 @@
-[gd_scene load_steps=72 format=2]
+[gd_scene load_steps=75 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -364,12 +364,15 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 [ext_resource path="res://Ego/Aston/Empty.tres" type="ArrayMesh" id=236]
 [ext_resource path="res://Ego/Aston/EmptyBrake.tscn" type="PackedScene" id=237]
 [ext_resource path="res://Ego/Aston/AstonVisual.scn" type="PackedScene" id=238]
+[ext_resource path="res://Ego/Aston/AstonHeadlights.scn" type="PackedScene" id=239]
+[ext_resource path="res://Ego/Aston/AstonBrakeLights.scn" type="PackedScene" id=240]
+[ext_resource path="res://Ego/Aston/AstonTurnSignals.scn" type="PackedScene" id=241]
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
 script = ExtResource( 58 )
 has_perf_brakes = true
 has_us_plate = true
-wheel_model_path_override = "res://Ego/Aston/AstonWheel.tscn"
+wheel_model_path_override = "res://Ego/Aston/AstonWheelDynamic.tscn"
 wheel_type = 5
 max_skin_alpha = 0.454
 charge_cap_right_original_path = NodePath("Charge_Cap_Right")
@@ -796,6 +799,12 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.81, -1.089, 0 )
 mesh = ExtResource( 236 )
 
+[node name="AstonHeadlights" parent="." instance=ExtResource( 239 )]
+
+[node name="AstonBrakeLights" parent="." instance=ExtResource( 240 )]
+
+[node name="AstonTurnSignals" parent="." instance=ExtResource( 241 )]
+
 [node name="HoodAnimation" type="AnimationPlayer" parent="."]
 anims/Main = SubResource( 8 )
 
@@ -885,16 +894,16 @@ mesh = ExtResource( 236 )
 script = ExtResource( 67 )
 
 [node name="Wheel_LF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, -3.25841e-07, 0, 1, 0, 3.25841e-07, 0, -1, 1.374, 0.34194, -0.79745 )
+transform = Transform( -1, 0, -3.25841e-07, 0, 1, 0, 3.25841e-07, 0, -1, 1.359136, 0.343334, -0.838025 )
 
 [node name="Wheel_LR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, -3.25841e-07, 0, 1, 0, 3.25841e-07, 0, -1, -1.382, 0.35593, -0.812 )
+transform = Transform( -1, 0, -3.25841e-07, 0, 1, 0, 3.25841e-07, 0, -1, -1.400519, 0.357408, -0.856386 )
 
 [node name="Wheel_RF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.374, 0.34194, 0.79745 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.359136, 0.343334, 0.838025 )
 
 [node name="Wheel_RR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.382, 0.35593, 0.812 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.400519, 0.357408, 0.856386 )
 
 [node name="Brakes_LF_Spatial" type="Spatial" parent="Spatials"]
 transform = Transform( -1, 0, -3.25841e-07, 0, 1, 0, 3.25841e-07, 0, -1, 1.374, 0.34194, -0.79745 )
