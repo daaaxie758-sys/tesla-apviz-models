@@ -2151,7 +2151,7 @@
     {
      "path": "Ego/Terzo/TerzoVisual.scn",
      "size": 1810720,
-     "sha256": "fb574dd4e9a38fcafe977952dace609c1cf167f6c9e84ac58be4af6ccb822d15"
+     "sha256": "f8fa129c13053a8c0d303922ebf0005d5841cfdf14743850f143de451e980e71"
     },
     {
      "path": "Ego/Terzo/TerzoWheel.tscn",
@@ -2240,7 +2240,6 @@
     "Ego/3/Objects/Headlights_Projections.obj",
     "Ego/3/Objects/Stoplights_Projections.obj",
     "Ego/3/Stoplights_Projection.material",
-    "Ego/Terzo/Material.material",
     "misc_geom/Plate_Viewport.tscn",
     "mobile/materials/airflow.material",
     "mobile/materials/defrost_front.material",
@@ -2269,7 +2268,7 @@
      }
     ]
    },
-   "download_size": 5555503
+   "download_size": 5555495
   }
  ]
 }
