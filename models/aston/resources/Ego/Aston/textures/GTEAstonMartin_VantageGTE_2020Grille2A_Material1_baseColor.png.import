@@ -2,7 +2,7 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_baseColor.png-1e0814ddf2cc99246ce9b86cd524fbbc.stex"
+path="res://Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_baseColor.png-1e0814ddf2cc99246ce9b86cd524fbbc.stex"
 metadata={
 "vram_texture": false
 }
@@ -10,7 +10,7 @@ metadata={
 [deps]
 
 source_file="res://Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_baseColor.png"
-dest_files=[ "res://.import/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_baseColor.png-1e0814ddf2cc99246ce9b86cd524fbbc.stex" ]
+dest_files=[ "res://Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_baseColor.png-1e0814ddf2cc99246ce9b86cd524fbbc.stex" ]
 
 [params]
 

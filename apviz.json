@@ -1456,131 +1456,6 @@
    },
    "files": [
     {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_baseColor.png-8566e0c3307340083af35f2678986ffb.stex",
-     "size": 135707,
-     "sha256": "8e1b929f736e49e9757c0ccf5265fdec24877396abc879f8b10631e256197fd3"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_normal.png-1a0f08de4d589ecfcbf8793749a645e5.stex",
-     "size": 43496,
-     "sha256": "5d770c9cd854e735de13197b264dc5f3c25438916624d0e9278723e6538fc40b"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png-e71f9268e1edee2eaafb062a20760467.stex",
-     "size": 1158,
-     "sha256": "f3a3db3a7a9f116ee273c94a6b2642b1688c80f6b07299af43231ed458d96760"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_normal.png-994aefac3b43cc43b30c22f800491ab8.stex",
-     "size": 16287,
-     "sha256": "f50969f5b7f8257f4bac837297afa43c3ea1bca52344b95aea9966ad60bc3452"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020Coloured_Material1_baseColor.png-4120776c2c4d68005b277da273d0ad71.stex",
-     "size": 4032,
-     "sha256": "c55cfd5b925617690d53963d6a7632eacb302fbb26ebb35e536f89a064286a18"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_baseColor.png-e2d17bdee43d06df19b61698c2103d6b.stex",
-     "size": 4344,
-     "sha256": "764106c11e8631ee8b3619abcd745c6c8a7ea17075bb698913b6e14f9f376667"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_normal.png-f5c019bfcce369a41a2284859c86fe69.stex",
-     "size": 3825,
-     "sha256": "6c0ff75923c033a9ba23e4466eebbb4a709a979ecf18ec135f6461a64c14bf9a"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_baseColor.png-1e0814ddf2cc99246ce9b86cd524fbbc.stex",
-     "size": 963,
-     "sha256": "5e238111455d975b432d711433b9e13a5607200b01819163a4e4831631e60f00"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_normal.png-abb6faf59f507bcce3af943055718630.stex",
-     "size": 3320,
-     "sha256": "f627e91285799f823aadbc786ee355781cfd37a037c07075bac263747d8bfadc"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_baseColor.png-c11460a302505e669b4f3c5d37a5d2f8.stex",
-     "size": 1216,
-     "sha256": "681659f5a58a34eaf604e4d35259da405e71a0e23864f268d085aa390e492f50"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_normal.png-4ca44012bc922e52c5576620b53c88db.stex",
-     "size": 2407,
-     "sha256": "1f6187cfb700ab7e0de86bf3e3e249b1f869edd714496575530b009b97ebcff4"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_baseColor.png-ba39c50c53ecc65e6ad8b8cbafd6a6f4.stex",
-     "size": 1906,
-     "sha256": "afa4864c15bc39729bd9991cb47001ad66ec88bad29c70eaf95353d873c31504"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_normal.png-5abaa77b9ec62e32deca441360f77b46.stex",
-     "size": 5705,
-     "sha256": "bfa727fe76392ca11ad4aaff4c9fd5caaa9f1da451c19c55c0035310790b22f1"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_baseColor.png-8a4ecec9c55f83bf5ab59af79936bd6b.stex",
-     "size": 155239,
-     "sha256": "b15106a007639a0de6897495f8ea7498f372955382bd8b3130770e337dace0f5"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_emissive.png-3985502540b4a97a1072efd4249addb2.stex",
-     "size": 165010,
-     "sha256": "affd906659759ba7aac9111d330218cd76e5a8d4e244bc078b15fd71b8450d63"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_normal.png-ba39a7d7cf5c73d470d93d598e33ed3e.stex",
-     "size": 57190,
-     "sha256": "300fe765636cf860db3ba9b4010c6c42d387bd526c77f38fdc606f3d5dd85852"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020LightA_Material1_baseColor.png-61a1e317b109b8dcf67de855c5b93810.stex",
-     "size": 202560,
-     "sha256": "3f4106239c4701eccf88ee265bcab3d21bd95879d6e2b79629f07580914cdeb6"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020LightA_Material1_emissive.png-f8a290bc490ecf2519d31bd2ed3e9495.stex",
-     "size": 43239,
-     "sha256": "766570025ff430936dd9f16409db747d18f13b0b6bb88ef54036a60de3855094"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020PaintA_Material1_baseColor.png-09d5ed5d78efa9913088c1c8967e70fa.stex",
-     "size": 538218,
-     "sha256": "d86bcacb2e17c61a5d364c6539db32d1812d45fe69105dc0740e9d8cb1114538"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020TexturedA_Material1_baseColor.png-12168ef4ef71052f05027c03775c9158.stex",
-     "size": 100746,
-     "sha256": "6ac764eca062b394234c237ff6c7e18f6f2dcdedcb915f950bfb10f952a0d7b0"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020_CallipersCalliperA_Zone_Material1_baseColor.png-df3d9e2a1f15031f8738a63e7f28472b.stex",
-     "size": 168,
-     "sha256": "73b2623820f4c6d82a3510a67fe40924218fce8872b8d19b88998a4cebd587ca"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020_CallipersCalliperBadgeA_Material1_baseColor.png-1d44afab0d258ea37dacb3bb6d106411.stex",
-     "size": 5968,
-     "sha256": "d42493dfc68bc4714927cdf4ec728f739506a0b75ac49ffe615ca90ae7785aea"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_baseColor.png-4b3084906c2b6a893112bd856875653f.stex",
-     "size": 75222,
-     "sha256": "eae46572f65a43e84d24fcc306f9d35935e96a5d021b1bfeb41c7c9eecc1a153"
-    },
-    {
-     "path": ".import/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_normal.png-98e7836a913b395e415a0db6cb100f9d.stex",
-     "size": 17535,
-     "sha256": "cd40b3e422b31955bf1974362f769c06d0a172dda554bdfb96770be538ca3540"
-    },
-    {
-     "path": ".import/emissAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png-af2b7b0725d20ccb1fc96d052f312676.stex",
-     "size": 96192,
-     "sha256": "65def79aaa1a42ce97b95d17ed485ae59ae0c2123406dc806d9c360edaafb5e8"
-    },
-    {
      "path": "Ego/Aston/AstonVisual.scn",
      "size": 6144289,
      "sha256": "494c5117291ad4395af9e7e18acd29f25e09bf3acdbc4ac45cff65550e4a2b65"
@@ -1717,128 +1592,253 @@
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_baseColor.png.import",
-     "size": 815,
-     "sha256": "b2ec160facbdade1b9191c0466c8bd46889b3729f9bbfc8ce1257f4197cddccb"
+     "size": 847,
+     "sha256": "846d5da880c6121c63001281e1500549ca482a6875b7fe5930c4f77f36659c42"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_normal.png.import",
-     "size": 806,
-     "sha256": "a2822aaf2f5a62a6952ead5f66ef2ed54398cd2c6f41ee6df1afe650a9c20c4c"
+     "size": 838,
+     "sha256": "8e3d42cb3695042dc1c55ad9a563904abce62f84d1a6e65b3093abe284858663"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png.import",
-     "size": 842,
-     "sha256": "d040fc2ae0fa8e8e1eb52fa877c02fe5cfd1d7c9fec45365113287deaaf5ad91"
+     "size": 874,
+     "sha256": "44c445661b524fbabd3eb1e6f5e06e83f476657b0ccecfb7c9b294c0313f464d"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_normal.png.import",
-     "size": 833,
-     "sha256": "072d27089ad68bcbc3f8046875913e80e14b9b155892181194b04ba0218da2d9"
+     "size": 865,
+     "sha256": "34c310a223029ba0bfc44c1a002d6310d8d70e8a2aca5506c0f55e1535578870"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Coloured_Material1_baseColor.png.import",
-     "size": 821,
-     "sha256": "8fcd775e433a7e7dbac14e693edaa2f39a8f4332e8131bed60656d60f22a59db"
+     "size": 853,
+     "sha256": "5d1e7bc3a909e78bb761b98085fba58bcd55ce20a3eb61dc3254dd41e946b02b"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_baseColor.png.import",
-     "size": 821,
-     "sha256": "f8a178a6d0b35d5c4227500c717e9381cd29af6a1155d3f309acf0ceae9fd558"
+     "size": 853,
+     "sha256": "cc87f04c60378042b2ca88cae399ed99861b57afc78924c0cd64f4427b67e3fc"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_normal.png.import",
-     "size": 812,
-     "sha256": "a01253821190a3375357c7374b87406cafd6a13062032a5c478c5f9cf52af1df"
+     "size": 844,
+     "sha256": "57cd9ded8fb688128b792547369ccd3f4d04d666fb58eb9ede204992c3922d1c"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_baseColor.png.import",
-     "size": 821,
-     "sha256": "5e72bcc4ab4a91799f64a2a02c2bf9ec137b5c642de8a0d121c0c366d20e62c7"
+     "size": 853,
+     "sha256": "3c09f21f77a5b1b61cf58362338cff88e168d91e95ebb08cf0f1ca90fc4ca749"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_normal.png.import",
-     "size": 812,
-     "sha256": "080a5217c135f85330f514ee5685c7fcaaea9b94bc4db3c9b2f01fe9b5770980"
+     "size": 844,
+     "sha256": "97f2807dd11b4880ac7e2fdc9279d62c46c8cc424dc44c669d7d5b8bcbf287d6"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_baseColor.png.import",
-     "size": 821,
-     "sha256": "8d98ff1a56636a2ade3daa33ecd339f95bf68e1e65149125e123b66cb3c562a9"
+     "size": 853,
+     "sha256": "e66cde201abc6f7e546ad1639d9739e103671218295eb6494bcdb22d8eabb955"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_normal.png.import",
-     "size": 812,
-     "sha256": "d68a1fa47abdc1c7a1484a1c090d35def5f7cb78e434cd5c72a0f09f23d21bee"
+     "size": 844,
+     "sha256": "16df2af333230147e2866597d4f4989423ce6e98539f9832431bba8123a4aca9"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_baseColor.png.import",
-     "size": 821,
-     "sha256": "95211fb0bf8f7261ed7d759699821708ce1a538044a029b0a259e84f65fe3604"
+     "size": 853,
+     "sha256": "bae9333616262d0cf327e7751f0b2127a2f7f622399e9efda83a2be1d90eb76d"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_normal.png.import",
-     "size": 812,
-     "sha256": "71672091c7b1516aafd8338d244cedc5dd1003221aac70517fe83081bd278d41"
+     "size": 844,
+     "sha256": "0b1f7ff9d367dc3d0e9eeb22dc6152e820942149025c18720578265af34e531b"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_baseColor.png.import",
-     "size": 824,
-     "sha256": "dfa2d8c33b8066d08cf7f0ee3638cb65c9a2b2c176903c468acf9a527a19401c"
+     "size": 856,
+     "sha256": "fdff7803ec0e5acc5861698181c6452782313ad1dcc651d092f251691dcdb668"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_emissive.png.import",
-     "size": 821,
-     "sha256": "3a2834c53b70ae17c4cb851a845122981a4156c3e42a30ba568522cc68da9513"
+     "size": 853,
+     "sha256": "4a05f9a6d1a09e588ef228cb3f13e55503d8c20865c5489826f1069cd62fcb77"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_normal.png.import",
-     "size": 815,
-     "sha256": "52ea03abb8c0a3ba866f2b3aab7831775379882df59c7b1b391c638e1a7d6016"
+     "size": 847,
+     "sha256": "a7c6741a06888f2350a803f74f547bfb0de3b816aee72a9281d570745045342d"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020LightA_Material1_baseColor.png.import",
-     "size": 815,
-     "sha256": "86a4ac0363807f9f89beeecb07ad8659103c4b3c27be360580a7b12c6054ab36"
+     "size": 847,
+     "sha256": "3ffc1c6d347ccaa8a9d10ed4bbf9073faf7104a54e9f98c2bbc709cd7c487b46"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020LightA_Material1_emissive.png.import",
-     "size": 812,
-     "sha256": "f68cfb0c60d77047f4ef51b5b28a6ec94c985ffcf8b8ca736c0799d3a8af1504"
+     "size": 844,
+     "sha256": "2bfd329d2d69dfe1f294e69fb0b65b6718350769a20c7aeb42dc9f2e1c34fbad"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020PaintA_Material1_baseColor.png.import",
-     "size": 815,
-     "sha256": "4eebbf533b2f52b6e495e3ece31a284ce473c4ebb4e713664737a127d79c2d38"
+     "size": 847,
+     "sha256": "6977f6a3644b4377ff0196d61972360bae0ff02a6a0423a61c684c5f4196c735"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020TexturedA_Material1_baseColor.png.import",
-     "size": 824,
-     "sha256": "ee44fedb3a53c246e87e5f95ea0bcb81cd281e5e58c1fa6b877baff05d2709b4"
+     "size": 856,
+     "sha256": "8cb184c29b9b743097b94b1ef9559173951250cac27a5ee6e21ac8dffe4e8fd9"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020_CallipersCalliperA_Zone_Material1_baseColor.png.import",
-     "size": 869,
-     "sha256": "ed850397f38712822fd0d070082020058a2aaf0d16f9d533e298a527ec250cfc"
+     "size": 901,
+     "sha256": "2529fb9d84665d4584a0b37c6b5bacf85c54ed46bbe177e0dbbc517f3881307e"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020_CallipersCalliperBadgeA_Material1_baseColor.png.import",
-     "size": 869,
-     "sha256": "789f6717e06ab29c9de57816b9bdb50d193eeb8fd3d655f468b9f661757e5634"
+     "size": 901,
+     "sha256": "13488a1355f6462d964eff72b2e9728bff48d0e98a3ac8bf1b950bf5f2423275"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_baseColor.png.import",
-     "size": 860,
-     "sha256": "fb969ab240c4d8dd096c846a51dea7c7c2f917fa1c0e100bfbf0ca3373a66775"
+     "size": 892,
+     "sha256": "d34fe470ce564fddae559ce670494be2b4f775498254b60fc86b12148ec76bfc"
     },
     {
      "path": "Ego/Aston/textures/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_normal.png.import",
-     "size": 851,
-     "sha256": "a5277844bf31ac79b1704bd78f6d382508ec3298b5b458a49c6bee0f8672d0db"
+     "size": 883,
+     "sha256": "ec2d9dba2ed250cc2556ad6d59a5e8d62272859ca95881ff496b4a4417c63947"
     },
     {
      "path": "Ego/Aston/textures/emissAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png.import",
-     "size": 848,
-     "sha256": "a2a42b71aa8e669ebd5967d944e4e7fd68f266f49adcf9f8880b26005cb9fcb1"
+     "size": 880,
+     "sha256": "5b2462bcfd4c9ac2878f10a9e9f0978baa802d171054d138227b0d0ae6aba10e"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_baseColor.png-8566e0c3307340083af35f2678986ffb.stex",
+     "size": 135707,
+     "sha256": "8e1b929f736e49e9757c0ccf5265fdec24877396abc879f8b10631e256197fd3"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020BadgeA_Material1_normal.png-1a0f08de4d589ecfcbf8793749a645e5.stex",
+     "size": 43496,
+     "sha256": "5d770c9cd854e735de13197b264dc5f3c25438916624d0e9278723e6538fc40b"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png-e71f9268e1edee2eaafb062a20760467.stex",
+     "size": 1158,
+     "sha256": "f3a3db3a7a9f116ee273c94a6b2642b1688c80f6b07299af43231ed458d96760"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_normal.png-994aefac3b43cc43b30c22f800491ab8.stex",
+     "size": 16287,
+     "sha256": "f50969f5b7f8257f4bac837297afa43c3ea1bca52344b95aea9966ad60bc3452"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Coloured_Material1_baseColor.png-4120776c2c4d68005b277da273d0ad71.stex",
+     "size": 4032,
+     "sha256": "c55cfd5b925617690d53963d6a7632eacb302fbb26ebb35e536f89a064286a18"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_baseColor.png-e2d17bdee43d06df19b61698c2103d6b.stex",
+     "size": 4344,
+     "sha256": "764106c11e8631ee8b3619abcd745c6c8a7ea17075bb698913b6e14f9f376667"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille1A_Material1_normal.png-f5c019bfcce369a41a2284859c86fe69.stex",
+     "size": 3825,
+     "sha256": "6c0ff75923c033a9ba23e4466eebbb4a709a979ecf18ec135f6461a64c14bf9a"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_baseColor.png-1e0814ddf2cc99246ce9b86cd524fbbc.stex",
+     "size": 963,
+     "sha256": "5e238111455d975b432d711433b9e13a5607200b01819163a4e4831631e60f00"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille2A_Material1_normal.png-abb6faf59f507bcce3af943055718630.stex",
+     "size": 3320,
+     "sha256": "f627e91285799f823aadbc786ee355781cfd37a037c07075bac263747d8bfadc"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_baseColor.png-c11460a302505e669b4f3c5d37a5d2f8.stex",
+     "size": 1216,
+     "sha256": "681659f5a58a34eaf604e4d35259da405e71a0e23864f268d085aa390e492f50"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille3A_Material1_normal.png-4ca44012bc922e52c5576620b53c88db.stex",
+     "size": 2407,
+     "sha256": "1f6187cfb700ab7e0de86bf3e3e249b1f869edd714496575530b009b97ebcff4"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_baseColor.png-ba39c50c53ecc65e6ad8b8cbafd6a6f4.stex",
+     "size": 1906,
+     "sha256": "afa4864c15bc39729bd9991cb47001ad66ec88bad29c70eaf95353d873c31504"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020Grille4A_Material1_normal.png-5abaa77b9ec62e32deca441360f77b46.stex",
+     "size": 5705,
+     "sha256": "bfa727fe76392ca11ad4aaff4c9fd5caaa9f1da451c19c55c0035310790b22f1"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_baseColor.png-8a4ecec9c55f83bf5ab59af79936bd6b.stex",
+     "size": 155239,
+     "sha256": "b15106a007639a0de6897495f8ea7498f372955382bd8b3130770e337dace0f5"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_emissive.png-3985502540b4a97a1072efd4249addb2.stex",
+     "size": 165010,
+     "sha256": "affd906659759ba7aac9111d330218cd76e5a8d4e244bc078b15fd71b8450d63"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020InteriorA_Material1_normal.png-ba39a7d7cf5c73d470d93d598e33ed3e.stex",
+     "size": 57190,
+     "sha256": "300fe765636cf860db3ba9b4010c6c42d387bd526c77f38fdc606f3d5dd85852"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020LightA_Material1_baseColor.png-61a1e317b109b8dcf67de855c5b93810.stex",
+     "size": 202560,
+     "sha256": "3f4106239c4701eccf88ee265bcab3d21bd95879d6e2b79629f07580914cdeb6"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020LightA_Material1_emissive.png-f8a290bc490ecf2519d31bd2ed3e9495.stex",
+     "size": 43239,
+     "sha256": "766570025ff430936dd9f16409db747d18f13b0b6bb88ef54036a60de3855094"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020PaintA_Material1_baseColor.png-09d5ed5d78efa9913088c1c8967e70fa.stex",
+     "size": 538218,
+     "sha256": "d86bcacb2e17c61a5d364c6539db32d1812d45fe69105dc0740e9d8cb1114538"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020TexturedA_Material1_baseColor.png-12168ef4ef71052f05027c03775c9158.stex",
+     "size": 100746,
+     "sha256": "6ac764eca062b394234c237ff6c7e18f6f2dcdedcb915f950bfb10f952a0d7b0"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_CallipersCalliperA_Zone_Material1_baseColor.png-df3d9e2a1f15031f8738a63e7f28472b.stex",
+     "size": 168,
+     "sha256": "73b2623820f4c6d82a3510a67fe40924218fce8872b8d19b88998a4cebd587ca"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_CallipersCalliperBadgeA_Material1_baseColor.png-1d44afab0d258ea37dacb3bb6d106411.stex",
+     "size": 5968,
+     "sha256": "d42493dfc68bc4714927cdf4ec728f739506a0b75ac49ffe615ca90ae7785aea"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_baseColor.png-4b3084906c2b6a893112bd856875653f.stex",
+     "size": 75222,
+     "sha256": "eae46572f65a43e84d24fcc306f9d35935e96a5d021b1bfeb41c7c9eecc1a153"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/GTEAstonMartin_VantageGTE_2020_Wheel1A_3D_3DWheel1A_Material1_normal.png-98e7836a913b395e415a0db6cb100f9d.stex",
+     "size": 17535,
+     "sha256": "cd40b3e422b31955bf1974362f769c06d0a172dda554bdfb96770be538ca3540"
+    },
+    {
+     "path": "Ego/Aston/textures/stex/emissAstonMartin_VantageGTE_2020Carbon1DetailsA_Material1_baseColor.png-af2b7b0725d20ccb1fc96d052f312676.stex",
+     "size": 96192,
+     "sha256": "65def79aaa1a42ce97b95d17ed485ae59ae0c2123406dc806d9c360edaafb5e8"
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
@@ -1873,7 +1873,7 @@
     ],
     "shots": []
    },
-   "download_size": 5455117
+   "download_size": 5455165
   },
   {
    "id": "terzo",
@@ -1893,36 +1893,6 @@
     ]
    },
    "files": [
-    {
-     "path": ".import/Blanck_baseColor.jpeg-b9f95256ec1d940e44c7e03e2c8b98ea.stex",
-     "size": 2715571,
-     "sha256": "d6f3c2e7fd3f2cee3335ee7349a7ef0a6d9fe54e7dd51e2e21cffb20c1dbf2d2"
-    },
-    {
-     "path": ".import/CARBONE_baseColor.jpeg-2c0b68c50693295ea1d3bc23236f3b18.stex",
-     "size": 203523,
-     "sha256": "eb8cee8985a28e7c20622e2715e7ca4b808714adbd6297c0955f2f574ee033ea"
-    },
-    {
-     "path": ".import/Material.002_baseColor.jpeg-d18e118f6d7ddb12cb6dde6953347df4.stex",
-     "size": 117195,
-     "sha256": "811a9e6636c6366a0158d59ef73f01d1289544a0609f864505792e4f35af01e3"
-    },
-    {
-     "path": ".import/Material.023_baseColor.jpeg-2625368ee47fe5067a71db35e3870940.stex",
-     "size": 42177,
-     "sha256": "a00025ecb9661fe1dc503beadccd1c88e00ae088f45bd7f4dbf11047ba19de88"
-    },
-    {
-     "path": ".import/Material.028_baseColor.png-9a77fb090b59ea58e2bf1d328d05c494.stex",
-     "size": 49109,
-     "sha256": "a8ed1574203d08f97a481505e3c459c10c4b02ec8aeb976aa0d60dc6ba2b38b8"
-    },
-    {
-     "path": ".import/Tire_baseColor.png-e349615f1e1c4de2108266bae6278ec4.stex",
-     "size": 883679,
-     "sha256": "a0391cf0d96ffecc1a6b38b080b01901de37c4df722b26c1a92b7d5e27401dc5"
-    },
     {
      "path": "Ego/Terzo/BASE.material",
      "size": 1608,
@@ -2200,33 +2170,63 @@
     },
     {
      "path": "Ego/Terzo/textures/Blanck_baseColor.jpeg.import",
-     "size": 698,
-     "sha256": "d0b6c4d78d6efed04802c2ac2ac0b7cb7b2ee2b9f684f2afeaa09d34db5b7f2d"
+     "size": 730,
+     "sha256": "4a91d48a06aea786987eecf7d9b76e2204dc745e59953ff13d7b344a27290aaf"
     },
     {
      "path": "Ego/Terzo/textures/CARBONE_baseColor.jpeg.import",
-     "size": 701,
-     "sha256": "4cccf4b8befef0f547122e150fe03e712a0bcddba3baaefeb4501cf3e376dca2"
+     "size": 733,
+     "sha256": "fd8cf609593637590e4cbe9a8f93b62734d21e0c939422ecb016e1ab4741a824"
     },
     {
      "path": "Ego/Terzo/textures/Material.002_baseColor.jpeg.import",
-     "size": 716,
-     "sha256": "0494e19629dc66b623f1859a73b888ce13aabc3e4b50045aca86e430a1ca34d1"
+     "size": 748,
+     "sha256": "1221cc6c9dd1fce9d2e4646947d8766281b174d0aea1e8cdc645d3d3117d4607"
     },
     {
      "path": "Ego/Terzo/textures/Material.023_baseColor.jpeg.import",
-     "size": 716,
-     "sha256": "eda5ed21d0d9b53a76b5aa8e928b5aea79c4da82cc629dddc0f195cf31c9c50e"
+     "size": 748,
+     "sha256": "ccee43bbbc428693b852b7e96125f287adc70a2e4d033f0c74efb8ca2a360d33"
     },
     {
      "path": "Ego/Terzo/textures/Material.028_baseColor.png.import",
-     "size": 713,
-     "sha256": "75bd97b8e9cea12c2d0b471de88f38f671bdfff953da2420b854a1b41508ed0a"
+     "size": 745,
+     "sha256": "e19f1621b839b7ff8c8a9d79514023636e49dc2eee13c89cd46ce2202fdb1795"
     },
     {
      "path": "Ego/Terzo/textures/Tire_baseColor.png.import",
-     "size": 689,
-     "sha256": "e97fe4834d66e99b07394b8ae15a61baf75ff246e992322766fbe9ae158f70e2"
+     "size": 721,
+     "sha256": "a1c75ee044296460afd7b30839a2a778abfad0e23d3807111126eb039ffb95ff"
+    },
+    {
+     "path": "Ego/Terzo/textures/stex/Blanck_baseColor.jpeg-b9f95256ec1d940e44c7e03e2c8b98ea.stex",
+     "size": 2715571,
+     "sha256": "d6f3c2e7fd3f2cee3335ee7349a7ef0a6d9fe54e7dd51e2e21cffb20c1dbf2d2"
+    },
+    {
+     "path": "Ego/Terzo/textures/stex/CARBONE_baseColor.jpeg-2c0b68c50693295ea1d3bc23236f3b18.stex",
+     "size": 203523,
+     "sha256": "eb8cee8985a28e7c20622e2715e7ca4b808714adbd6297c0955f2f574ee033ea"
+    },
+    {
+     "path": "Ego/Terzo/textures/stex/Material.002_baseColor.jpeg-d18e118f6d7ddb12cb6dde6953347df4.stex",
+     "size": 117195,
+     "sha256": "811a9e6636c6366a0158d59ef73f01d1289544a0609f864505792e4f35af01e3"
+    },
+    {
+     "path": "Ego/Terzo/textures/stex/Material.023_baseColor.jpeg-2625368ee47fe5067a71db35e3870940.stex",
+     "size": 42177,
+     "sha256": "a00025ecb9661fe1dc503beadccd1c88e00ae088f45bd7f4dbf11047ba19de88"
+    },
+    {
+     "path": "Ego/Terzo/textures/stex/Material.028_baseColor.png-9a77fb090b59ea58e2bf1d328d05c494.stex",
+     "size": 49109,
+     "sha256": "a8ed1574203d08f97a481505e3c459c10c4b02ec8aeb976aa0d60dc6ba2b38b8"
+    },
+    {
+     "path": "Ego/Terzo/textures/stex/Tire_baseColor.png-e349615f1e1c4de2108266bae6278ec4.stex",
+     "size": 883679,
+     "sha256": "a0391cf0d96ffecc1a6b38b080b01901de37c4df722b26c1a92b7d5e27401dc5"
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
@@ -2268,7 +2268,7 @@
      }
     ]
    },
-   "download_size": 5555495
+   "download_size": 5555500
   }
  ]
 }

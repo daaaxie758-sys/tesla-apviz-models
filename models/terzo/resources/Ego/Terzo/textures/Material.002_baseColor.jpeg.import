@@ -2,7 +2,7 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/Material.002_baseColor.jpeg-d18e118f6d7ddb12cb6dde6953347df4.stex"
+path="res://Ego/Terzo/textures/stex/Material.002_baseColor.jpeg-d18e118f6d7ddb12cb6dde6953347df4.stex"
 metadata={
 "vram_texture": false
 }
@@ -10,7 +10,7 @@ metadata={
 [deps]
 
 source_file="res://Ego/Terzo/textures/Material.002_baseColor.jpeg"
-dest_files=[ "res://.import/Material.002_baseColor.jpeg-d18e118f6d7ddb12cb6dde6953347df4.stex" ]
+dest_files=[ "res://Ego/Terzo/textures/stex/Material.002_baseColor.jpeg-d18e118f6d7ddb12cb6dde6953347df4.stex" ]
 
 [params]
 
