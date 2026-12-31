@@ -5046,10 +5046,10 @@
   {
    "id": "p911",
    "name": "Porsche 911（老款 Model Y）",
-   "version": "0.13-y-old",
+   "version": "0.14-y-old",
    "author": "GAOFEI 911 / old-Y 适配",
    "description": "Porsche 911 测试版，源模型来自 cars.gao-fei.com 的 911，固定青绿色车漆。当前版本为无纹理减面版，已加入大灯、刹车灯、左右转向/双闪、倒车灯叠加联动；车轮和车门联动后续版本补齐。",
-   "changes": "v0.13：无减面性能测试版。911 原版 750106 三角面全量导入，72 个部件；为了先测 Atom 卡不卡，车轮、车门、玻璃暂未拆联动，全部按原版位置固定在整车里；材质/车标/内饰/尾灯保留。如果流畅，再拆全精度联动。",
+   "changes": "v0.14：修复车机提示缺少模型文件。v0.13 的依赖清单里残留了 20 个旧材质名，车机基座里不存在；已清理全部内部资源路径，needs 回到 15。无减面 750106 三角面保持不变。",
    "root": "models/p911/resources",
    "pictures": "models/p911/preview",
    "requires": {
@@ -7229,17 +7229,17 @@
     {
      "path": "Ego/P911/11_Break_Disc_001.material",
      "size": 1907,
-     "sha256": "622c58ec530b197a877d29beb8dff3626ec84339eca8c9880e36371a69713a71"
+     "sha256": "61b92ac426faa4f16d67bb57e7b34c34d1e8f9d68e3db52017e2a7fb190b9835"
     },
     {
      "path": "Ego/P911/Black_Plastic_001.material",
      "size": 1633,
-     "sha256": "99342b81e52a7a90ca0f3a50346d5ae469b05be8d539fa59147af6b1d75b7652"
+     "sha256": "bb8842a7022d78ba38941c5f9ee5dd42897644f308f10a4691d2665489b0e35e"
     },
     {
      "path": "Ego/P911/Black_paint_007.material",
      "size": 1767,
-     "sha256": "ee829f063d64671acfaaec3f6cb1960bafb3225e2ae7b9236e23ce8c86e0e9bf"
+     "sha256": "dff459a5d166286a7617996696c0ddf23e635ecf8f52305acd42bd55edf05932"
     },
     {
      "path": "Ego/P911/CaliperRed.material",
@@ -7249,32 +7249,32 @@
     {
      "path": "Ego/P911/Car_plastic_dark_002.material",
      "size": 1639,
-     "sha256": "dbd7a9ace564852471d9780dbe235e5832e896b6cc8a799009658ad05390e676"
+     "sha256": "c00d02e46668f7cf8025bc9ef21eed84216cd8c645fc96da1d7e74424c357622"
     },
     {
      "path": "Ego/P911/Car_plastic_dark_003.material",
      "size": 1639,
-     "sha256": "4af5d3f6ce2d098144d86ae7b367fe0ada898685a70e8db2df20bea011a389e7"
+     "sha256": "f6a6e321ef0feddad9ca9e84c57c0dccd5ac74c66b734bcb3a682d0f88f3c11a"
     },
     {
      "path": "Ego/P911/Car_plastic_dark_005.material",
      "size": 1651,
-     "sha256": "4af8696a782b11bc68b961429c15e20a5d4c322d792383c0214b1dccde4a7ec4"
+     "sha256": "f2c4bb5b44272883e3096c72a5409cc67c7cd75aba1331c6a57a0ecc28d7f4a0"
     },
     {
      "path": "Ego/P911/Car_plastic_dark_display2_003.material",
      "size": 1884,
-     "sha256": "245bcf7810c557bd18ad36d435317dc3f6c13b40f8fd5e884a66d503f3ec9165"
+     "sha256": "cec8ebfb9767d43a1b4d91a5bba596adfe8de9f3477dc3c1bf20748228b30478"
     },
     {
      "path": "Ego/P911/Car_plastic_dark_display_003.material",
      "size": 1882,
-     "sha256": "a7a503e630c86c14a0255addc9d186d12412666e22f18ee8861b92fad0d3e779"
+     "sha256": "c4e453e0ea3e63945743ef7b58a472624062d8a48e3d09f7cf12a7f864def58a"
     },
     {
      "path": "Ego/P911/Car_plastic_gray_001.material",
      "size": 1651,
-     "sha256": "3c4b3e5987bea702f858a726a2f68fb5b37ebe20efadf48e95ac2b2f9a0bbbeb"
+     "sha256": "0c2c4ae4944b6449fe180b2922252ffa8eb95b7014f550001ca5dadbc13309b3"
     },
     {
      "path": "Ego/P911/Carbon.material",
@@ -7284,7 +7284,7 @@
     {
      "path": "Ego/P911/Carbon_Fibre_002.material",
      "size": 1607,
-     "sha256": "d32b53782fea7c5f87bb2fb4fd164b5e034ce734913b9af1a9a3acb79d9f480a"
+     "sha256": "7b8dcee7337acbfd3405e9727f74fd4acf8eb850fd986c003177bacf66f0b82d"
     },
     {
      "path": "Ego/P911/Empty.tres",
@@ -7304,12 +7304,12 @@
     {
      "path": "Ego/P911/GLB________LED_______.material",
      "size": 1821,
-     "sha256": "dc7bedcdd94de115e2f623263bc168473159a0d33a91e652e72eefe17406afae"
+     "sha256": "7973770dea073bc19fe8e7bc2a154794001219c4df5100feca89952fc5168b54"
     },
     {
      "path": "Ego/P911/GLB________________.material",
      "size": 1661,
-     "sha256": "792c3a3f752182d273af6e3a9359936d106e202a94556de209c60ed76b7a2d4e"
+     "sha256": "2c82ff483e16d119374d6df09924b1194f8f6c814414c52872dbd3d9d18bab20"
     },
     {
      "path": "Ego/P911/GlassDark.material",
@@ -7414,7 +7414,7 @@
     {
      "path": "Ego/P911/Noise_Illusion_Mirror_007.material",
      "size": 1625,
-     "sha256": "406f0ffad980b846ea9605c190c923c13e064079373ec453effde73c7cccc957"
+     "sha256": "748d795e941b89e7e5806de3cacbdb2632a348052eedbd1b848bae8cc5039703"
     },
     {
      "path": "Ego/P911/P911Door.gd",
@@ -7479,7 +7479,7 @@
     {
      "path": "Ego/P911/Red_car_lights_glass_001.material",
      "size": 1623,
-     "sha256": "a636ade530606ccbdb45f4429e2e607c7fbeeda9119cbed8439d696e1b0c7433"
+     "sha256": "2a57253386a78b5d38730758444069c5582f8aa4541eb111e2bae9e790d74b90"
     },
     {
      "path": "Ego/P911/RoofBlack.material",
@@ -7499,7 +7499,7 @@
     {
      "path": "Ego/P911/_______________.material",
      "size": 1641,
-     "sha256": "07712cbc1d68b2d990f19dc8f41c1aeba0531e021b8521ae76e488b66fc73d03"
+     "sha256": "bae62ee894d53bb02810e5de005f8e415c91480da717e697efb1a3df01c2aec0"
     },
     {
      "path": "Ego/P911/bolt_001.material",
@@ -7574,27 +7574,27 @@
     {
      "path": "Ego/P911/glossy_black_013.material",
      "size": 1631,
-     "sha256": "e1337ef660bed88da6404bcf8c42367a885e6d1a8718381e487595c5a474a35b"
+     "sha256": "36048d93afe288da58d5375456721a9eeb120d244420358c3033719366cf702d"
     },
     {
      "path": "Ego/P911/glossy_black_050.material",
      "size": 1631,
-     "sha256": "ee8760668912e0d590bf553c065f46e0a209e6a1b5621916745e1bc7d7bea92c"
+     "sha256": "5196362d9f495d337bbcedadf7238c63b0192241c7cb319f650d155d78d5cf0e"
     },
     {
      "path": "Ego/P911/glossy_black_display2_003.material",
      "size": 1876,
-     "sha256": "33b1dabe42d267dab45270d31f8d65c994c5a2793b2579fb80c40fc08952bae4"
+     "sha256": "1b152c72a31cc8049b550156a672253a4b86376060937468fc96685448f351d7"
     },
     {
      "path": "Ego/P911/glossy_black_display_003.material",
      "size": 1874,
-     "sha256": "306d2cfc30b72d38cb3cbcc2f86db5ee0c7c75ff68e2762dd3b7b9d90f50ffca"
+     "sha256": "2c481407bbe4f60ed702eea87eb5e32c39b3274997148d7a6c94e8a4dca7289c"
     },
     {
      "path": "Ego/P911/hardened_mrtal_001.material",
      "size": 1623,
-     "sha256": "6f20a98020be04af024bb79051b34e83f4803ae2bbcfd1a9fffb4461c29416eb"
+     "sha256": "0abd920bd13e003c2bbb2444ee5509423353610cd740ff1dfe96a6499f95515f"
     },
     {
      "path": "Ego/P911/headlight_001.material",
@@ -7679,7 +7679,7 @@
     {
      "path": "Ego/P911/mesi_for_rim_001.material",
      "size": 1643,
-     "sha256": "603a0e49958af4c1ea60da22fdb7a813c275b9179cb33145beaf14716a7eac9f"
+     "sha256": "91dc1abd0560736eb670808b75684963ad8be85eb811d59e1147b179a2c82d93"
     },
     {
      "path": "Ego/P911/metal_005.material",
@@ -7729,7 +7729,7 @@
     {
      "path": "Ego/P911/plastic_for_rim_001.material",
      "size": 1649,
-     "sha256": "4baea9b32ef7212254643e22ad0a2d328249afd03aaec6b6ef9736d1550e90d1"
+     "sha256": "c4e37c11147fca2d9c8717b6da4b57fb0571cfd19f8d2c962eea2f884392b469"
     },
     {
      "path": "Ego/P911/rims_001.material",
@@ -8163,25 +8163,6 @@
     "Ego/3/Objects/Headlights_Projections.obj",
     "Ego/3/Objects/Stoplights_Projections.obj",
     "Ego/3/Stoplights_Projection.material",
-    "Ego/P911/11_Break Disc_001.material",
-    "Ego/P911/Black Plastic_001.material",
-    "Ego/P911/Black paint_007.material",
-    "Ego/P911/Car plastic dark_002.material",
-    "Ego/P911/Car plastic dark_003.material",
-    "Ego/P911/Car plastic dark_005.material",
-    "Ego/P911/Car plastic dark_display2_003.material",
-    "Ego/P911/Car plastic dark_display_003.material",
-    "Ego/P911/Car plastic gray_001.material",
-    "Ego/P911/Carbon Fibre_002.material",
-    "Ego/P911/Noise Illusion Mirror_007.material",
-    "Ego/P911/Red car lights glass_001.material",
-    "Ego/P911/glossy black_013.material",
-    "Ego/P911/glossy black_050.material",
-    "Ego/P911/glossy black_display2_003.material",
-    "Ego/P911/glossy black_display_003.material",
-    "Ego/P911/hardened mrtal_001.material",
-    "Ego/P911/mesi for rim_001.material",
-    "Ego/P911/plastic for rim_001.material",
     "misc_geom/Plate_Viewport.tscn",
     "mobile/materials/airflow.material",
     "mobile/materials/defrost_front.material",
@@ -8558,7 +8539,7 @@
     ],
     "shots": []
    },
-   "download_size": 63340384
+   "download_size": 63340449
   },
   {
    "id": "sf90xx",
