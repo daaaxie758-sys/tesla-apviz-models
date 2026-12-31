@@ -364,9 +364,7 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 [ext_resource path="res://Ego/P911/Empty.tres" type="ArrayMesh" id=236]
 [ext_resource path="res://Ego/P911/EmptyBrake.tscn" type="PackedScene" id=237]
 [ext_resource path="res://Ego/P911/P911VisualNoWheels.scn" type="PackedScene" id=238]
-[ext_resource path="res://Ego/P911/StudioOverride.gd" type="Script" id=900]
 
-[ext_resource path="res://Ego/P911/P911Lights.scn" type="PackedScene" id=901]
 
 [ext_resource path="res://Ego/P911/P911DoorL.scn" type="PackedScene" id=902]
 [ext_resource path="res://Ego/P911/P911DoorR.scn" type="PackedScene" id=903]
@@ -1113,10 +1111,8 @@ mesh = ExtResource( 236 )
 
 [node name="AstonVisual" parent="." instance=ExtResource( 238 )]
 
-[node name="StudioOverride" type="Node" parent="."]
 script = ExtResource( 900 )
 
-[node name="P911Lights" parent="." instance=ExtResource( 901 )]
 [node name="P911DoorL" parent="." instance=ExtResource( 902 )]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0.591, -0.852 )
 

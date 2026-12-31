@@ -364,9 +364,7 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 [ext_resource path="res://Ego/SF90/Empty.tres" type="ArrayMesh" id=236]
 [ext_resource path="res://Ego/SF90/EmptyBrake.tscn" type="PackedScene" id=237]
 [ext_resource path="res://Ego/SF90/SF90Visual.scn" type="PackedScene" id=238]
-[ext_resource path="res://Ego/SF90/StudioOverride.gd" type="Script" id=900]
 
-[ext_resource path="res://Ego/SF90/SF90Lights.scn" type="PackedScene" id=901]
 
 [ext_resource path="res://Ego/SF90/SF90DoorL.scn" type="PackedScene" id=902]
 [ext_resource path="res://Ego/SF90/SF90DoorR.scn" type="PackedScene" id=903]
@@ -1112,10 +1110,8 @@ mesh = ExtResource( 236 )
 
 [node name="AstonVisual" parent="." instance=ExtResource( 238 )]
 
-[node name="StudioOverride" type="Node" parent="."]
 script = ExtResource( 900 )
 
-[node name="SF90Lights" parent="." instance=ExtResource( 901 )]
 [node name="SF90DoorL" parent="." instance=ExtResource( 902 )]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.73945, 0.64357, -0.900086 )
 

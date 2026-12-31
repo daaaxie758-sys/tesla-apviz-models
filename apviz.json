@@ -5046,10 +5046,10 @@
   {
    "id": "p911",
    "name": "Porsche 911（老款 Model Y）",
-   "version": "0.10-y-old",
+   "version": "0.11-y-old",
    "author": "GAOFEI 911 / old-Y 适配",
    "description": "Porsche 911 测试版，源模型来自 cars.gao-fei.com 的 911，固定青绿色车漆。当前版本为无纹理减面版，已加入大灯、刹车灯、左右转向/双闪、倒车灯叠加联动；车轮和车门联动后续版本补齐。",
-   "changes": "v0.10：补轮毂中心保时捷盾徽与棚拍地面预览；保留完整材质槽、车标、红色尾灯、棕褐内饰、玻璃、清漆、HDRI探针和联动。",
+   "changes": "v0.11：移除额外灯光层：删除 StudioOverride 的方向灯/舱内补光/HDRI探针、P911Lights 灯条灯球；保留原版材质、车标、玻璃、清漆和车体。",
    "root": "models/p911/resources",
    "pictures": "models/p911/preview",
    "requires": {
@@ -5075,11 +5075,6 @@
      "path": "Ego/P911/Black paint_007.material",
      "size": 1767,
      "sha256": "ee829f063d64671acfaaec3f6cb1960bafb3225e2ae7b9236e23ce8c86e0e9bf"
-    },
-    {
-     "path": "Ego/P911/CaliperRed.material",
-     "size": 1594,
-     "sha256": "bd6e03a21929cf81a6b030e377f9f7d13ed5b08e6cfd7bb208b039c6a14f7468"
     },
     {
      "path": "Ego/P911/Car plastic dark_002.material",
@@ -5242,11 +5237,6 @@
      "sha256": "406f0ffad980b846ea9605c190c923c13e064079373ec453effde73c7cccc957"
     },
     {
-     "path": "Ego/P911/P911Caliper.scn",
-     "size": 291047,
-     "sha256": "98e88c11bdaa5a8634d81342fd5d89657a75d6d41b4eb18461e409917f788266"
-    },
-    {
      "path": "Ego/P911/P911Door.gd",
      "size": 396,
      "sha256": "7fbb38e5aff589ef0b9402ed11e65bea1b7c7c7459be6a0b8c524dce3edb77cb"
@@ -5265,31 +5255,6 @@
      "path": "Ego/P911/P911GlassClean.scn",
      "size": 138006,
      "sha256": "b086c950ef80eb9b1c6b54a63be067d6012710eb6b2f5a026934a6e4925ee89b"
-    },
-    {
-     "path": "Ego/P911/P911LightAmber.material",
-     "size": 1268,
-     "sha256": "c00ba6acc121da64ff68b052c47e532cac3d73c9a805076749faa75f2be7fc7a"
-    },
-    {
-     "path": "Ego/P911/P911LightRed.material",
-     "size": 1266,
-     "sha256": "7cc15ccba66d91c324181e15afa10a0c5660aa54ef014c4c82d145ecbe4c6228"
-    },
-    {
-     "path": "Ego/P911/P911LightWhite.material",
-     "size": 1268,
-     "sha256": "e9a168ffeb2d45e62026e14ca3e41038c230e2852325567dc9fd86be8b4aa207"
-    },
-    {
-     "path": "Ego/P911/P911Lights.scn",
-     "size": 3027,
-     "sha256": "b6cefe586592204f7e588909aeb0314e3c2f27990817a76df06f98a75efdfccd"
-    },
-    {
-     "path": "Ego/P911/P911LightsSync.gd",
-     "size": 749,
-     "sha256": "826d03bd59137eafad4af86f37f8930842d03573d40d4e9bfdc8d4a996f3c734"
     },
     {
      "path": "Ego/P911/P911Logo.scn",
@@ -5320,11 +5285,6 @@
      "path": "Ego/P911/RoofBlack.material",
      "size": 1593,
      "sha256": "e77cfee6a1352f0c06232570d676e6d33c102bb1eb8b676bceaf6637bf442a0c"
-    },
-    {
-     "path": "Ego/P911/StudioOverride.gd",
-     "size": 3494,
-     "sha256": "f3f26df11beff8d4a36ae0b9e54c87e2babb6f14222bd3ba3d4e65c6c30d8d2f"
     },
     {
      "path": "Ego/P911/Wheel.gd",
@@ -5448,13 +5408,13 @@
     },
     {
      "path": "Ego/P911/leather_white_006.material",
-     "size": 2151,
-     "sha256": "9cf227ccf41b8fae3d2777f790877f5cac49da2ff5833067c36c8532f64fd15c"
+     "size": 1971,
+     "sha256": "0f44b300d652c8f983ae419e9c9020f820f7cc815745731d599f32cc7be84e61"
     },
     {
      "path": "Ego/P911/leather_white_logo_001.material",
-     "size": 2162,
-     "sha256": "458e4441578aafbf8a00f0f8c6a55e48cdabf9d7e4ee77d3b4c71d61686e1720"
+     "size": 1982,
+     "sha256": "c22380cc54ff294b36705d99a5d6260adc77b5d56d7db1909dbdfb44d5b6cd8c"
     },
     {
      "path": "Ego/P911/leather_white_strochka_001.material",
@@ -5565,16 +5525,6 @@
      "path": "Ego/P911/spring_007.material",
      "size": 1631,
      "sha256": "a62a6799fc4a2c380df62e3ec88fc710832047158306e3df7386cb5cf116b402"
-    },
-    {
-     "path": "Ego/P911/stex/studio_fj.hdr-e14b7b942369500aafffd41458914f0f.stex",
-     "size": 2097172,
-     "sha256": "489d9190269b82b2ebdfd8bc9ecc7d60a849b6a0f73eecc2bbb1405e886e9cfe"
-    },
-    {
-     "path": "Ego/P911/studio_fj.hdr.import",
-     "size": 676,
-     "sha256": "6151debf142c70106a9ba3d9ba95119856bac95faa7118c3ba777a19bfe59ad5"
     },
     {
      "path": "Ego/P911/tailligt_002.material",
@@ -5963,8 +5913,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 45513,
-     "sha256": "6169f05a6942bbca18a8d5464bfa346d66775a8916d73b2a399a77c31b72c25f"
+     "size": 45243,
+     "sha256": "5685ad6554a29d2a1819859464b97e1dd6cec5b9d4477aff6f4a2130681d8bd1"
     }
    ],
    "needs": [
@@ -6349,15 +6299,15 @@
     ],
     "shots": []
    },
-   "download_size": 14363720
+   "download_size": 13692839
   },
   {
    "id": "sf90xx",
    "name": "Ferrari SF90 XX（老款 Model Y）",
-   "version": "0.9-y-old",
+   "version": "0.10-y-old",
    "author": "GAOFEI SF90 XX / old-Y 适配",
    "description": "Ferrari SF90 XX 测试版，源模型来自 cars.gao-fei.com 的 SF90 XX，固定银色车漆。当前版本为无纹理减面版，已加入大灯、刹车灯、左右转向/双闪、倒车灯叠加联动；车轮和车门联动后续版本补齐。",
-   "changes": "v0.9：补轮毂中心法拉利盾徽与棚拍地面预览；保留完整材质槽、法拉利盾徽/鼻标、红内饰、玻璃、清漆、HDRI探针和联动。",
+   "changes": "v0.10：移除额外灯光层：删除 StudioOverride 的方向灯/舱内补光/HDRI探针、SF90Lights 灯条灯球；保留原版材质、车标、玻璃、清漆和车体。",
    "root": "models/sf90xx/resources",
    "pictures": "models/sf90xx/preview",
    "requires": {
@@ -6525,31 +6475,6 @@
      "sha256": "c5d8c48550203fb32b5dcc3f78564dea83ee88787cffa52e7aa2c5098bcfe84c"
     },
     {
-     "path": "Ego/SF90/SF90LightAmber.material",
-     "size": 1239,
-     "sha256": "b71e5a5df6864b2cc82a53babdf2d29fa326f8b451d8d2b50246b96e08397c14"
-    },
-    {
-     "path": "Ego/SF90/SF90LightRed.material",
-     "size": 1239,
-     "sha256": "2aa2d2138ba6e13153b480160b3a824576b413b7382f13020b3ee9c1a0ddfe0a"
-    },
-    {
-     "path": "Ego/SF90/SF90LightWhite.material",
-     "size": 1239,
-     "sha256": "c59f6784824748dce9d47294d750a5275bb2d49e306d32286bc38956e21022ec"
-    },
-    {
-     "path": "Ego/SF90/SF90Lights.scn",
-     "size": 3027,
-     "sha256": "559f95a6156ffa78fbfe111de0a3b12f7e883b36987bdee4a262d619ba4be0ba"
-    },
-    {
-     "path": "Ego/SF90/SF90LightsSync.gd",
-     "size": 742,
-     "sha256": "9be8b40c4db4b55dee26bc8284c7594d4522f6ae4076a751f2ecd08dfed6eca0"
-    },
-    {
      "path": "Ego/SF90/SF90Logo.scn",
      "size": 2561,
      "sha256": "1d0895dda0cd140a46fd85c8996f50bdfde4d58dad9247747045da2779654967"
@@ -6573,11 +6498,6 @@
      "path": "Ego/SF90/Steel_003.material",
      "size": 1605,
      "sha256": "0b1ad5af41a114809ff3f3ff988741fbe059a4192f44ff94d491c870bd32b562"
-    },
-    {
-     "path": "Ego/SF90/StudioOverride.gd",
-     "size": 3494,
-     "sha256": "05d50e7e3df5ec2ff1f1238bfc7b20ec9b6887e74130a7a5a1e3aa8d89332aef"
     },
     {
      "path": "Ego/SF90/Tail lights glass_001--lamp-cover.material",
@@ -6626,8 +6546,8 @@
     },
     {
      "path": "Ego/SF90/cabin_charcoal_leather.material",
-     "size": 1950,
-     "sha256": "8db32ddf8b933bf38216e4374f4262a6d48650465046c5de1c2bb21ad6725f0f"
+     "size": 1770,
+     "sha256": "ea7f1fa5925f05579b5ff7b83554e3458d36cec3154e30b0f546f287ac00da55"
     },
     {
      "path": "Ego/SF90/cabin_matte_carpet.material",
@@ -6663,16 +6583,6 @@
      "path": "Ego/SF90/paint-body.material",
      "size": 1735,
      "sha256": "0746b35993210078d2eac328f8b80bbee6384474b991601931a0b4535b1428c7"
-    },
-    {
-     "path": "Ego/SF90/stex/studio_fj.hdr-87c8bfca68c733fc45b7be425cea840d.stex",
-     "size": 2097172,
-     "sha256": "489d9190269b82b2ebdfd8bc9ecc7d60a849b6a0f73eecc2bbb1405e886e9cfe"
-    },
-    {
-     "path": "Ego/SF90/studio_fj.hdr.import",
-     "size": 676,
-     "sha256": "c502f3259095ad513fac9f464b5bac3dbf478468b428a81011efdd2d9b5fd581"
     },
     {
      "path": "Ego/SF90/textures/stex/tex_0.png-ad43ca74ebd5eaad08762a71ce405f64.stex",
@@ -7091,8 +7001,8 @@
     },
     {
      "path": "Ego/SF90/xx_rosso_leather.material",
-     "size": 2005,
-     "sha256": "5aff6f72b46e57139aeca620ff5760ee03a09eea1f8bb995f9242f5b113a5925"
+     "size": 1825,
+     "sha256": "724d3f566def443af47962bf47e9018ba7d5683166a1fdd13be324ed2f28e3db"
     },
     {
      "path": "Ego/SF90/xx_rosso_thread.material",
@@ -7136,8 +7046,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 45512,
-     "sha256": "a01c7a402d5f036dffd3b891c84cdc70d016d18962fd630ee735157fc363e5ba"
+     "size": 45242,
+     "sha256": "1a693e8eed07b06bf9c4ae0d5ae43d7246a409c57a5105c8560295ee41db4bf0"
     }
    ],
    "needs": [
@@ -7522,7 +7432,7 @@
     ],
     "shots": []
    },
-   "download_size": 10090139
+   "download_size": 9614913
   }
  ]
 }
