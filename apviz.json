@@ -5358,8 +5358,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 44798,
-     "sha256": "02de5233728118805e521f17c25fd66d87c09e874c7931dbffb6a1328bd19e78"
+     "size": 44797,
+     "sha256": "609fa05c9abd18dbbe9071ab3a42dee585f54ff921735d8f923cc7b28a4ff549"
     }
    ],
    "needs": [
@@ -5368,7 +5368,6 @@
     "Ego/3/Objects/Headlights_Projections.obj",
     "Ego/3/Objects/Stoplights_Projections.obj",
     "Ego/3/Stoplights_Projection.material",
-    "Ego/P911/P911Wheel.tscn",
     "misc_geom/Plate_Viewport.tscn",
     "mobile/materials/airflow.material",
     "mobile/materials/defrost_front.material",
@@ -6112,8 +6111,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 44790,
-     "sha256": "dece316f2aa4b759cfdfad6187eaa4e026705c49762edd06860f233c16f7e636"
+     "size": 44789,
+     "sha256": "3b2030950ddfce48b60b040bbd8d445b1e2d7de675c404ee182b38d24c7f2327"
     }
    ],
    "needs": [
@@ -6122,7 +6121,6 @@
     "Ego/3/Objects/Headlights_Projections.obj",
     "Ego/3/Objects/Stoplights_Projections.obj",
     "Ego/3/Stoplights_Projection.material",
-    "Ego/SF90/SF90Wheel.tscn",
     "misc_geom/Plate_Viewport.tscn",
     "mobile/materials/airflow.material",
     "mobile/materials/defrost_front.material",
