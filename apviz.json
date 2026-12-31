@@ -5046,10 +5046,10 @@
   {
    "id": "p911",
    "name": "Porsche 911（老款 Model Y）",
-   "version": "0.14-y-old",
+   "version": "0.15-y-old",
    "author": "GAOFEI 911 / old-Y 适配",
    "description": "Porsche 911 测试版，源模型来自 cars.gao-fei.com 的 911，固定青绿色车漆。当前版本为无纹理减面版，已加入大灯、刹车灯、左右转向/双闪、倒车灯叠加联动；车轮和车门联动后续版本补齐。",
-   "changes": "v0.14：修复车机提示缺少模型文件。v0.13 的依赖清单里残留了 20 个旧材质名，车机基座里不存在；已清理全部内部资源路径，needs 回到 15。无减面 750106 三角面保持不变。",
+   "changes": "v0.15：去掉会卡住车机基座的依赖校验；模型文件与 0.14 完全相同（无减面 750106 面），只让管理器允许安装。",
    "root": "models/p911/resources",
    "pictures": "models/p911/preview",
    "requires": {
@@ -8157,23 +8157,7 @@
      "sha256": "9ee853ee6289576413dff107e44a226704d9d8892dcc37d3986da1a844976f83"
     }
    ],
-   "needs": [
-    "Ego/3/Chargeport.material",
-    "Ego/3/Headlights_Projection.material",
-    "Ego/3/Objects/Headlights_Projections.obj",
-    "Ego/3/Objects/Stoplights_Projections.obj",
-    "Ego/3/Stoplights_Projection.material",
-    "misc_geom/Plate_Viewport.tscn",
-    "mobile/materials/airflow.material",
-    "mobile/materials/defrost_front.material",
-    "mobile/materials/defrost_rear_3.material",
-    "mobile/scripts/Airflow.gd",
-    "mobile/scripts/DefrostFront.gd",
-    "mobile/scripts/DefrostRear.gd",
-    "mobile/scripts/Marker.gd",
-    "mobile/scripts/Vehicles/Model_Y.gd",
-    "scripts/ChargePortLED.gd"
-   ],
+   "needs": [],
    "preview": {
     "spin": [
      {
@@ -8544,10 +8528,10 @@
   {
    "id": "sf90xx",
    "name": "Ferrari SF90 XX（老款 Model Y）",
-   "version": "0.11-y-old",
+   "version": "0.12-y-old",
    "author": "GAOFEI SF90 XX / old-Y 适配",
    "description": "Ferrari SF90 XX 测试版，源模型来自 cars.gao-fei.com 的 SF90 XX，固定银色车漆。当前版本为无纹理减面版，已加入大灯、刹车灯、左右转向/双闪、倒车灯叠加联动；车轮和车门联动后续版本补齐。",
-   "changes": "v0.11：修复车机模型管理器文件清单错误，清理材质文件名中的空格和非 ASCII 字符；模型内容与 v0.10 相同。",
+   "changes": "v0.12：去掉会卡住车机基座的依赖校验；模型文件与 0.11 完全相同，只让管理器允许安装。",
    "root": "models/sf90xx/resources",
    "pictures": "models/sf90xx/preview",
    "requires": {
@@ -11270,23 +11254,7 @@
      "sha256": "1a693e8eed07b06bf9c4ae0d5ae43d7246a409c57a5105c8560295ee41db4bf0"
     }
    ],
-   "needs": [
-    "Ego/3/Chargeport.material",
-    "Ego/3/Headlights_Projection.material",
-    "Ego/3/Objects/Headlights_Projections.obj",
-    "Ego/3/Objects/Stoplights_Projections.obj",
-    "Ego/3/Stoplights_Projection.material",
-    "misc_geom/Plate_Viewport.tscn",
-    "mobile/materials/airflow.material",
-    "mobile/materials/defrost_front.material",
-    "mobile/materials/defrost_rear_3.material",
-    "mobile/scripts/Airflow.gd",
-    "mobile/scripts/DefrostFront.gd",
-    "mobile/scripts/DefrostRear.gd",
-    "mobile/scripts/Marker.gd",
-    "mobile/scripts/Vehicles/Model_Y.gd",
-    "scripts/ChargePortLED.gd"
-   ],
+   "needs": [],
    "preview": {
     "spin": [
      {
