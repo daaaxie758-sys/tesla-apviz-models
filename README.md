@@ -115,3 +115,13 @@
 - 刹车灯接入：跟随 `Brake_Lights_Left/Right/Center`
 - 灯组几何常显，源颜色保持
 - 转向灯、倒车灯在源材质中没有独立灯组，后续再评估
+
+## Porsche 911 / Ferrari SF90 XX（老款 Model Y）
+
+- 来源：cars.gao-fei.com 的 Porsche 911 与 Ferrari SF90 XX。
+- 当前版本：Porsche 911 `0.5-y-old`；Ferrari SF90 XX `0.4-y-old`。
+- 固定车身颜色：911 青绿色；SF90 XX 银色。
+- 联动：四轮、左右车门、大灯、刹车灯、左右转向/双闪、倒车灯。
+- 视觉：按源模型拆出四轮、车门，避免静态重复件；源贴图已转为 512 级别 stex 打包。
+- 预览：使用与车机 `StudioOverride` 相同的预览灯光环境渲染。
+- 已知限制：源模型本身没有独立贴图的材质仍为纯色；贴图已降分辨率以适应 Atom；SF90/911 车门开合依赖原车 `LFDoorAnimation`/`RFDoorAnimation`，最终效果以车机为准。
