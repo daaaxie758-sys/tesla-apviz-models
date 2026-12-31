@@ -1,6 +1,8 @@
 extends Node
 var _timer=0.0
 var _env
+var _dome
+var _probe
 
 func _ready():
     _env=_make_env()
@@ -16,11 +18,11 @@ func _process(delta):
 func _make_env():
     var env=Environment.new()
     env.background_mode=Environment.BG_COLOR
-    env.background_color=Color(24.0/255.0,27.0/255.0,36.0/255.0)
-    env.ambient_light_color=Color(0.62,0.67,0.78)
-    env.ambient_light_energy=0.9
-    env.tonemap_mode=Environment.TONE_MAPPER_LINEAR
-    env.tonemap_exposure=1.0
+    env.background_color=Color(0.01,0.012,0.016)
+    env.ambient_light_color=Color(0.35,0.37,0.42)
+    env.ambient_light_energy=0.25
+    env.tonemap_mode=Environment.TONE_MAPPER_ACES
+    env.tonemap_exposure=0.85
     env.glow_enabled=true
     env.glow_intensity=0.25
     env.glow_strength=0.8
@@ -33,16 +35,56 @@ func _collect(n,out):
         out.append(c)
         _collect(c,out)
 
+func _ensure_dome():
+    if has_node("StudioHDRDome"):
+        return
+    var mat=SpatialMaterial.new()
+    mat.flags_unshaded=true
+    mat.albedo_texture=load("res://Ego/SF90/studio_fj.hdr")
+    mat.params_cull_mode=SpatialMaterial.CULL_DISABLED
+    var sphere=SphereMesh.new()
+    sphere.radius=20.0
+    sphere.height=40.0
+    sphere.radial_segments=64
+    sphere.rings=32
+    _dome=MeshInstance.new()
+    _dome.name="StudioHDRDome"
+    _dome.mesh=sphere
+    _dome.material_override=mat
+    _dome.layers=2
+    add_child(_dome)
+
+func _ensure_probe():
+    if has_node("StudioProbe"):
+        return
+    _probe=ReflectionProbe.new()
+    _probe.name="StudioProbe"
+    _probe.extents=Vector3(20.0,20.0,20.0)
+    _probe.origin_offset=Vector3(0.0,0.6,0.0)
+    _probe.update_mode=0
+    _probe.interior_enable=true
+    _probe.box_projection=false
+    _probe.cull_mask=3
+    _probe.intensity=1.0
+    _probe.max_distance=100.0
+    add_child(_probe)
+
 func _apply():
     var vp=get_viewport()
     if vp==null:
         return
+    _ensure_dome()
+    _ensure_probe()
     var nodes=[]
     _collect(vp,nodes)
     for n in nodes:
         var c=n.get_class()
         if (c=="DirectionalLight" or c=="OmniLight" or c=="SpotLight") and not n.is_in_group("studio_override") and n.visible:
             n.visible=false
+        if c=="Camera":
+            n.cull_mask=n.cull_mask & ~2
+            if n.cull_mask==0:
+                n.cull_mask=1
     var found=0
     for n in nodes:
         if n.get_class()=="WorldEnvironment":
@@ -56,9 +98,9 @@ func _apply():
     if w!=null:
         w.environment=_env
     if not has_node("StudioKey"):
-        _add_light("StudioKey", Vector3(-52,42,0), 1.4, Color(1.0,0.97,0.92), true)
-        _add_light("StudioFill", Vector3(-22,-140,0), 0.45, Color(0.8,0.86,1.0), false)
-        _add_light("StudioRim", Vector3(-35,175,0), 0.55, Color(1,1,1), false)
+        _add_light("StudioKey", Vector3(-52,42,0), 0.9, Color(1.0,0.97,0.92), true)
+        _add_light("StudioFill", Vector3(-22,-140,0), 0.3, Color(0.8,0.86,1.0), false)
+        _add_light("StudioRim", Vector3(-35,175,0), 0.35, Color(1,1,1), false)
 
 func _add_light(nm, rot, energy, col, shadows):
     var l=DirectionalLight.new()
