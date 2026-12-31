@@ -1,4 +1,4 @@
-[gd_scene load_steps=76 format=2]
+[gd_scene load_steps=77 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -233,6 +233,8 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 [ext_resource path="res://Ego/Terzo/TerzoReverseLights.scn" type="PackedScene" id=243]
 [ext_resource path="res://Ego/Terzo/TerzoWing.scn" type="PackedScene" id=244]
 [ext_resource path="res://Ego/Terzo/TerzoTrunk.scn" type="PackedScene" id=245]
+[ext_resource path="res://Ego/Terzo/StudioOverride.gd" type="Script" id=900]
+
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
 script = ExtResource( 58 )
@@ -981,3 +983,6 @@ mesh = ExtResource( 236 )
 [node name="LamboDoorL" parent="." instance=ExtResource( 239 )]
 [node name="LamboDoorR" parent="." instance=ExtResource( 240 )]
 [node name="TerzoBrake" parent="Brake_Lights_Center" instance=ExtResource( 241 )]
+
+[node name="StudioOverride" type="Node" parent="."]
+script = ExtResource( 900 )

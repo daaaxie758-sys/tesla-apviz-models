@@ -1,4 +1,4 @@
-[gd_scene load_steps=75 format=2]
+[gd_scene load_steps=76 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -367,6 +367,8 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 [ext_resource path="res://Ego/Aston/AstonHeadlights.scn" type="PackedScene" id=239]
 [ext_resource path="res://Ego/Aston/AstonBrakeLights.scn" type="PackedScene" id=240]
 [ext_resource path="res://Ego/Aston/AstonTurnSignals.scn" type="PackedScene" id=241]
+[ext_resource path="res://Ego/Aston/StudioOverride.gd" type="Script" id=900]
+
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
 script = ExtResource( 58 )
@@ -1109,3 +1111,6 @@ mesh = ExtResource( 236 )
 
 
 [node name="AstonVisual" parent="." instance=ExtResource( 238 )]
+
+[node name="StudioOverride" type="Node" parent="."]
+script = ExtResource( 900 )

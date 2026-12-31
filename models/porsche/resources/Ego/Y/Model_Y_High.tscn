@@ -1,4 +1,4 @@
-[gd_scene load_steps=72 format=2]
+[gd_scene load_steps=73 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -240,6 +240,8 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 [ext_resource path="res://Ego/Porsche/Empty.tres" type="ArrayMesh" id=236]
 [ext_resource path="res://Ego/Porsche/EmptyBrake.tscn" type="PackedScene" id=237]
 [ext_resource path="res://Ego/Porsche/PorscheVisual.scn" type="PackedScene" id=238]
+[ext_resource path="res://Ego/Porsche/StudioOverride.gd" type="Script" id=900]
+
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
 script = ExtResource( 58 )
@@ -976,3 +978,6 @@ mesh = ExtResource( 236 )
 
 
 [node name="PorscheVisual" parent="." instance=ExtResource( 238 )]
+
+[node name="StudioOverride" type="Node" parent="."]
+script = ExtResource( 900 )

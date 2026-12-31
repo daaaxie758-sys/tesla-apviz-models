@@ -1,4 +1,4 @@
-[gd_scene load_steps=80 format=2]
+[gd_scene load_steps=81 format=2]
 
 [ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=39]
@@ -282,6 +282,8 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 [ext_resource path="res://Ego/Dallenbach/DirtSpoiler.scn" type="PackedScene" id=244]
 [ext_resource path="res://Ego/Dallenbach/DirtHeadlights.scn" type="PackedScene" id=245]
 [ext_resource path="res://Ego/Dallenbach/DirtRearLights.scn" type="PackedScene" id=246]
+[ext_resource path="res://Ego/Dallenbach/StudioOverride.gd" type="Script" id=900]
+
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
 script = ExtResource( 58 )
@@ -1035,3 +1037,6 @@ mesh = ExtResource( 236 )
 
 
 [node name="DallenbachVisual" parent="." instance=ExtResource( 238 )]
+
+[node name="StudioOverride" type="Node" parent="."]
+script = ExtResource( 900 )
