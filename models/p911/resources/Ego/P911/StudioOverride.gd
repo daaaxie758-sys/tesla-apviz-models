@@ -97,6 +97,16 @@ func _apply():
     var w=vp.find_world()
     if w!=null:
         w.environment=_env
+    if not has_node("StudioCabin"):
+        var cl=OmniLight.new()
+        cl.name="StudioCabin"
+        cl.translation=Vector3(0.0,0.85,0.0)
+        cl.light_energy=2.2
+        cl.light_color=Color(1.0,0.85,0.65)
+        cl.omni_range=2.6
+        cl.shadow_enabled=false
+        cl.add_to_group("studio_override")
+        add_child(cl)
     if not has_node("StudioKey"):
         _add_light("StudioKey", Vector3(-52,42,0), 0.9, Color(1.0,0.97,0.92), true)
         _add_light("StudioFill", Vector3(-22,-140,0), 0.3, Color(0.8,0.86,1.0), false)

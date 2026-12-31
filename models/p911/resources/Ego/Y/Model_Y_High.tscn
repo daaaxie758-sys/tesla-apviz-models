@@ -374,6 +374,8 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 
 [ext_resource path="res://Ego/P911/P911GlassClean.scn" type="PackedScene" id=905]
 
+[ext_resource path="res://Ego/P911/P911Logo.scn" type="PackedScene" id=906]
+
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
 script = ExtResource( 58 )
@@ -1122,3 +1124,5 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0.591, -0.852 )
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0.591, 0.852 )
 
 [node name="P911GlassClean" parent="." instance=ExtResource( 905 )]
+
+[node name="P911Logo" parent="." instance=ExtResource( 906 )]
