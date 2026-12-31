@@ -119,7 +119,7 @@
 ## Porsche 911 / Ferrari SF90 XX（老款 Model Y）
 
 - 来源：cars.gao-fei.com 的 Porsche 911 与 Ferrari SF90 XX。
-- 当前版本：Porsche 911 `0.5-y-old`；Ferrari SF90 XX `0.4-y-old`。
+- 当前版本：Porsche 911 `0.6-y-old`；Ferrari SF90 XX `0.5-y-old`。
 - 固定车身颜色：911 青绿色；SF90 XX 银色。
 - 联动：四轮、左右车门、大灯、刹车灯、左右转向/双闪、倒车灯。
 - 视觉：按源模型拆出四轮、车门，避免静态重复件；源贴图已转为 512 级别 stex 打包。

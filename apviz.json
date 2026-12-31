@@ -5046,10 +5046,10 @@
   {
    "id": "p911",
    "name": "Porsche 911（老款 Model Y）",
-   "version": "0.5-y-old",
+   "version": "0.6-y-old",
    "author": "GAOFEI 911 / old-Y 适配",
    "description": "Porsche 911 测试版，源模型来自 cars.gao-fei.com 的 911，固定青绿色车漆。当前版本为无纹理减面版，已加入大灯、刹车灯、左右转向/双闪、倒车灯叠加联动；车轮和车门联动后续版本补齐。",
-   "changes": "v0.5：接回源模型贴图（车身保留青绿），外部材质贴图已转低分辨率stex并更新预览；车轮/车门/灯组联动保留。",
+   "changes": "v0.6：修正911车顶为黑色（源素材样式），内饰恢复棕褐皮革，轮圈银色；降低车漆镜面泛白；灯组/四轮/车门联动保留。",
    "root": "models/p911/resources",
    "pictures": "models/p911/preview",
    "requires": {
@@ -5197,19 +5197,19 @@
      "sha256": "826d03bd59137eafad4af86f37f8930842d03573d40d4e9bfdc8d4a996f3c734"
     },
     {
-     "path": "Ego/P911/P911Visual.scn",
-     "size": 2701880,
-     "sha256": "3628e1fbc629d4c12748b56529b94506b329b884c0a016b1a87486538e3beea2"
-    },
-    {
      "path": "Ego/P911/P911VisualNoWheels.scn",
-     "size": 2701880,
-     "sha256": "3628e1fbc629d4c12748b56529b94506b329b884c0a016b1a87486538e3beea2"
+     "size": 3045953,
+     "sha256": "578c2cd5112cbaae471fa357970245cbea660fed2a94659ba635916092b2f79a"
     },
     {
      "path": "Ego/P911/P911Wheel.scn",
      "size": 210728,
      "sha256": "07b254166967a95697ebaea27fb9cde3e8c62f26b0ae896e249dc290c96a1f67"
+    },
+    {
+     "path": "Ego/P911/RoofBlack.material",
+     "size": 1593,
+     "sha256": "e77cfee6a1352f0c06232570d676e6d33c102bb1eb8b676bceaf6637bf442a0c"
     },
     {
      "path": "Ego/P911/StudioOverride.gd",
@@ -5278,8 +5278,8 @@
     },
     {
      "path": "Ego/P911/leather_white_006.material",
-     "size": 1935,
-     "sha256": "4fc5fb37b946e86ab081a54ce4811460f82826682fba83c9b9f8ad4febb9fa50"
+     "size": 1971,
+     "sha256": "eccb0a3c0ff116b5fcf67bb2532cf879caab7d101ff4e70b5a3d16f73b88b76f"
     },
     {
      "path": "Ego/P911/mat_012.material",
@@ -5299,7 +5299,7 @@
     {
      "path": "Ego/P911/mesi for rim_001.material",
      "size": 1643,
-     "sha256": "15c0ae663c5da446deb28c27337a041d15017908442384c5f3fb0de2f9cfc0e4"
+     "sha256": "603a0e49958af4c1ea60da22fdb7a813c275b9179cb33145beaf14716a7eac9f"
     },
     {
      "path": "Ego/P911/metal_005.material",
@@ -5323,18 +5323,18 @@
     },
     {
      "path": "Ego/P911/paint-body.material",
-     "size": 1631,
-     "sha256": "6178187ee038c9ef363bc545e1f015d014aaa83cf84e23b14b5da6e6774a3967"
+     "size": 1643,
+     "sha256": "96bfc863e2b6f36e2e046bbdb0fe63d4062b8dd4f33ed17339591c078eb8455f"
     },
     {
      "path": "Ego/P911/plastic for rim_001.material",
      "size": 1649,
-     "sha256": "39aaea6d3ff34258572359d3a659054fc01675a47f4634f458d3a3f1b697aeeb"
+     "sha256": "4baea9b32ef7212254643e22ad0a2d328249afd03aaec6b6ef9736d1550e90d1"
     },
     {
      "path": "Ego/P911/rims_001.material",
      "size": 1627,
-     "sha256": "0a407b35c1fe32ca1424e47a75e71d5269aa9922f798bf62a91f3bc605f34668"
+     "sha256": "1def2d17e236b285ef7533bac995e9fd23ba00ba02e68a621789201ab487f572"
     },
     {
      "path": "Ego/P911/speedometer_004.material",
@@ -5739,7 +5739,7 @@
     {
      "path": "Ego/P911/轮圈拉丝银.material",
      "size": 1641,
-     "sha256": "3c6052eb392e9bc42d3a3668562b2c5ea3752a7eb0d93bfe5cd008d8142c43a6"
+     "sha256": "07712cbc1d68b2d990f19dc8f41c1aeba0531e021b8521ae76e488b66fc73d03"
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
@@ -5768,376 +5768,376 @@
     "spin": [
      {
       "path": "models/p911/preview/spin_00.jpg",
-      "size": 43503,
-      "sha256": "1ee5c0d5cbf5d423a91b49916a8b30cf20cfc07ae2081da4af5ea167cb69418c"
+      "size": 47574,
+      "sha256": "ee1ea60b3c667a1a48cdeb60f574bcb8cf89b798572cd68fdf7aa14c1920cb0c"
      },
      {
       "path": "models/p911/preview/spin_01.jpg",
-      "size": 43638,
-      "sha256": "1a96edea1acffcc271ee2906c81e17cb6a9a081f72bca1f55dcda80e17701714"
+      "size": 48080,
+      "sha256": "8d5afba1314fcf6f9f61418e092c6deece637fae277f270f75a3c03a9e011731"
      },
      {
       "path": "models/p911/preview/spin_02.jpg",
-      "size": 44187,
-      "sha256": "4c94bccdd7d988e4908f0807bb1a45d8e62faef9130d7eeabdc272e56a4f5b5c"
+      "size": 48760,
+      "sha256": "df7acc7780932ba0efaeacaf2505476d16a2e9444cff4b9ccac31bc323a6a8c3"
      },
      {
       "path": "models/p911/preview/spin_03.jpg",
-      "size": 43792,
-      "sha256": "4cae16979b35bb1f851cbdde1081fecb2acd2e3193bd93114ca47d55733e434c"
+      "size": 48411,
+      "sha256": "ff8d8b5679b9881b56533af92502a18878c19b1977c5cc2691df7edca23e71dc"
      },
      {
       "path": "models/p911/preview/spin_04.jpg",
-      "size": 43699,
-      "sha256": "a8dc7e31475cc9a1a609a4a6fd3bc2800b0a42c18ba8cc5ba3f13cc247c18a03"
+      "size": 48466,
+      "sha256": "d9b989220c9f7e813e72d9e70b075d37243ffd0ba0c524693a209051914260f4"
      },
      {
       "path": "models/p911/preview/spin_05.jpg",
-      "size": 43648,
-      "sha256": "968f02cd8819c9115d59b8c1be05cf0b78ccc183646e1259e78f1027c68bed4a"
+      "size": 48601,
+      "sha256": "101d0d23529c923f76bd42cbabcd612a7c48b0a46967e6a5933bba041a13f7da"
      },
      {
       "path": "models/p911/preview/spin_06.jpg",
-      "size": 43712,
-      "sha256": "4a65409702142d729adadbfe42d28558e3b6f25e7ec1d6572966900412cf253f"
+      "size": 48876,
+      "sha256": "dc20ac699e8a1cb917fdccef5778388729dd084361b79ce3f564a82270299d9d"
      },
      {
       "path": "models/p911/preview/spin_07.jpg",
-      "size": 43562,
-      "sha256": "1a1f35956d93e2654f4bc67fead8a6f8206190171811f410342dbebf744e2950"
+      "size": 48558,
+      "sha256": "bd9a85edc1f642980be29aa23722cf04d5bbf8f0730b996ed23f6994d61d48eb"
      },
      {
       "path": "models/p911/preview/spin_08.jpg",
-      "size": 43207,
-      "sha256": "6d2d3e28b3a19f1fb6ef286843395d6bfe1e73cf50fede3160ba825c95c357fd"
+      "size": 48221,
+      "sha256": "b46a4688c1c9d51f55ab3ca8c1f8d2e143545097b8ebe7d2e86d793c6e0d6299"
      },
      {
       "path": "models/p911/preview/spin_09.jpg",
-      "size": 42881,
-      "sha256": "495fd9c824329080af0b018dde20516cee0da15f06e18b96ffb2ce4198768d91"
+      "size": 47992,
+      "sha256": "00e8aae55db793ae328839a0f664cacc024c014ee2a8ae5eb1ac21254f770843"
      },
      {
       "path": "models/p911/preview/spin_10.jpg",
-      "size": 43146,
-      "sha256": "c56626490175dbceafa11d258a98ffb2bb6e9e9f9a932e33e773b213095dd424"
+      "size": 48273,
+      "sha256": "64d892cf8db3977630761a4ae139924dbd5fbfb1671aef762d2c95e2d7091c2d"
      },
      {
       "path": "models/p911/preview/spin_11.jpg",
-      "size": 43852,
-      "sha256": "568a4d7345088d941938422d09a216153c5b66c76a2e46079d74a2eb0189aa19"
+      "size": 48858,
+      "sha256": "92351163201fbfe47a990214e0e227dd6565ecd31ad8cef4836cf768b6449a00"
      },
      {
       "path": "models/p911/preview/spin_12.jpg",
-      "size": 44551,
-      "sha256": "dabeef7f6223c2b543eb14d180120c6d5eeac55f224126538ab5a289651e911a"
+      "size": 49386,
+      "sha256": "cbdd93f3e94f60b87b5cdfd3ad5171b9397afe197280bea7747b5ae4551c2da4"
      },
      {
       "path": "models/p911/preview/spin_13.jpg",
-      "size": 44734,
-      "sha256": "edc43d844746e5395bc590e49ea730df80787cc627e8e871134eaff7f5f9ad67"
+      "size": 49462,
+      "sha256": "8e6777493efc2eb6b1fba164090a9250a70e7e969c7032eadf6597bee452eb75"
      },
      {
       "path": "models/p911/preview/spin_14.jpg",
-      "size": 45450,
-      "sha256": "699757b05f551d0ea2e6c628a0eea1e53c52d382f915511ef80fe6fea2b44472"
+      "size": 50151,
+      "sha256": "2e7a49111b8d0e10bd7a23c91408e23c75da0758e5d5fc416d2ac1698bd15db9"
      },
      {
       "path": "models/p911/preview/spin_15.jpg",
-      "size": 46069,
-      "sha256": "77911527180c38c7a33ac1fffcc50632c91ac28fce0dd29ed86a85ec96505aad"
+      "size": 50984,
+      "sha256": "6407d75a34a53b1bf61db0965bbaa49a7ddb5da816cb8426aac97d2346731b1d"
      },
      {
       "path": "models/p911/preview/spin_16.jpg",
-      "size": 45781,
-      "sha256": "1012b2ac2f0372e3ef3466652028713c05d76dee49c510504f1c836e80336b66"
+      "size": 50483,
+      "sha256": "0cbc5e0842440a2ea640888b3c60782dd1f30d3b62e991683e152a715483e1b3"
      },
      {
       "path": "models/p911/preview/spin_17.jpg",
-      "size": 45303,
-      "sha256": "cb47e54d243d34ea0cae4d296f001bf4bc3093dc5d84799ca3f652d24e768477"
+      "size": 49813,
+      "sha256": "194450e4a97054a7065e0d505c7f1261c49e84e29b55c8b3b05f742902ef5bac"
      },
      {
       "path": "models/p911/preview/spin_18.jpg",
-      "size": 44254,
-      "sha256": "2699d3f17170b30780f43d8103faea2f63e04d00943a82fbfdb9ddc2184dd9cb"
+      "size": 48618,
+      "sha256": "582a4c2a785deec06e33643a2fac7456412de55e2c6d2cd5d544f19d9875f27d"
      },
      {
       "path": "models/p911/preview/spin_19.jpg",
-      "size": 43858,
-      "sha256": "ba56948040d364463a7c3d4f96eb59b9df2fb29452c77f58d3d50a02f40684b5"
+      "size": 47558,
+      "sha256": "76962e5f070ac60d94b84db9a8ff5d73f8b3b08da55092d42380a42e6c1e39ee"
      },
      {
       "path": "models/p911/preview/spin_20.jpg",
-      "size": 43210,
-      "sha256": "ae2f308b5a44c262d218024efc225dca75a1cc2308e821d112e55b85b08bfdf8"
+      "size": 46248,
+      "sha256": "f37b801b5e165ddc4b5f18bbe19e0d6cd0d6374cb813373cfe3b7020fee9defd"
      },
      {
       "path": "models/p911/preview/spin_21.jpg",
-      "size": 42869,
-      "sha256": "00449987ec86419bcafd6583b3055a2975c0cb2a05f6dbb536b7fc08e4e54b51"
+      "size": 45370,
+      "sha256": "326b618ad4530df12657d2532760d18b7c3bad202cf59e3f1c407cfea69beb86"
      },
      {
       "path": "models/p911/preview/spin_22.jpg",
-      "size": 41989,
-      "sha256": "e047554e9717bcc37244f9693aeba94ab34dbf2d0e7bdfa5fc7d6fe21b298b6c"
+      "size": 44155,
+      "sha256": "b281c9bba5b91fb646bb3408d2241cb8e969800e4c5e1658942fdf3db4376541"
      },
      {
       "path": "models/p911/preview/spin_23.jpg",
-      "size": 40187,
-      "sha256": "6f0758f3d5888789a10b471bffc29c75e0338f5af453c017d2b3b0d8c35cdc73"
+      "size": 42245,
+      "sha256": "40897ad9c966a9faa882ada1f1c8390452637998c6e583bbb7cfd5152bc242fa"
      },
      {
       "path": "models/p911/preview/spin_24.jpg",
-      "size": 38784,
-      "sha256": "de237e298e6ef2708d0bad9801609a2ce27f330c2345c38c06d8f7451ab201ea"
+      "size": 40598,
+      "sha256": "b2cb8483ba8d5b1e723fb7f0873ea00353f88bff43a94e71ee5eedeb5388b0b1"
      },
      {
       "path": "models/p911/preview/spin_25.jpg",
-      "size": 36776,
-      "sha256": "7600cdac5ae51bcf0d095458db069656cc25d4a8cb0204fc13abd77993c5acf3"
+      "size": 38633,
+      "sha256": "c3707d0a89839bc8a6a6f06852ee0b538820b53e016086d241c0a8cb624dbd5f"
      },
      {
       "path": "models/p911/preview/spin_26.jpg",
-      "size": 35492,
-      "sha256": "ee295512ad8011b7ad796d72e7d9e67eaed1c41fc46a199f86f8bfb8dc584404"
+      "size": 36849,
+      "sha256": "d2c97bd7a0bdda37b9fd72e784a4ea4ad6d0c24fa6123d317522f9182e403fc6"
      },
      {
       "path": "models/p911/preview/spin_27.jpg",
-      "size": 34695,
-      "sha256": "099490cd03cfe2ff1f45dc1c6b2fef60c0b954a5dbbbb9690fc4ab1ac1fedbfc"
+      "size": 36171,
+      "sha256": "61cf6108a2288d5efbd1e7b8652c60dcbe90dcd2f777d09a177f49ec20318517"
      },
      {
       "path": "models/p911/preview/spin_28.jpg",
-      "size": 35045,
-      "sha256": "047c6d5d253d9c67ee5c2837a1b8fdeff5ad2cacdd92a5ea025145457422fb62"
+      "size": 36526,
+      "sha256": "9fc82dedfe3735d4d041ee3a3a9a72cd0824e12c74ef263f5c06084334484e8e"
      },
      {
       "path": "models/p911/preview/spin_29.jpg",
-      "size": 36019,
-      "sha256": "5c04023c6a8c1a940c6d0c3a05c0e90a83a5ca3dc2a6887df2d5881ec22804cb"
+      "size": 37635,
+      "sha256": "7e4883607ba09f97e120c4f2130186ad9b626fd97a46bc9abf9282dcbd61720d"
      },
      {
       "path": "models/p911/preview/spin_30.jpg",
-      "size": 38007,
-      "sha256": "93793d57b07e8719f945df66769a19b97507686f705ec6e35cc402f61dff48b1"
+      "size": 39926,
+      "sha256": "27166bb58cdb07b2e856cf9fbaf302927f1ec1e7a79dde0cbe9d8d7d3928e6e8"
      },
      {
       "path": "models/p911/preview/spin_31.jpg",
-      "size": 39901,
-      "sha256": "a98125b85af2cb088f2a131d9541ff2b5c4bc8427e7895841b13d0aa17161f6b"
+      "size": 42282,
+      "sha256": "d430b5a96e33b943322cf3fe3aa3ab873cdd63f41648ff8b903d19d9f9dbfe25"
      },
      {
       "path": "models/p911/preview/spin_32.jpg",
-      "size": 41916,
-      "sha256": "8ea99ba1e75dc6095c8e29f1db9c9e6a1b23d215a0bb6e8cadeb2b4f6c30ee45"
+      "size": 45018,
+      "sha256": "9c779ca1eeb25cb8af98c78e24cac40a6e7a87bd1dbdd5c86cc2e3581f02a0fd"
      },
      {
       "path": "models/p911/preview/spin_33.jpg",
-      "size": 43209,
-      "sha256": "69337e33835266357c87a67cd930c48f752174469d302b3e7c34a0596ab11a95"
+      "size": 46429,
+      "sha256": "5f37bdfc65550799c4e7767de8537458b629bee4698b274bebd30b1c28c6241c"
      },
      {
       "path": "models/p911/preview/spin_34.jpg",
-      "size": 44367,
-      "sha256": "d82564550c2581d0c7fd0a6f1fe799065a15767b631fd52f30e6310987ea9860"
+      "size": 47928,
+      "sha256": "ea8f74a60fe9d5fa49eb9f3f38b6ce0de47dc746b6607ec90abe3b3d74a8044d"
      },
      {
       "path": "models/p911/preview/spin_35.jpg",
-      "size": 44220,
-      "sha256": "da231ee26ea1eb250e6efd32e9d713699de125346cc70d1e5f166b9851476694"
+      "size": 48173,
+      "sha256": "db6fc24b968995b9d9f7568c7809abf5e1b2fd9b6e7aa31ab385e75cd0186d08"
      },
      {
       "path": "models/p911/preview/spin_36.jpg",
-      "size": 44535,
-      "sha256": "f3519a3758af58d05d4987ec2da254243c8ec6427ec335bb238309ff0379c235"
+      "size": 48521,
+      "sha256": "14023625f309e293e636ccce2bf69dc4a455d3e42713ac92460f48bc475c7991"
      },
      {
       "path": "models/p911/preview/spin_37.jpg",
-      "size": 44120,
-      "sha256": "6d2b845d9e239ee08428dd396de16071caeeb496fc2b44f404550ab03c3e585c"
+      "size": 48614,
+      "sha256": "5c3cbfee62244ab3fd207c856d30a203a0c0ac80397d219ea665ef919e24a499"
      },
      {
       "path": "models/p911/preview/spin_38.jpg",
-      "size": 43536,
-      "sha256": "8169031795d1597e71d796a40a0bab6157be2a147137a268a18535522c260027"
+      "size": 48395,
+      "sha256": "aef832f7d6dda3711111eea7c9b2d12ab378995383e143a098d3edb99c476ced"
      },
      {
       "path": "models/p911/preview/spin_39.jpg",
-      "size": 43439,
-      "sha256": "80319c9daec70fd3d43a50baef4c91f11446a9db946da9039f8d1b0296800116"
+      "size": 48521,
+      "sha256": "541834a344cbaa6905e3b2f323bfa4e34f09cd3d27e1c3e1bcdf15dd554ec9af"
      },
      {
       "path": "models/p911/preview/spin_40.jpg",
-      "size": 42895,
-      "sha256": "2111ae726ee98605fa3db640f7073670de2c51ccc5c7ed565ee632e60c45ae2d"
+      "size": 47975,
+      "sha256": "1475a116947de097d347c1c84d728a799093f572c4b9575dbd8bdb0b39c9351d"
      },
      {
       "path": "models/p911/preview/spin_41.jpg",
-      "size": 42122,
-      "sha256": "4c1f2c163b22ec4a204fd681756c191a450dd325cac81273219ae16c24ef77e6"
+      "size": 46939,
+      "sha256": "9bfaefd0e1653cefeea1798342417cd14e46acc8cc00a641f902baab83c90d2d"
      },
      {
       "path": "models/p911/preview/spin_42.jpg",
-      "size": 42232,
-      "sha256": "6f4e58f47c653999fb1a929931de0fdeda23add682cfbec0409a16a1314de325"
+      "size": 47491,
+      "sha256": "094c92a4250c7b3a63ff6b4d6fb873283b244aba076455d3b2e4a7d17ceebd93"
      },
      {
       "path": "models/p911/preview/spin_43.jpg",
-      "size": 42631,
-      "sha256": "ef1982b7823e68c0e179f933b021ad53be2167b1bd375421ab5c7ee578571d54"
+      "size": 48175,
+      "sha256": "d1ad94b1a79337c0bcccb888a8d15fbbe17fb5573814bb70b6dd8a66d6d3a83d"
      },
      {
       "path": "models/p911/preview/spin_44.jpg",
-      "size": 42861,
-      "sha256": "e2c8d38c7be4b168df536a7b1a4e3a9187624dcd879abfbb34cc2f5dc6479d24"
+      "size": 48166,
+      "sha256": "8e08edb5b4d0951b9b7d2f32e5ce4b93052448fee93fdad12608150b4f37f423"
      },
      {
       "path": "models/p911/preview/spin_45.jpg",
-      "size": 42834,
-      "sha256": "5d0446d527e5db3b698d5b7ba4ac9eb17818741cdcee65a4b6a8e3fcb0755284"
+      "size": 48116,
+      "sha256": "db1060d20c54c32c28eb5e7be200f665f80a14a7826446f3163bc021eec4450d"
      },
      {
       "path": "models/p911/preview/spin_46.jpg",
-      "size": 42387,
-      "sha256": "64596af95186be8e6881519678fcdbccde9c02e96674c13ae630cb54cb282c11"
+      "size": 47796,
+      "sha256": "d771690dcf8485c7f7ceb1596f605daa00f2961623a7fc0d8148a312366fbd0c"
      },
      {
       "path": "models/p911/preview/spin_47.jpg",
-      "size": 41788,
-      "sha256": "79d43c12d9f2c0654e28224f700ce67930678bd6b7a6e919e6115f189e2322f9"
+      "size": 46983,
+      "sha256": "1e5b90c2dac5418543caa0fe39788c647fd900eb362d008136d40b91dbb22e22"
      },
      {
       "path": "models/p911/preview/spin_48.jpg",
-      "size": 41525,
-      "sha256": "37d3071e8e01095082a9a15d6d9ec6be36399461d956c4265257c7851d784781"
+      "size": 46550,
+      "sha256": "e50b6f54fd37fedf93cb96bfc6a060c956552426d93a6779f0169f52ee522c28"
      },
      {
       "path": "models/p911/preview/spin_49.jpg",
-      "size": 40608,
-      "sha256": "fba56f963d7f055269f56d14bfbc84341f8a763be0483bdcc236c3398de4101b"
+      "size": 45801,
+      "sha256": "d86faefe18781eb21edc6abe0d24d4f0a97a51be54fddea220dd46cb409eec80"
      },
      {
       "path": "models/p911/preview/spin_50.jpg",
-      "size": 41129,
-      "sha256": "d3b801397e09787c41decba22e6df09f578e6eb1e3809d0285049d3fa775ca69"
+      "size": 46019,
+      "sha256": "d0b169e77852bebf5888bfe4a3866ab63036c6af875e2434a67d72f31fc72248"
      },
      {
       "path": "models/p911/preview/spin_51.jpg",
-      "size": 41796,
-      "sha256": "250d5c600f000cffc6c5b964be7ba2a9089d322784e70d92389d2b3212302506"
+      "size": 46619,
+      "sha256": "883c528400107e0566c257b76f52b83de7c53d7660c4cf22937c60708bfadabd"
      },
      {
       "path": "models/p911/preview/spin_52.jpg",
-      "size": 42317,
-      "sha256": "e3df90f39324920d8d81c4ca7b563ce4a87491ec5683729b0e9c09a384c7cd09"
+      "size": 46496,
+      "sha256": "e0b6b4c8f9f0abc7760a776afe0df477c9f629a1ea40b85faaa29b03c15b91d9"
      },
      {
       "path": "models/p911/preview/spin_53.jpg",
-      "size": 42075,
-      "sha256": "833c4c15ae9289d90385557d0f87c3c35a655d0cd75a1ff552088b1004a2b024"
+      "size": 46022,
+      "sha256": "830d3e51985a106ad1180f8c5197c7f3c6ff3b49e661de079af557d3ea978069"
      },
      {
       "path": "models/p911/preview/spin_54.jpg",
-      "size": 41586,
-      "sha256": "66c470e42c70b4deffb46589a16eb1eea0ce9f13c6f4984f328eac0a163eebe9"
+      "size": 44929,
+      "sha256": "74d44138d8283b3cd72aff5e08e4cfb416e680a09c7d421270c38838e350973c"
      },
      {
       "path": "models/p911/preview/spin_55.jpg",
-      "size": 40711,
-      "sha256": "5beeb8fccd79205306ac7f1d44d30b4fb9b0c93aacebbc221d7a5fc96618181e"
+      "size": 44091,
+      "sha256": "7f56fd5621eab7fd7ad36c84b4e1a4ebbd02752f0884b2b7b54122a638cae7e3"
      },
      {
       "path": "models/p911/preview/spin_56.jpg",
-      "size": 39990,
-      "sha256": "ddd4f348f51ae3777bb36179dc96f5eb5872a5a18ede2ef19fc243985f3cd3f9"
+      "size": 42776,
+      "sha256": "b33bafa2ebcb5e5fa48a8888c37af8a0e8765e2d8bb0b0762987ea46ee97139a"
      },
      {
       "path": "models/p911/preview/spin_57.jpg",
-      "size": 39382,
-      "sha256": "941140639ba572b6b19c0f9b501e94ed9129633084bcd90704d6509b4b873e6d"
+      "size": 41938,
+      "sha256": "18bc3034e103c3fd2670521b9a60287743b2ddb91f587ed14bfa00cbbee667ca"
      },
      {
       "path": "models/p911/preview/spin_58.jpg",
-      "size": 38354,
-      "sha256": "64c051fe913cdd5f2c79992d2ac1a40a7157036fda5964f76face408617c57b9"
+      "size": 40527,
+      "sha256": "e342d0348af37289750f7d8fcd5178c568a6f5506c718814631ccd4526298a60"
      },
      {
       "path": "models/p911/preview/spin_59.jpg",
-      "size": 37344,
-      "sha256": "5e427506d900b63a899e6c8ce652c0affe72454f177d6725746357d05348a249"
+      "size": 39109,
+      "sha256": "c124c2c35ffd4b924672b28beecd7475cf7bb3aca4ff11e282608b343bd9d5a5"
      },
      {
       "path": "models/p911/preview/spin_60.jpg",
-      "size": 35661,
-      "sha256": "cc3129c35495a74eee39da2d472547fc49c0cc15efe9cb0c8ae92a692b7b5269"
+      "size": 37292,
+      "sha256": "4847e3358c155f6d6a1eb450efb05aba12bcbb5f4e78d2190aaa3c114bb50354"
      },
      {
       "path": "models/p911/preview/spin_61.jpg",
-      "size": 33858,
-      "sha256": "973d3bf79f9284a965777070baf19e7eb417b2d0e7b43f5ec55c5658981ceef8"
+      "size": 35234,
+      "sha256": "99742e533bb753e93ab10265c501f6afaa567bd60be21cebe289205fa89631c2"
      },
      {
       "path": "models/p911/preview/spin_62.jpg",
-      "size": 32657,
-      "sha256": "02f9182654bb5035167065778d341de3dae49d0d8a846409d0a53d29bd45a8a6"
+      "size": 33800,
+      "sha256": "ecba5d54ad1ebdab647effca6a99f161cd2ac327b06ca9a5f423733f6a912847"
      },
      {
       "path": "models/p911/preview/spin_63.jpg",
-      "size": 31734,
-      "sha256": "6613d923052df27d9dcd4f77800cf2c2113aaaa9aa9125651c1fac12c8b04ff5"
+      "size": 33095,
+      "sha256": "4983d22e21c60fd576ae2b7cc858df7f8c2b4e947ec190762f47686586bfef84"
      },
      {
       "path": "models/p911/preview/spin_64.jpg",
-      "size": 32258,
-      "sha256": "3faf7794d6fb9194e9ce82a7937bce573ee1a92536086e8fa697f97ca7bfc376"
+      "size": 33399,
+      "sha256": "0708001467ac8e64e30d2c81941cc8c519db7302a4e53586616b5b88b899cad0"
      },
      {
       "path": "models/p911/preview/spin_65.jpg",
-      "size": 32671,
-      "sha256": "488499915d29151486525a0a2f8e17650a79f12173e8f671ff73d98830abc384"
+      "size": 33949,
+      "sha256": "c186fd8bcdd544332e5f41df410d8638a047696904c38c79e38dd71f18d3fe15"
      },
      {
       "path": "models/p911/preview/spin_66.jpg",
-      "size": 34709,
-      "sha256": "49733299ea0f51a53f07ab027f416ee09f3a6c1dda05fcd30cc7e591f43bf5b5"
+      "size": 36463,
+      "sha256": "68053a3625f33dee1487bc8e7c33340ec1cf9d6c3d0b73aa106379b859e2374b"
      },
      {
       "path": "models/p911/preview/spin_67.jpg",
-      "size": 36512,
-      "sha256": "9b9a534f628365be51eb894642e946979feedcee0257ba1935f5e80cffc47f92"
+      "size": 38596,
+      "sha256": "9a92270f1896daf26800f3278ed09bdd737b23eb1ddaa9347efdac5a59ce50fe"
      },
      {
       "path": "models/p911/preview/spin_68.jpg",
-      "size": 38976,
-      "sha256": "6dfa1c279cd7ae3c948c59ac21a5bfb57184088d494d2e2657496c92567b448c"
+      "size": 41340,
+      "sha256": "d93a08abe18596fb77e3dbbf65471621e222471a0d6cac2d1bd7e7dd5453f06d"
      },
      {
       "path": "models/p911/preview/spin_69.jpg",
-      "size": 41367,
-      "sha256": "72ae80eae929847c5bdf83d592986807453d83a23ab60af561bf0aa52ea49d32"
+      "size": 44152,
+      "sha256": "07e320675b4bddda4d32db90f1dbfefa8720b9b8ae71654352fe91c731e4050a"
      },
      {
       "path": "models/p911/preview/spin_70.jpg",
-      "size": 43205,
-      "sha256": "602f2aa00e2f422bca48bb1243085b20818b61d685c0122077204254a53303fb"
+      "size": 46391,
+      "sha256": "1306854f96f88ff65b574393f5d316ccd083bbb296ad6e12bd5c2bedd32a53a9"
      },
      {
       "path": "models/p911/preview/spin_71.jpg",
-      "size": 43734,
-      "sha256": "3c34109adca75809c8ddb286d57233163ca0ee10b1f842af39ec00468b7443a3"
+      "size": 47357,
+      "sha256": "fb863e1d0b0ff0fd5ec31356cbe0ef1ba08626f52dc38a38e568aeea076dfd0f"
      }
     ],
     "shots": []
    },
-   "download_size": 12494515
+   "download_size": 11360113
   },
   {
    "id": "sf90xx",
    "name": "Ferrari SF90 XX（老款 Model Y）",
-   "version": "0.4-y-old",
+   "version": "0.5-y-old",
    "author": "GAOFEI SF90 XX / old-Y 适配",
    "description": "Ferrari SF90 XX 测试版，源模型来自 cars.gao-fei.com 的 SF90 XX，固定银色车漆。当前版本为无纹理减面版，已加入大灯、刹车灯、左右转向/双闪、倒车灯叠加联动；车轮和车门联动后续版本补齐。",
-   "changes": "v0.4：接回源模型贴图（车身保留银色），材质贴图转低分辨率stex并更新预览；车轮/车门/灯组联动保留。",
+   "changes": "v0.5：修正SF90车顶为黑色碳纤维，车身银色压深，轮圈银色校正；灯组/四轮/车门联动保留。",
    "root": "models/sf90xx/resources",
    "pictures": "models/sf90xx/preview",
    "requires": {
@@ -6257,7 +6257,12 @@
     {
      "path": "Ego/SF90/Rim_001--rim.material",
      "size": 1635,
-     "sha256": "a350f4f6564f5341c21ae3ce74736765467ee22c4abfa532060f43e75ef87963"
+     "sha256": "1a28c6a1ee08a53aaa81fe3edf28b696f3e3e4bffbe3e317dca78b04d42900e3"
+    },
+    {
+     "path": "Ego/SF90/RoofBlack.material",
+     "size": 1593,
+     "sha256": "e77cfee6a1352f0c06232570d676e6d33c102bb1eb8b676bceaf6637bf442a0c"
     },
     {
      "path": "Ego/SF90/SF90Door.gd",
@@ -6301,8 +6306,8 @@
     },
     {
      "path": "Ego/SF90/SF90Visual.scn",
-     "size": 4099476,
-     "sha256": "651ae7c70138b93cb05a67d37055583475a416a90a4c29bf62ea764779d491ba"
+     "size": 4172883,
+     "sha256": "219385c12ca027a865cd01fd81821562415bdbcd091bb471851b77122b17c674"
     },
     {
      "path": "Ego/SF90/SF90Wheel.scn",
@@ -6387,7 +6392,7 @@
     {
      "path": "Ego/SF90/paint-body.material",
      "size": 1631,
-     "sha256": "1bb0a83b622622fc6e1155600e918c9e69ce101c51486726990fabbd25d9e5d9"
+     "sha256": "597bb38c42e59e2f05abd4a6e06d1a64b1291a170c12e748f01eff57385fdb49"
     },
     {
      "path": "Ego/SF90/textures/stex/tex_0.png-ad43ca74ebd5eaad08762a71ce405f64.stex",
@@ -6876,368 +6881,368 @@
     "spin": [
      {
       "path": "models/sf90xx/preview/spin_00.jpg",
-      "size": 47507,
-      "sha256": "8c58a191dc19e89592752a20f92e021ab6a97c73d328dfeaab2502afcffffd5c"
+      "size": 49143,
+      "sha256": "b19f1bef42c51457cd43faf067c0f716ecbd95a2cb1bf0df303f1984e6174d87"
      },
      {
       "path": "models/sf90xx/preview/spin_01.jpg",
-      "size": 48441,
-      "sha256": "990cd341a449bb45109b202f493dec7783ec0cb68c31763b630625ddb7c532a1"
+      "size": 50479,
+      "sha256": "2986084f7a87f384c0fe08a78e02d68acdf5dc0461920ce60ddbf6b3de62274e"
      },
      {
       "path": "models/sf90xx/preview/spin_02.jpg",
-      "size": 49265,
-      "sha256": "b7d57805b6821b0003d4647a179254bb097325f427a4e0c71cd5b056e0deb0a0"
+      "size": 51839,
+      "sha256": "cd48307e782dc4b1ceb53c0d3c32404050d8bac0920d2c0c01a1c3201bfd64a6"
      },
      {
       "path": "models/sf90xx/preview/spin_03.jpg",
-      "size": 49937,
-      "sha256": "001dde46de82880b478eb3c96d9ffe0553685ea7edd34d15d83a50f57a9418d6"
+      "size": 52915,
+      "sha256": "635aee8d15f7cba4636f5880b8e881334941059e3da312f9e0d4b01c012ceef7"
      },
      {
       "path": "models/sf90xx/preview/spin_04.jpg",
-      "size": 50389,
-      "sha256": "0ff567eff736234857fea6ec56f1543db45843222ac51645a6a78da5ef1b92b0"
+      "size": 53411,
+      "sha256": "b1ffbb912ae675925e9e19d65cd98f8950e8bae8f3732bcdffab0cf6a12938aa"
      },
      {
       "path": "models/sf90xx/preview/spin_05.jpg",
-      "size": 50143,
-      "sha256": "d5d271a3c0d85ca430155033ac34cb4cc099cfe6d621c370c12a38c28f5d8627"
+      "size": 53094,
+      "sha256": "dc39902487990eaadab28a411bafb66d808d8e7cdc007860a3480baf92ee1d83"
      },
      {
       "path": "models/sf90xx/preview/spin_06.jpg",
-      "size": 49629,
-      "sha256": "2ab230f93eea67d859020ebf6467ad43771e05ccf89287bb752aedf845ed62bf"
+      "size": 52295,
+      "sha256": "89d6eec6d40f2fc9209dadae59b39969bb78f36e6cfcb47357f66cb20b155b2d"
      },
      {
       "path": "models/sf90xx/preview/spin_07.jpg",
-      "size": 49644,
-      "sha256": "ea3ae00e81590dc2e11f8f264c122b6210acfc8bf3a90e2d2ca250616880d0cf"
+      "size": 51894,
+      "sha256": "025519727cbcc297c31c1db020ac40756ab67934e14aadbdf825ee114b630bce"
      },
      {
       "path": "models/sf90xx/preview/spin_08.jpg",
-      "size": 49329,
-      "sha256": "3614a905bfc03fa854b62e2f40819b046af265931e115e5a282d8d0dc070f9d3"
+      "size": 51680,
+      "sha256": "366d3663e9c3b657989591b38f3d205ecf2de2b5ed37958be8f0936cfb7956ab"
      },
      {
       "path": "models/sf90xx/preview/spin_09.jpg",
-      "size": 49517,
-      "sha256": "1cf783e1bfd4a958bbe12461b994b011db195af1e5825bff90785c7c1846e934"
+      "size": 51671,
+      "sha256": "d1a3c7aeea59b190e755f3c01f7993462539efbad994be211d383464bf128a76"
      },
      {
       "path": "models/sf90xx/preview/spin_10.jpg",
-      "size": 49892,
-      "sha256": "2af2acbb379750cb5f3ecc0c056c96cb32a25e53f89b8e1083bdb6942bc231be"
+      "size": 51794,
+      "sha256": "a045b70a0f29fa859f1124ceb390ee67574101c4c11be32646628e376c6723a5"
      },
      {
       "path": "models/sf90xx/preview/spin_11.jpg",
-      "size": 50371,
-      "sha256": "f45a9bf60660cec80b0c9fc2b7d1760dc84ab91cb6708fae500b32a6fa2da2f0"
+      "size": 52610,
+      "sha256": "c33ef30dba72903e364dcb3d88368207f35b1dba04b44c592873e4d9d498c41c"
      },
      {
       "path": "models/sf90xx/preview/spin_12.jpg",
-      "size": 50897,
-      "sha256": "ca24cb5daa83fe8325a8e2f423b3db4b7f00e88e22b8bcd9854b1cf756ff273a"
+      "size": 53355,
+      "sha256": "7daec449521d9b298c87a7315a89aec63c8109abf3f7fc993499c64ecb90f9bf"
      },
      {
       "path": "models/sf90xx/preview/spin_13.jpg",
-      "size": 50837,
-      "sha256": "81b1a4017a14ee0290539f32bd4dc3a5071c055a0e16291e57481bae85a5cf6d"
+      "size": 53331,
+      "sha256": "7f38d17084c9532652e03575469ea6273c0f81eb293152ba7da7e8a67d30e7e7"
      },
      {
       "path": "models/sf90xx/preview/spin_14.jpg",
-      "size": 50355,
-      "sha256": "6516fafc1fff770d69a03e734023e8dc94d350465b0792eed4dafd30bc7bb1e8"
+      "size": 52917,
+      "sha256": "626fdc2b68018c8bac6f714d598420f4537a2feb9615329c489211ab451e3ce0"
      },
      {
       "path": "models/sf90xx/preview/spin_15.jpg",
-      "size": 49960,
-      "sha256": "210d0edaba1a897d36cbc9300236046ea427b382821233596bb88b78aed9b6a8"
+      "size": 51845,
+      "sha256": "d86e6958c627eb55e83a2a171e54f6d7a731b699bd1ad97c549c06dfa49e5944"
      },
      {
       "path": "models/sf90xx/preview/spin_16.jpg",
-      "size": 49357,
-      "sha256": "39d3d3535d3fe376aa28edc0b7881fb8a6264ae90ba4dce5a2a1953b25f091ac"
+      "size": 50782,
+      "sha256": "39c7c6b3b77a86f39f2860a0d48c0780ddfbf299116badd382ce32c0ea0a75bf"
      },
      {
       "path": "models/sf90xx/preview/spin_17.jpg",
-      "size": 48002,
-      "sha256": "62c67081b50b2ea40ac0c5416e82b97844e7dca0fb4ac527332eca730dc08047"
+      "size": 49273,
+      "sha256": "266b5669c9a679f6c70725e82ce70bdf242ec68529fd9c155b849ec789a339e5"
      },
      {
       "path": "models/sf90xx/preview/spin_18.jpg",
-      "size": 47253,
-      "sha256": "974ebe81426d4e9eee18d5d377cd291eb5c0517f266461e029713e2b6f44b548"
+      "size": 47965,
+      "sha256": "e61992dfa8f6d0e03b1c82d4da2b9c6495e46b57514efef3b0c60db9830b749d"
      },
      {
       "path": "models/sf90xx/preview/spin_19.jpg",
-      "size": 45991,
-      "sha256": "51597ad26690c5a5978275ea7023452db9c464863a48737d96346e6048747642"
+      "size": 46378,
+      "sha256": "008ee994aaaa7f8c3ec6cb4e08a332db2d4224f61a32fb7cdbdd3a7d4e39663c"
      },
      {
       "path": "models/sf90xx/preview/spin_20.jpg",
-      "size": 45144,
-      "sha256": "88ebb872fe49a371cb82ad8eaced7a493a8906641b1bebdc594c8c2fbe2a304d"
+      "size": 44891,
+      "sha256": "8cb6bbdc101142038e32c6d54ef9abc0c3ff756d7e0d69287c8d1d4428b06c4b"
      },
      {
       "path": "models/sf90xx/preview/spin_21.jpg",
-      "size": 44237,
-      "sha256": "407603b94cb23c4f5da7821e4686ad432bed519dcd9ae23ad356e6835e585565"
+      "size": 43509,
+      "sha256": "b90879244c6f1c6a4583715019973268286dc594cde24b4e8986eb55f1917625"
      },
      {
       "path": "models/sf90xx/preview/spin_22.jpg",
-      "size": 42313,
-      "sha256": "9b5beea6e1c3f553b6e8a2aaad969adf84748a131eae7c842e6481815b9da6a1"
+      "size": 41562,
+      "sha256": "2e7ee3b8e6046737decfea1332547b98b9ca3295003bcb7dce2d1833574f141f"
      },
      {
       "path": "models/sf90xx/preview/spin_23.jpg",
-      "size": 41313,
-      "sha256": "c28b64df25ea5e197f74f798d97d210de4c813eb77ca42ec24a2ac066a19a860"
+      "size": 40252,
+      "sha256": "9511a3a8de71cb013eee7c46a981275efbcd74b144c869df803eeea1f2e5af83"
      },
      {
       "path": "models/sf90xx/preview/spin_24.jpg",
-      "size": 39483,
-      "sha256": "56525df69b5db2618c5b5614259e4377c726a4df1b8282e9fabe231b3c6e7dbb"
+      "size": 38143,
+      "sha256": "464fbbc977eed3aa44c2a5ba6eb4c8c1b2f99e96db5718050613dfcf2b7d3960"
      },
      {
       "path": "models/sf90xx/preview/spin_25.jpg",
-      "size": 37931,
-      "sha256": "52d59e8ffdc1d25d55935fc4485f838ff478c7d738e0060dd26beec13ab8d61e"
+      "size": 36688,
+      "sha256": "42134d82514e0ac6ffaa0c2824e43103c3707b7e4ad94270f14976502215ede0"
      },
      {
       "path": "models/sf90xx/preview/spin_26.jpg",
-      "size": 36495,
-      "sha256": "273ac54b0e8cd5f970cb452ecee09eb3a981a7aa6d715f8fb4e9b7048722a4df"
+      "size": 35121,
+      "sha256": "d7a7f01722fa5e2a5d6f20f1c4a8a8d316566397dad0a5d9490091d681249882"
      },
      {
       "path": "models/sf90xx/preview/spin_27.jpg",
-      "size": 36189,
-      "sha256": "5d9d0cf76488c44baab35eb20d029403469b6ddde75b87490a91155af81770ff"
+      "size": 35432,
+      "sha256": "30ecbf3ca87d4f9cd76beb0bcd601a454890d1cebedbeeaac34f174526bc7428"
      },
      {
       "path": "models/sf90xx/preview/spin_28.jpg",
-      "size": 36523,
-      "sha256": "ba0f601efba8ddcb08cc715e6fb790962e7c4714fe8fb69f290c9026d05342cc"
+      "size": 35315,
+      "sha256": "35e51d5d5730e5a9a72aebbdbbb6510aabcb928a6c18028e245506f5448c144d"
      },
      {
       "path": "models/sf90xx/preview/spin_29.jpg",
-      "size": 37795,
-      "sha256": "268f28c7b9c84f5910df9f1d8667e3f5e7be86d5c17b3d117eef0f5f013d0680"
+      "size": 36395,
+      "sha256": "4c46e98051dc14f91e1dd4844f39e49f4bc046a88a675aac94c0a2bd14ea2585"
      },
      {
       "path": "models/sf90xx/preview/spin_30.jpg",
-      "size": 40184,
-      "sha256": "464e6913749ab6264666ea0f595000c802107265c66795c7948ce89cbd6e0f75"
+      "size": 38981,
+      "sha256": "c557a751d2184ae88a2faab9b67ac5c3a9bb4f45337fbdc6a3f9ea183fd03132"
      },
      {
       "path": "models/sf90xx/preview/spin_31.jpg",
-      "size": 42620,
-      "sha256": "c9e49196ed9567d812f387dd6a683447d87920beeb114e9466bc2b075b7750e4"
+      "size": 41841,
+      "sha256": "545744d5a3bf7127d75b61a71e6c61acc3bea111015ef5fec0bffd0902d5fb61"
      },
      {
       "path": "models/sf90xx/preview/spin_32.jpg",
-      "size": 44491,
-      "sha256": "146f265a84f79c88c35bd6aef16bce9b180c899c9feed894ba0a6eae25092e41"
+      "size": 44237,
+      "sha256": "a21c1c1fa5d40690d11459a37a5ce2d366621df7d5319e2e7e8b1235f87642fc"
      },
      {
       "path": "models/sf90xx/preview/spin_33.jpg",
-      "size": 45706,
-      "sha256": "087e64b36e07c02aee5d347c6941918d306bff090f7a184f74be3b07b5e22653"
+      "size": 45390,
+      "sha256": "0a5768d7f28e1b2800b6c128876cda30a2c176687b77680acc36a4c86b137e33"
      },
      {
       "path": "models/sf90xx/preview/spin_34.jpg",
-      "size": 46534,
-      "sha256": "99a90bf993616e23e463a835dc958e33e425aecfadf21a81926fbd46be2d3700"
+      "size": 46582,
+      "sha256": "90f5ea1312c1a92f79e7ba533601be7c6d515021b14aa9ede435760d04b1192e"
      },
      {
       "path": "models/sf90xx/preview/spin_35.jpg",
-      "size": 47172,
-      "sha256": "419dbada62322d865151eb8de0f4ae9003e0dc447096e54e091b8f459c3e315c"
+      "size": 47470,
+      "sha256": "c85c063928209e9dcd77f620157b3848ec8f426d957c12abc4b546e2393ef7be"
      },
      {
       "path": "models/sf90xx/preview/spin_36.jpg",
-      "size": 47753,
-      "sha256": "8a26b5e6b211f0b77b91f8a89059c914251feee53cfd88dde248b9e740a09ec5"
+      "size": 48368,
+      "sha256": "29a617626efcd045b3b765f8d8fc423c8434ddd87e8e1b64fcbe06440ff58513"
      },
      {
       "path": "models/sf90xx/preview/spin_37.jpg",
-      "size": 47967,
-      "sha256": "fe45ca4aef02d0b80ff032820eadf3821c3a111894ccfc43839dd2997f8e04e0"
+      "size": 48582,
+      "sha256": "abffc6c5b5cb9dd72da8c529cad45590c987327b716082316f8e266d5d5d259c"
      },
      {
       "path": "models/sf90xx/preview/spin_38.jpg",
-      "size": 47877,
-      "sha256": "c2d20752f74057c27cfc9e42c85ef8476e5ca966f36abb603116be4654846186"
+      "size": 49031,
+      "sha256": "653ea56c006637b7f5bb1b2dbb8692332e3f28034e00ce5efb74127b7cb85c04"
      },
      {
       "path": "models/sf90xx/preview/spin_39.jpg",
-      "size": 48186,
-      "sha256": "586e5ead63910aa5c87f25316e41b0d108b3f7c441a0b1b37ca337ccfde55865"
+      "size": 49683,
+      "sha256": "d856d3c6ebcb51604419b7c4ef136cca76b547807fc04b0be7fe0e7baf1a7501"
      },
      {
       "path": "models/sf90xx/preview/spin_40.jpg",
-      "size": 48960,
-      "sha256": "7d320d5c82b148cdde28c30986dfc9534b972476c25b42a1b113b9d55554b955"
+      "size": 50369,
+      "sha256": "5669e2b3b62289d386dadc98831af2195d18b18c7a88542ed37fe9567b42cbcf"
      },
      {
       "path": "models/sf90xx/preview/spin_41.jpg",
-      "size": 49476,
-      "sha256": "146c796df7ee14bc423b15e87e8b872e7256f626fdfec4affe64bb847ee8f29d"
+      "size": 50418,
+      "sha256": "0d278e5602b1ff8f2d91ae1581c1f2003726c26027f744dbf7febc6df19c3148"
      },
      {
       "path": "models/sf90xx/preview/spin_42.jpg",
-      "size": 49224,
-      "sha256": "df724ff55641da670bd3fc079821213ea70defdb0c9b7136f4f04d17e8201131"
+      "size": 50133,
+      "sha256": "bee12f65be5186443d3f59de13c0f23a05c662448e52da490c9b80d5de7a6365"
      },
      {
       "path": "models/sf90xx/preview/spin_43.jpg",
-      "size": 49618,
-      "sha256": "036b822b4749843e4f912a1cf99bc2ad5711b64c54c32c1737f14951f7a35431"
+      "size": 50503,
+      "sha256": "d88d32cd5fe0f753e0b6f82324dafdd78118bc9d89160366ce2f662b67203a41"
      },
      {
       "path": "models/sf90xx/preview/spin_44.jpg",
-      "size": 49988,
-      "sha256": "bf9c039131db8e02a63ccdab551c785a8e03fcdb666dd33b61fc5975cf9eb1e3"
+      "size": 50984,
+      "sha256": "6b746a439707c47616737b3720c14fbf66953b9ea4d87b1b97e5bd10fdf0793c"
      },
      {
       "path": "models/sf90xx/preview/spin_45.jpg",
-      "size": 50036,
-      "sha256": "5d0cd84ef4c37e1403bd034aeb753921e25d4961af624cb509710315a143201e"
+      "size": 50782,
+      "sha256": "833c3d07572270773b7798fb18220ff041dab75199a1d8f7986294016321df4c"
      },
      {
       "path": "models/sf90xx/preview/spin_46.jpg",
-      "size": 49480,
-      "sha256": "437a177a3a67b6637b48b93a1c6dead037ae55ecea1e8a3f0c23c2423d4a7d03"
+      "size": 50284,
+      "sha256": "91323ac24767c258c9125e9d67740da25c1e533ab3dbecf97027c0aaed0657ee"
      },
      {
       "path": "models/sf90xx/preview/spin_47.jpg",
-      "size": 49551,
-      "sha256": "bc26ff159fbde3c854e751eaea265545168e111cdc979d701e158b327739ac5b"
+      "size": 50096,
+      "sha256": "c9fe7f46aa79c5aa17f0271ed9263d2f446c76a957d9f8b239e46fdca834c3a0"
      },
      {
       "path": "models/sf90xx/preview/spin_48.jpg",
-      "size": 49388,
-      "sha256": "f1ce517e0b5361a6841f9197d906019022eb0afbff8ecc7f1ec51312d8e8d2a4"
+      "size": 50116,
+      "sha256": "20bdb518940153b1f45b33f5c1fa6f9ed596ce180d7326ead920eef5f149af18"
      },
      {
       "path": "models/sf90xx/preview/spin_49.jpg",
-      "size": 49468,
-      "sha256": "ef971004307b29d2d0b57adaa86e591cdb7fd8a9426d7234e4c9d538ab78ed94"
+      "size": 50159,
+      "sha256": "b49cfe3673d2a91ac64c73e03230e75db4914b736cd9b8f2d7d292a5731071f3"
      },
      {
       "path": "models/sf90xx/preview/spin_50.jpg",
-      "size": 49766,
-      "sha256": "79aaf9ed5797d24ed7758b2438eed0838fcc8127deb58b2d6b331c7500303830"
+      "size": 50613,
+      "sha256": "67ac09f34b066cb86e560e5a243b6e9fa9367518f3f1923863794d5e47b5070b"
      },
      {
       "path": "models/sf90xx/preview/spin_51.jpg",
-      "size": 49428,
-      "sha256": "8095821074465b6005b36e3d724cd0da30ce84f9879c871725d232c834d5683c"
+      "size": 50220,
+      "sha256": "fba328c7a5a7ef8eae007e35b9eebdbe000662039380a8e6f298ae6c88ee43e9"
      },
      {
       "path": "models/sf90xx/preview/spin_52.jpg",
-      "size": 49259,
-      "sha256": "2bda70b38419a28d8eda78b2b117f6c9a657b64e2e8577a3087ebafd77df6e42"
+      "size": 49859,
+      "sha256": "0b834648f95f0a07931c83928e30b2ed34ae304c282723342780d0952da548aa"
      },
      {
       "path": "models/sf90xx/preview/spin_53.jpg",
-      "size": 48531,
-      "sha256": "324bf54f656b7bf92ef92501353e1f2b2b410033a812fedc2192f19af9f6c5f6"
+      "size": 48731,
+      "sha256": "23a42fdc0871716366e624f600fb6d0db798dc8fc19f093270e482db165d6cff"
      },
      {
       "path": "models/sf90xx/preview/spin_54.jpg",
-      "size": 46913,
-      "sha256": "617848929dc536f0b5451fdc7ace05f522bb8aa08b3c8e090139f1185f38a49b"
+      "size": 47172,
+      "sha256": "0719324c6260b18a03b6e9916af934bc20b726d3b1c162c2ea6c978e9499f855"
      },
      {
       "path": "models/sf90xx/preview/spin_55.jpg",
-      "size": 45687,
-      "sha256": "6e14805a0743da7fb52c7d4d1f34f6efad410e8e9ae54e8f41363399583d96cd"
+      "size": 46124,
+      "sha256": "9614a452f68d6505f8e138f86d21b28ef4a82db4bf7eb22ce1f535edd796d598"
      },
      {
       "path": "models/sf90xx/preview/spin_56.jpg",
-      "size": 44596,
-      "sha256": "6c1f9d8dc2e1f4fefc6f656348d1316365e255d2118f10be8197ab058f3daecb"
+      "size": 44977,
+      "sha256": "b8c1b58d6eaa43a6a5eb331e9a5e577388c59a5b0e275c5a6fca494f5d99b82f"
      },
      {
       "path": "models/sf90xx/preview/spin_57.jpg",
-      "size": 43283,
-      "sha256": "cf71d4231f6edfa870319a9a043df9398b68ef5f2567087b9845dfbb8659e6ad"
+      "size": 43293,
+      "sha256": "13f2dcf0969c893a79ee93813276f7e7e391aaaf07df3c7a22aa41bb3d62e75d"
      },
      {
       "path": "models/sf90xx/preview/spin_58.jpg",
-      "size": 42324,
-      "sha256": "a10f6ea774861a1f27ff042b2a288f82d1d3cc61d22816c4bc6e3eb9dfdba38b"
+      "size": 42442,
+      "sha256": "13b6f3c00f0874b6fbfb64cf267004fa04376b9cea95002f050d04507d6c6ad8"
      },
      {
       "path": "models/sf90xx/preview/spin_59.jpg",
-      "size": 41045,
-      "sha256": "ff92a8a32c1ab9df21f900c34a328cd0103ea3038b3e3d8afbb1c565307b7787"
+      "size": 41199,
+      "sha256": "aba3bab4eee56fe1d643437d16e649fce601d026ad895529927c855ef1edfe1e"
      },
      {
       "path": "models/sf90xx/preview/spin_60.jpg",
-      "size": 39654,
-      "sha256": "8064f2750fecb92ec69098acee56e12e29d5deaee0fad379e35096f7667ac32a"
+      "size": 39147,
+      "sha256": "ad3245418ecf7b7f681746aa8c75489171c9a1d238c267329a7916d56f5d0f5a"
      },
      {
       "path": "models/sf90xx/preview/spin_61.jpg",
-      "size": 37792,
-      "sha256": "29f9c4f62f1d68a0670793acf53e9d8de76584c882cf10143a62101ab7d6355c"
+      "size": 37088,
+      "sha256": "93792bee4a5bdea5b953355ce58de69d1970eabc60c693ab919ddea9c637c310"
      },
      {
       "path": "models/sf90xx/preview/spin_62.jpg",
-      "size": 36287,
-      "sha256": "3f6a6520a091feaa1bc540ebc47c12d890eb7d5f9882eb95d94a993fea50cce3"
+      "size": 35665,
+      "sha256": "69563dfea8e26fb9743e3680bb44317601dd808f9401ab69b6315aa9766884dc"
      },
      {
       "path": "models/sf90xx/preview/spin_63.jpg",
-      "size": 35578,
-      "sha256": "11479f0de977de9b301c5f3cfbc5789fab34f310f108a62453c167a84fe89e37"
+      "size": 35105,
+      "sha256": "712f778ff20f70bd607755e792bd6cf92f45f06f0e539ed273aa4fa4a9c79890"
      },
      {
       "path": "models/sf90xx/preview/spin_64.jpg",
-      "size": 35835,
-      "sha256": "15243128a5b8a8d7cea9e80706df669be82d4fad992de3851ddd3115ae3f04cf"
+      "size": 35237,
+      "sha256": "b4b97115db0421b5616e843389326521fafd33b2f8f95af3282877cdfcdd580a"
      },
      {
       "path": "models/sf90xx/preview/spin_65.jpg",
-      "size": 37327,
-      "sha256": "13cb859e2576fa1c91836fd34490e105e9a03583cdc9b4a7f132be613c0b7e45"
+      "size": 36810,
+      "sha256": "8582ae60fc7b6779fc82dacbce72eb2d9a12177a42adb661047a950b28c42ebd"
      },
      {
       "path": "models/sf90xx/preview/spin_66.jpg",
-      "size": 39104,
-      "sha256": "bca735f461bece3ed804b796411c5a240518cc093ed19bb82564dea231925f08"
+      "size": 38834,
+      "sha256": "e1097df72eb055bb0796d14c1119cf7a5e18c2f8bb284fee111444608ecca857"
      },
      {
       "path": "models/sf90xx/preview/spin_67.jpg",
-      "size": 40627,
-      "sha256": "a995e751e4d49a76b6866a8d1454fe8bd30acb21f62a1836827965ee5f216d90"
+      "size": 40758,
+      "sha256": "a09802f1d6289d7400d68e160785d503ec6b568676817b28af01897388a04e86"
      },
      {
       "path": "models/sf90xx/preview/spin_68.jpg",
-      "size": 42485,
-      "sha256": "ac1c514c77f127436341ddd3eca769d351d4ac276b082312baa4f548e33400c9"
+      "size": 42911,
+      "sha256": "6e22f76c8541ada29362acde5cb0988453849c55231c9c8ef399598adeda88ea"
      },
      {
       "path": "models/sf90xx/preview/spin_69.jpg",
-      "size": 44669,
-      "sha256": "d2257dde07784c8e94994aa313ebe7f8068cb604ba4ee8a022ed48444b53f3ad"
+      "size": 45602,
+      "sha256": "d8383ba8188cf1772a60621ce50a49d8b5c6f8931f0ee417dac32b69562a2438"
      },
      {
       "path": "models/sf90xx/preview/spin_70.jpg",
-      "size": 45830,
-      "sha256": "8efa0932c14a830e93d80f9828ad5f8bc1974f51750c35fb66d3dbfe178af0dc"
+      "size": 46819,
+      "sha256": "45ec5ef38c0ebbf68514e910ad50fb08bb0ffadfb904816fa48be8c26f193e13"
      },
      {
       "path": "models/sf90xx/preview/spin_71.jpg",
-      "size": 46994,
-      "sha256": "54c3f9d823e61f352ebffa69bdb142ad5a9991c18ffd3214d5d2317635adcd6e"
+      "size": 48595,
+      "sha256": "4921a1e0ee821927bff8406ed45fcb243098891d4cc8e6a9c8e11604347d622a"
      }
     ],
     "shots": []
    },
-   "download_size": 9079826
+   "download_size": 9191009
   }
  ]
 }
