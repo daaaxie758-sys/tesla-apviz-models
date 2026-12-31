@@ -363,16 +363,12 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 
 [ext_resource path="res://Ego/P911/Empty.tres" type="ArrayMesh" id=236]
 [ext_resource path="res://Ego/P911/EmptyBrake.tscn" type="PackedScene" id=237]
-[ext_resource path="res://Ego/P911/P911VisualNoWheels.scn" type="PackedScene" id=238]
+[ext_resource path="res://Ego/P911/P911VisualFull.scn" type="PackedScene" id=238]
 
 
-[ext_resource path="res://Ego/P911/P911DoorL.scn" type="PackedScene" id=902]
-[ext_resource path="res://Ego/P911/P911DoorR.scn" type="PackedScene" id=903]
 
 
-[ext_resource path="res://Ego/P911/P911GlassClean.scn" type="PackedScene" id=905]
 
-[ext_resource path="res://Ego/P911/P911Logo.scn" type="PackedScene" id=906]
 
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
@@ -1113,12 +1109,8 @@ mesh = ExtResource( 236 )
 
 script = ExtResource( 900 )
 
-[node name="P911DoorL" parent="." instance=ExtResource( 902 )]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0.591, -0.852 )
 
-[node name="P911DoorR" parent="." instance=ExtResource( 903 )]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0.591, 0.852 )
 
-[node name="P911GlassClean" parent="." instance=ExtResource( 905 )]
 
-[node name="P911Logo" parent="." instance=ExtResource( 906 )]
