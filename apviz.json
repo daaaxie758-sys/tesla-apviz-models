@@ -1440,10 +1440,10 @@
   {
    "id": "aston",
    "name": "Aston Martin Vantage GTE 2020（老款 Model Y）",
-   "version": "2.2-y-old",
+   "version": "2.3-y-old",
    "author": "Ddiaz Design / old-Y 适配",
    "description": "2020 Aston Martin Vantage GTE，源模型 by Ddiaz Design (Sketchfab)，CC-BY-NC-SA-4.0。适配老款 Model Y：保留源贴图与颜色，材质为车机亮环境做金属度/粗糙度收敛；动态轮毂、大灯、刹车灯、转向灯联动。",
-   "changes": "恢复上一版源材质与漂亮预览；新增车机环境统一脚本：把车机3D视口的灯光/环境覆盖为预览所用同一套棚拍灯光，解决源材质在车机亮环境下泛白；F1金属材质方案撤回。",
+   "changes": "恢复源材质与上一版漂亮预览；环境覆盖脚本已修复并验证可运行：替换车机视口灯光/环境为预览同一套；下载后如左侧仍偏白则说明视口覆盖未生效。",
    "root": "models/aston/resources",
    "pictures": "models/aston/preview",
    "requires": {
@@ -1602,8 +1602,8 @@
     },
     {
      "path": "Ego/Aston/StudioOverride.gd",
-     "size": 1942,
-     "sha256": "b706afbec772314753bdfbd57309cb73f1be5d7791dc3427821a6130d0484b8d"
+     "size": 2046,
+     "sha256": "95674f93d3ecf4df4039fd2a7188c42d4a01c536afa5adbbc13a6c7e67387656"
     },
     {
      "path": "Ego/Aston/Wheel.gd",
@@ -2308,15 +2308,15 @@
     ],
     "shots": []
    },
-   "download_size": 11329918
+   "download_size": 11329963
   },
   {
    "id": "terzo",
    "name": "Lamborghini Terzo Millennio（老款 Model Y）",
-   "version": "2.3-y-old",
+   "version": "2.4-y-old",
    "author": "SDC PERFORMANCE™ / old-Y 适配",
    "description": "Lamborghini Terzo Millennio，源模型 by SDC PERFORMANCE (Sketchfab)，CC-BY-NC-4.0。老款 Model Y 适配：动态尾翼、后备箱、刹车灯、转向灯、倒车灯联动，车门保持关闭；材质按车机环境调暗。",
-   "changes": "恢复上一版源材质与漂亮预览；新增车机环境统一脚本：把车机3D视口的灯光/环境覆盖为预览所用同一套棚拍灯光，解决源材质在车机亮环境下泛白；F1金属材质方案撤回。",
+   "changes": "恢复源材质与上一版漂亮预览；环境覆盖脚本已修复并验证可运行：替换车机视口灯光/环境为预览同一套；下载后如左侧仍偏白则说明视口覆盖未生效。",
    "root": "models/terzo/resources",
    "pictures": "models/terzo/preview",
    "requires": {
@@ -2545,8 +2545,8 @@
     },
     {
      "path": "Ego/Terzo/StudioOverride.gd",
-     "size": 1942,
-     "sha256": "b706afbec772314753bdfbd57309cb73f1be5d7791dc3427821a6130d0484b8d"
+     "size": 2046,
+     "sha256": "95674f93d3ecf4df4039fd2a7188c42d4a01c536afa5adbbc13a6c7e67387656"
     },
     {
      "path": "Ego/Terzo/TerzoBrake.scn",
@@ -3113,15 +3113,15 @@
      }
     ]
    },
-   "download_size": 7847110
+   "download_size": 7847155
   },
   {
    "id": "porsche",
    "name": "Porsche 911 GT3 RS（Custom，老款 Model Y）",
-   "version": "1.9-y-old",
+   "version": "2.0-y-old",
    "author": "TEJAZ_GTR / old-Y 适配",
    "description": "Custom Porsche 911 GT3 RS，源模型 by TEJAZ_GTR (Sketchfab)，CC-BY-4.0。老款 Model Y 适配：使用保守减面的完整源模型，保留原车贴图与颜色，材质压低金属度防泛白；当前轮毂、灯组随车体静态显示。",
-   "changes": "恢复上一版源材质与漂亮预览；新增车机环境统一脚本：把车机3D视口的灯光/环境覆盖为预览所用同一套棚拍灯光，解决源材质在车机亮环境下泛白；F1金属材质方案撤回。",
+   "changes": "恢复源材质与上一版漂亮预览；环境覆盖脚本已修复并验证可运行：替换车机视口灯光/环境为预览同一套；下载后如左侧仍偏白则说明视口覆盖未生效。",
    "root": "models/porsche/resources",
    "pictures": "models/porsche/preview",
    "requires": {
@@ -3190,8 +3190,8 @@
     },
     {
      "path": "Ego/Porsche/StudioOverride.gd",
-     "size": 1942,
-     "sha256": "b706afbec772314753bdfbd57309cb73f1be5d7791dc3427821a6130d0484b8d"
+     "size": 2046,
+     "sha256": "95674f93d3ecf4df4039fd2a7188c42d4a01c536afa5adbbc13a6c7e67387656"
     },
     {
      "path": "Ego/Porsche/Tire1Mtl_001.material",
@@ -4171,15 +4171,15 @@
     ],
     "shots": []
    },
-   "download_size": 27098697
+   "download_size": 27098742
   },
   {
    "id": "dallenbach",
    "name": "[Dirt 2] Dallenbach Special（老款 Model Y）",
-   "version": "2.0-y-old",
+   "version": "2.1-y-old",
    "author": "VuckyZ / old-Y 适配",
    "description": "[Dirt 2] Dallenbach Special，源模型 by VuckyZ (Sketchfab)，CC-BY-NC-SA-4.0。老款 Model Y 适配：四门、前机盖、尾翼、大灯、刹车/转向/倒车灯、动态轮毂联动；源模型没有独立尾灯，尾部小灯为联动补件。",
-   "changes": "恢复上一版源材质与漂亮预览；新增车机环境统一脚本：把车机3D视口的灯光/环境覆盖为预览所用同一套棚拍灯光，解决源材质在车机亮环境下泛白；F1金属材质方案撤回。",
+   "changes": "恢复源材质与上一版漂亮预览；环境覆盖脚本已修复并验证可运行：替换车机视口灯光/环境为预览同一套；下载后如左侧仍偏白则说明视口覆盖未生效。",
    "root": "models/dallenbach/resources",
    "pictures": "models/dallenbach/preview",
    "requires": {
@@ -4318,8 +4318,8 @@
     },
     {
      "path": "Ego/Dallenbach/StudioOverride.gd",
-     "size": 1942,
-     "sha256": "b706afbec772314753bdfbd57309cb73f1be5d7791dc3427821a6130d0484b8d"
+     "size": 2046,
+     "sha256": "95674f93d3ecf4df4039fd2a7188c42d4a01c536afa5adbbc13a6c7e67387656"
     },
     {
      "path": "Ego/Dallenbach/Wheel.gd",
@@ -5041,7 +5041,7 @@
      }
     ]
    },
-   "download_size": 13176842
+   "download_size": 13176887
   }
  ]
 }

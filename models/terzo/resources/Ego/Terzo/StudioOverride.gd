@@ -28,19 +28,26 @@ func _make_env():
     env.glow_hdr_threshold=1.0
     return env
 
+func _collect(n,out):
+    for c in n.get_children():
+        out.append(c)
+        _collect(c,out)
+
 func _apply():
     var vp=get_viewport()
     if vp==null:
         return
-    for n in vp.find_children("*","",true,false):
+    var nodes=[]
+    _collect(vp,nodes)
+    for n in nodes:
         var c=n.get_class()
-        if c=="DirectionalLight" or c=="OmniLight" or c=="SpotLight":
-            if not n.is_in_group("studio_override") and n.visible:
-                n.visible=false
+        if (c=="DirectionalLight" or c=="OmniLight" or c=="SpotLight") and not n.is_in_group("studio_override") and n.visible:
+            n.visible=false
     var found=0
-    for n in vp.find_children("*","WorldEnvironment",true,false):
-        n.environment=_env
-        found+=1
+    for n in nodes:
+        if n.get_class()=="WorldEnvironment":
+            n.environment=_env
+            found+=1
     if found==0:
         var we=WorldEnvironment.new()
         we.environment=_env
