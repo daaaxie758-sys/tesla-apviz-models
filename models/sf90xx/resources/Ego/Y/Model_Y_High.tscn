@@ -368,6 +368,9 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 
 [ext_resource path="res://Ego/SF90/SF90Lights.scn" type="PackedScene" id=901]
 
+[ext_resource path="res://Ego/SF90/SF90DoorL.scn" type="PackedScene" id=902]
+[ext_resource path="res://Ego/SF90/SF90DoorR.scn" type="PackedScene" id=903]
+
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
 script = ExtResource( 58 )
@@ -1109,3 +1112,8 @@ mesh = ExtResource( 236 )
 script = ExtResource( 900 )
 
 [node name="SF90Lights" parent="." instance=ExtResource( 901 )]
+[node name="SF90DoorL" parent="." instance=ExtResource( 902 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.73945, 0.64357, -0.900086 )
+
+[node name="SF90DoorR" parent="." instance=ExtResource( 903 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.73945, 0.64357, 0.900322 )
