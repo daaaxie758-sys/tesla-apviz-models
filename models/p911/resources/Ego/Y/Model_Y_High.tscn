@@ -363,7 +363,7 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 
 [ext_resource path="res://Ego/P911/Empty.tres" type="ArrayMesh" id=236]
 [ext_resource path="res://Ego/P911/EmptyBrake.tscn" type="PackedScene" id=237]
-[ext_resource path="res://Ego/P911/P911Visual.scn" type="PackedScene" id=238]
+[ext_resource path="res://Ego/P911/P911VisualNoWheels.scn" type="PackedScene" id=238]
 [ext_resource path="res://Ego/P911/StudioOverride.gd" type="Script" id=900]
 
 [ext_resource path="res://Ego/P911/P911Lights.scn" type="PackedScene" id=901]
@@ -373,7 +373,7 @@ transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0
 script = ExtResource( 58 )
 has_perf_brakes = true
 has_us_plate = true
-wheel_model_path_override = "res://Ego/P911/EmptyWheel.tscn"
+wheel_model_path_override = "res://Ego/P911/P911Wheel.tscn"
 wheel_type = 5
 max_skin_alpha = 0.454
 charge_cap_right_original_path = NodePath("Charge_Cap_Right")
@@ -889,16 +889,16 @@ mesh = ExtResource( 236 )
 script = ExtResource( 67 )
 
 [node name="Wheel_LF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, -3.25841e-07, 0, 1, 0, 3.25841e-07, 0, -1, 1.359136, 0.343334, -0.838025 )
+transform = Transform( -1, 0, -3.25841e-07, 0, 1, 0, 3.25841e-07, 0, -1, 1.238759, 0.350167, -0.809029 )
 
 [node name="Wheel_LR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, -3.25841e-07, 0, 1, 0, 3.25841e-07, 0, -1, -1.400519, 0.357408, -0.856386 )
+transform = Transform( -1, 0, -3.25841e-07, 0, 1, 0, 3.25841e-07, 0, -1, -1.238757, 0.367140, -0.809029 )
 
 [node name="Wheel_RF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.359136, 0.343334, 0.838025 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.238759, 0.350167, 0.807006 )
 
 [node name="Wheel_RR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.400519, 0.357408, 0.856386 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.238757, 0.367140, 0.807006 )
 
 [node name="Brakes_LF_Spatial" type="Spatial" parent="Spatials"]
 transform = Transform( -1, 0, -3.25841e-07, 0, 1, 0, 3.25841e-07, 0, -1, 1.374, 0.34194, -0.79745 )
