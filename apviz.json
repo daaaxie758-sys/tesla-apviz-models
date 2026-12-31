@@ -5735,6 +5735,754 @@
     "shots": []
    },
    "download_size": 4695898
+  },
+  {
+   "id": "sf90xx",
+   "name": "Ferrari SF90 XX（老款 Model Y）",
+   "version": "0.1-y-old",
+   "author": "GAOFEI SF90 XX / old-Y 适配",
+   "description": "Ferrari SF90 XX 测试版，源模型来自 cars.gao-fei.com 的 SF90 XX，固定银色车漆。当前版本为无纹理减面版，已加入大灯、刹车灯、左右转向/双闪、倒车灯叠加联动；车轮和车门联动后续版本补齐。",
+   "changes": "首个测试版：SF90 XX 减面到约 22.5 万三角面，固定银色，加入灯组联动；无贴图材质，车轮/车门暂未联动。",
+   "root": "models/sf90xx/resources",
+   "pictures": "models/sf90xx/preview",
+   "requires": {
+    "cars": [
+     "MODEL_Y"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
+    ]
+   },
+   "files": [
+    {
+     "path": "Ego/SF90/12 cilindri logos 2_002.material",
+     "size": 1609,
+     "sha256": "9818c833ba863515c4d1c198a42202763d9e6d1a4c66aded036195ad4a16fa25"
+    },
+    {
+     "path": "Ego/SF90/12 cilindri logos 3_001.material",
+     "size": 1633,
+     "sha256": "16df9ecf3ccca5ad832b213c7472bc37a76edb97c931a452163cbd53e0253d4a"
+    },
+    {
+     "path": "Ego/SF90/Carbon fiber top _001--carbon.material",
+     "size": 1669,
+     "sha256": "d3cf496a9166fb11ad0309d148df29774f5114231fece3c22a5fcfd2e0f59153"
+    },
+    {
+     "path": "Ego/SF90/Clipper_002--caliper.material",
+     "size": 1651,
+     "sha256": "45e1c67c67badc32cb25f223b33bc7c3918a90cf9e5b05495c4625aaa9838a34"
+    },
+    {
+     "path": "Ego/SF90/Dark Steel_001.material",
+     "size": 1639,
+     "sha256": "c72a2b950b700678beb737a895e7ffead74ceb111b2dd4a3568b878787bbce93"
+    },
+    {
+     "path": "Ego/SF90/Empty.tres",
+     "size": 764,
+     "sha256": "3336fa4f14d26a391d5d6794c88e43464903ea5f09b0178adc049821ac539534"
+    },
+    {
+     "path": "Ego/SF90/EmptyBrake.tscn",
+     "size": 61,
+     "sha256": "1a856a9578674b1d546d061d933857a723599dc071f1e67d15d46b6323a00bc6"
+    },
+    {
+     "path": "Ego/SF90/EmptyWheel.tscn",
+     "size": 356,
+     "sha256": "03c1786e3e6d29d58cc66740b7667845b43219db7f01610f0c9d36f9490003da"
+    },
+    {
+     "path": "Ego/SF90/Exhaust tips inner darkness_001.material",
+     "size": 1673,
+     "sha256": "07533301da8452a154b57a57d4364c50f3ca9748ad8858b2527e0e9773b9f50c"
+    },
+    {
+     "path": "Ego/SF90/Exhaust tips_001.material",
+     "size": 1631,
+     "sha256": "df5bbf1a7ebf625321c41421fd19b16e359992fa8880ba0aabd759955f46ae80"
+    },
+    {
+     "path": "Ego/SF90/Ferrari_SF90XXStradale_2024Carbon2M_Material_001--carbon.material",
+     "size": 1723,
+     "sha256": "43064735a781ebab17c9add4b27d7df2354f265b296f397d50c7d9167968b187"
+    },
+    {
+     "path": "Ego/SF90/Glossy Black_001--painted-trim.material",
+     "size": 1671,
+     "sha256": "beabbf74241ed7fb058faaf2aedef3a38f57985f5bdec8d2444c8b9ba8d24d26"
+    },
+    {
+     "path": "Ego/SF90/Gold Accents_002.material",
+     "size": 1631,
+     "sha256": "e037805012d9b94d139c14fe2fa3138e02e3a018783c20b35d6d031f69d7e9dc"
+    },
+    {
+     "path": "Ego/SF90/Grills_001--grille.material",
+     "size": 1635,
+     "sha256": "d1e6302beb900ced26eaa4fe211d0897c3a9f73e2c7c61faf85ac193aef7033c"
+    },
+    {
+     "path": "Ego/SF90/Headlights Emission_001.material",
+     "size": 1825,
+     "sha256": "7054898ac1a6a8f50e2254bad3703fe5d7446214753aba6e62d9782ad9bd50fc"
+    },
+    {
+     "path": "Ego/SF90/Hidden.tres",
+     "size": 197,
+     "sha256": "5f0984d0ad6ab17b9c43576cbc3f685af522b8e5e8d1225d7ad43db3e17b379c"
+    },
+    {
+     "path": "Ego/SF90/Jet Black_001--exterior-plastic--ao.material",
+     "size": 1669,
+     "sha256": "f9b5a07b9a817bc3c222bbca4ef509c65025b0fbcf01401b628bfb6637e8d434"
+    },
+    {
+     "path": "Ego/SF90/Logo Alpha_002.material",
+     "size": 1615,
+     "sha256": "1df1553f1a389be6bbb7a21e62f0b7a1d523a0f50b6c98a42309a1b883cb83db"
+    },
+    {
+     "path": "Ego/SF90/Logo_001.material",
+     "size": 1603,
+     "sha256": "5114f256d72e331f227ca96692537f40b5207a0d261db1f2720aa13c16573ad6"
+    },
+    {
+     "path": "Ego/SF90/Material_002.material",
+     "size": 1635,
+     "sha256": "b0e2ce49347a7242aa205accdc680f99a2858785572b3c994c57323ca79105e1"
+    },
+    {
+     "path": "Ego/SF90/Mirror_001--mirror-surface.material",
+     "size": 1663,
+     "sha256": "df6459bbecd8000285a99c7f8e8b61938c3f828b289f18544397a533be777ded"
+    },
+    {
+     "path": "Ego/SF90/Rim_001--rim.material",
+     "size": 1635,
+     "sha256": "a350f4f6564f5341c21ae3ce74736765467ee22c4abfa532060f43e75ef87963"
+    },
+    {
+     "path": "Ego/SF90/SF90LightAmber.material",
+     "size": 1239,
+     "sha256": "b71e5a5df6864b2cc82a53babdf2d29fa326f8b451d8d2b50246b96e08397c14"
+    },
+    {
+     "path": "Ego/SF90/SF90LightRed.material",
+     "size": 1239,
+     "sha256": "2aa2d2138ba6e13153b480160b3a824576b413b7382f13020b3ee9c1a0ddfe0a"
+    },
+    {
+     "path": "Ego/SF90/SF90LightWhite.material",
+     "size": 1239,
+     "sha256": "c59f6784824748dce9d47294d750a5275bb2d49e306d32286bc38956e21022ec"
+    },
+    {
+     "path": "Ego/SF90/SF90Lights.scn",
+     "size": 3027,
+     "sha256": "559f95a6156ffa78fbfe111de0a3b12f7e883b36987bdee4a262d619ba4be0ba"
+    },
+    {
+     "path": "Ego/SF90/SF90LightsSync.gd",
+     "size": 742,
+     "sha256": "9be8b40c4db4b55dee26bc8284c7594d4522f6ae4076a751f2ecd08dfed6eca0"
+    },
+    {
+     "path": "Ego/SF90/SF90Visual.scn",
+     "size": 4463651,
+     "sha256": "a78d316f90ab88694b4fa9b0c098dcd0e820302ff5f6629c4cff54f9d6e45638"
+    },
+    {
+     "path": "Ego/SF90/Side wall_001--tire-sidewall.material",
+     "size": 1655,
+     "sha256": "97fb665983fbd061a9b8f4763ab76d56f10e19ff87554d590ba115e17fe8659b"
+    },
+    {
+     "path": "Ego/SF90/Steel_003.material",
+     "size": 1605,
+     "sha256": "0b1ad5af41a114809ff3f3ff988741fbe059a4192f44ff94d491c870bd32b562"
+    },
+    {
+     "path": "Ego/SF90/StudioOverride.gd",
+     "size": 2046,
+     "sha256": "95674f93d3ecf4df4039fd2a7188c42d4a01c536afa5adbbc13a6c7e67387656"
+    },
+    {
+     "path": "Ego/SF90/Tail lights glass_001--lamp-cover.material",
+     "size": 1677,
+     "sha256": "12c694ee31e9d95c96c59599f104dc331d7d276406d7cbe9548f422010090c8a"
+    },
+    {
+     "path": "Ego/SF90/Tyre_001--tire-tread.material",
+     "size": 1639,
+     "sha256": "87044c99548983a0826199169bdf947f8fe44c5abe814fc2fb91c2b243e3a7f1"
+    },
+    {
+     "path": "Ego/SF90/Wheel Brake Disk_002--brake-disc.material",
+     "size": 1639,
+     "sha256": "a75c9261570c321c96a50cdb70c2edb12c21fb85cc0fac584698be4b0f74a9b2"
+    },
+    {
+     "path": "Ego/SF90/Wheel.gd",
+     "size": 320,
+     "sha256": "412ebe34f1374e6841cbe3e31b633e98bb94d3c7f38ad964bc2f738c66134065"
+    },
+    {
+     "path": "Ego/SF90/Windows and glass_001--front--window-glass.material",
+     "size": 1695,
+     "sha256": "88a25f8872d053e7b3a9fbbdfbdbd428550f9ed1c4883f65381c572ccf8466c1"
+    },
+    {
+     "path": "Ego/SF90/Windows and glass_001--front-lamp--front-lamp-cover.material",
+     "size": 1713,
+     "sha256": "38cc5c8889bc58bcd506bf21a27bfce4c6266387c793e9331479fa2baca3c92f"
+    },
+    {
+     "path": "Ego/SF90/Windows and glass_001--side-rear--window-glass.material",
+     "size": 1703,
+     "sha256": "282dc684a46de05594abb531776c4f8bb3ce0d6d5c1e9c5b8700986668451146"
+    },
+    {
+     "path": "Ego/SF90/Windows and glass_001-lamp--lamp-cover.material",
+     "size": 1687,
+     "sha256": "9a4199e112111e6e3b4e79ab286c9e9daf811381c38ec3a53bfbf6602098357b"
+    },
+    {
+     "path": "Ego/SF90/Wiper_001--seal.material",
+     "size": 1617,
+     "sha256": "74a408c04746c5eb00770106c664837209404e5bf1512ff586a74c28237b523a"
+    },
+    {
+     "path": "Ego/SF90/cabin_charcoal_leather.material",
+     "size": 1643,
+     "sha256": "a37bad0e6263fbacd0f84392e07a7c8ef97762a1e67941fa8e9ae5ad130de80e"
+    },
+    {
+     "path": "Ego/SF90/cabin_matte_carpet.material",
+     "size": 1635,
+     "sha256": "2f9d72347dd86efea4cbbf23b27ac66a03b59f886361f156d874645a75205bdf"
+    },
+    {
+     "path": "Ego/SF90/cabin_satin_trim.material",
+     "size": 1643,
+     "sha256": "05b0f0e69f380587cfdd6c847ea87e4b6df3d2569bf2eb14eef9adb57b1810e1"
+    },
+    {
+     "path": "Ego/SF90/paint-body.material",
+     "size": 1631,
+     "sha256": "1bb0a83b622622fc6e1155600e918c9e69ce101c51486726990fabbd25d9e5d9"
+    },
+    {
+     "path": "Ego/SF90/xx_acoustic.material",
+     "size": 1633,
+     "sha256": "c97f31264ce4b7472b96235942dbf5c3c3c30d108447b4a86138a4ad965386d3"
+    },
+    {
+     "path": "Ego/SF90/xx_aero.material",
+     "size": 1625,
+     "sha256": "56d98269a8694f2272ab234fad26fe560cc20ee55d8fe5361f8e1d6ec5e72a7a"
+    },
+    {
+     "path": "Ego/SF90/xx_alcantara.material",
+     "size": 1623,
+     "sha256": "98d9a28bb6be47f4f533959215724819c187317d943f5f38ef777dbd1c5fd560"
+    },
+    {
+     "path": "Ego/SF90/xx_baffle.material",
+     "size": 1629,
+     "sha256": "1be303179d5507c956757d532fe3171ecd2248c59e85def98a73f4bb48e7af40"
+    },
+    {
+     "path": "Ego/SF90/xx_cluster.material",
+     "size": 1799,
+     "sha256": "40220f8106eecd4ce3cdcf2662e8487614ca7ffca8def09e647fe68bfa9d620f"
+    },
+    {
+     "path": "Ego/SF90/xx_enamel.material",
+     "size": 1617,
+     "sha256": "b6abe5b84f8e9ca2c34c839d9b0183dd5e9679ab1d3ccb8901c83299ea29608d"
+    },
+    {
+     "path": "Ego/SF90/xx_graphite.material",
+     "size": 1633,
+     "sha256": "112e987d4edfd2c8e3129ddc293395f8a02240f57eee9cd83a0580be93350a17"
+    },
+    {
+     "path": "Ego/SF90/xx_hide.material",
+     "size": 1613,
+     "sha256": "e2b95d91432d61f67090e6bf230fdecb028e37f69f71f15daf1608ebc37c07d1"
+    },
+    {
+     "path": "Ego/SF90/xx_honed.material",
+     "size": 1627,
+     "sha256": "4bf91537b352c50ea642d0e6df4d69f6e34fbc051b5176e4a42d1e1f161cb6ef"
+    },
+    {
+     "path": "Ego/SF90/xx_mould.material",
+     "size": 1615,
+     "sha256": "4d864ced9320f4705782ed5af0573211456994b30b690134d5d6e4ce7803a01c"
+    },
+    {
+     "path": "Ego/SF90/xx_oled.material",
+     "size": 1625,
+     "sha256": "f1c2a0a6e50ab3a60419d68533e8df18cae9e6477a5333049145e7fc0037e3bf"
+    },
+    {
+     "path": "Ego/SF90/xx_optical.material",
+     "size": 1631,
+     "sha256": "da5d19b7e7109ab5b0e8696bf40fef9fd95f35e1f35b5d2a827bfe358b2537ed"
+    },
+    {
+     "path": "Ego/SF90/xx_passenger_display.material",
+     "size": 1819,
+     "sha256": "83a4e2694a2daa2267ff160e200c0b387653d3ca2a5bb20c3f1e03b4f88d63d7"
+    },
+    {
+     "path": "Ego/SF90/xx_perforated.material",
+     "size": 1625,
+     "sha256": "43b3b4581efb346196910d337947b31e4a3e37ccda54534550dcdd4365b2e98f"
+    },
+    {
+     "path": "Ego/SF90/xx_rosso.material",
+     "size": 1627,
+     "sha256": "93464f28926eb1e539b41c212a59bd50eb89810bac99456c19fea1e3fc930537"
+    },
+    {
+     "path": "Ego/SF90/xx_rosso_leather.material",
+     "size": 1631,
+     "sha256": "12236fb3f5e3ad78583b5af698c2c3200e79d38262138e6cf67b3abac843b001"
+    },
+    {
+     "path": "Ego/SF90/xx_rosso_thread.material",
+     "size": 1629,
+     "sha256": "3cf9662144dc2b23fe70bfd2f37269119a0966b9c37c588e29c37bea13868ccf"
+    },
+    {
+     "path": "Ego/SF90/xx_ruby.material",
+     "size": 1625,
+     "sha256": "7a15e9e8b76a214ad1ebed58a0fa365cbfb3971a521050c0bc43d40f5e20f4ad"
+    },
+    {
+     "path": "Ego/SF90/xx_seat.material",
+     "size": 1613,
+     "sha256": "ad6ac3a7d1992b7db094755dde0214293e5e517c1c57160b86d6d2c251f742b2"
+    },
+    {
+     "path": "Ego/SF90/xx_shadow.material",
+     "size": 1617,
+     "sha256": "899fa1bea0899bf2e31aee941516fc75d16fd247fa3d83875082922934b38606"
+    },
+    {
+     "path": "Ego/SF90/xx_switchgear.material",
+     "size": 1805,
+     "sha256": "3aa87a247bda7c05b28a397b0df8584b4900f7e313eeefbfb51b0463ea9b60ac"
+    },
+    {
+     "path": "Ego/SF90/xx_titanium.material",
+     "size": 1633,
+     "sha256": "dcee25a665da6e15bed83b90b758cab3233c52c5f9eb8aab7835502dd7088dc9"
+    },
+    {
+     "path": "Ego/SF90/xx_twill.material",
+     "size": 1627,
+     "sha256": "e44ad11099d391c5365529341df58884ab4ec4ffee6e723eafbb4c2a2c9ada54"
+    },
+    {
+     "path": "Ego/SF90/xx_type.material",
+     "size": 1793,
+     "sha256": "431691554d73a78251292867eee9762eaa6308f0e93a1bc5189587ae0c8cc0f7"
+    },
+    {
+     "path": "Ego/Y/Model_Y_High.tscn",
+     "size": 44791,
+     "sha256": "776202c00be9e40b2cd1e3fe227c15342433267c33f551413a2197c929e28638"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_Y.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/sf90xx/preview/spin_00.jpg",
+      "size": 48754,
+      "sha256": "13f064e58265efe4025ec0c36ab7df9e46af4c87d15e29141f31181cd6e83163"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_01.jpg",
+      "size": 49714,
+      "sha256": "07aedf7dd6412aa229cc310f1a25def6b4b47f97c60d0738dd949311f6ae5a01"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_02.jpg",
+      "size": 50647,
+      "sha256": "b750e55a05e4a1f64d1f5628f31b1b6739af2d104624ecf32f6eff03ef2a6c8b"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_03.jpg",
+      "size": 51246,
+      "sha256": "ae7e8d4103760b9d02dfdacaef6e5c391b5f432f5980c92282f37a710f7af42d"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_04.jpg",
+      "size": 51778,
+      "sha256": "8c716df611d302a6b779844bbf23ff9e6dbd493a4693788a50d86046a81906bd"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_05.jpg",
+      "size": 51340,
+      "sha256": "2b848ae9580393a0cf14924b6cc5bc539bd37a1745f379924ac715808da51b19"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_06.jpg",
+      "size": 51052,
+      "sha256": "3fcecf5f6cafa1ad6ff7bb0ed848ec2f4d9e4cbead17fd7cef8003da8b4cba20"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_07.jpg",
+      "size": 51045,
+      "sha256": "556c8ce6d4bc6feebe7fb1c281f35336323da5c23f894c11146b39b2a7dc69c6"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_08.jpg",
+      "size": 50664,
+      "sha256": "0d27451d982cdc666f836d1d0a7c2817e435d6b338a66699e5ac2fdd0d63c26b"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_09.jpg",
+      "size": 50899,
+      "sha256": "dbfd15d6c12b2c72f995e310f90220e41a900b24f282cc8efd3f7b977a2dbfd9"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_10.jpg",
+      "size": 51191,
+      "sha256": "c373abab3f77398104fbf710fcb7b3843833e1abee1aabe40d1385423c678b72"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_11.jpg",
+      "size": 51610,
+      "sha256": "41f3bffee7ddbceaa610f13d6e3f27c2928fd6d0db907e2c08f17921a4ffcab7"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_12.jpg",
+      "size": 52223,
+      "sha256": "92956a5c5247d1461724c390d9207ded1a9670622f6899df7bef106c6db796dc"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_13.jpg",
+      "size": 52663,
+      "sha256": "375f4ab8d0ac803a3c026f5323e9a8ac1d253f90f44b2ef6b2ae2b1112115caa"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_14.jpg",
+      "size": 52351,
+      "sha256": "c253e368c78e3fe0b0485f7e9b0bf77ca49aa4cff156fa8ae2bce2187f0dfaef"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_15.jpg",
+      "size": 52135,
+      "sha256": "443fc405f45c3df82f44b85a0f74b921c14f1c89b597ad6066307b0f422d986e"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_16.jpg",
+      "size": 51518,
+      "sha256": "23cff643ea98db703150cbdbfa4294206b6d679cd3f98c3a0f71244db4bcb4c7"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_17.jpg",
+      "size": 50262,
+      "sha256": "3e970d7930e800b2216e1a2d931d25f4c88f553d739946cb9c825c2440d11fb3"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_18.jpg",
+      "size": 49377,
+      "sha256": "f723ebba504b68c2410bb9dffdab758b48594a1a5e19fb36d069198762bd4496"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_19.jpg",
+      "size": 48242,
+      "sha256": "90c0caa582aef0e201574bdbc260f1c6dcbe419db89b52bc531f51300fb1b21b"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_20.jpg",
+      "size": 47574,
+      "sha256": "7d8d3d229d81c4f47ff8afb160c96259f98a304767cd7420bbe3bdcb9cdb114d"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_21.jpg",
+      "size": 46629,
+      "sha256": "448ba31afbb4718aed28ddfd9fa3fa7fba4e14679dd477c195c5aa81404ab4d9"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_22.jpg",
+      "size": 44600,
+      "sha256": "cc97dd711a64b3f510ef15260a466a151848e285c828886e86cc1187820879b2"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_23.jpg",
+      "size": 43341,
+      "sha256": "777e02e4a5a249402fe0f067b42c69f5ca420c0ddea474fb05f276680e40bff6"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_24.jpg",
+      "size": 41510,
+      "sha256": "2bc57004fe31d56f8b4196d3632901c32734ff8662add137178b43da90df270b"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_25.jpg",
+      "size": 40119,
+      "sha256": "ebca01d9c2137a1a26e40802096cadf55ad9d3e242217fbe54cbb976c2ad17bd"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_26.jpg",
+      "size": 38680,
+      "sha256": "0ffaa4465d7ebd886c59c9d6a56d57f17d29d7f7535b30e3bad25c1ab4b64c2c"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_27.jpg",
+      "size": 38453,
+      "sha256": "a808fddad5d082020a2471144c236661c717bfdc624dd513cfe868ba020adc65"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_28.jpg",
+      "size": 38897,
+      "sha256": "48327c19d46ce7eea9573525d56258fc40c9d754c8ead5fcc61f1292dc50849b"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_29.jpg",
+      "size": 40321,
+      "sha256": "d808e79cfd438fe4e8ef93e059472fca9ed85254abeef59749af115f0550c600"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_30.jpg",
+      "size": 42614,
+      "sha256": "331c8468637e9c997b1b67ce7eb46362380d4c19420f15256f45fe40c8b71acf"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_31.jpg",
+      "size": 45124,
+      "sha256": "e6698fb7864f86e0fd23ec2037cf139344d01d6b60dce1d334d2fa9cedf4d9d9"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_32.jpg",
+      "size": 46884,
+      "sha256": "6470bd40019f92812073a7d7f00c77550a5b148f7776543d6bb6171bf932284a"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_33.jpg",
+      "size": 47893,
+      "sha256": "5b2164c780c16f96f2717341f645b0ca996d39a2538a19a5221a31c11363c6db"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_34.jpg",
+      "size": 48638,
+      "sha256": "6927b9a1b10feea8e5eb23083eb0721763e6233eed19cffd1900e90895271aca"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_35.jpg",
+      "size": 49039,
+      "sha256": "67a04e685296d571cbd65eae75d55837fddb7c9a7630edbd47c8660a0c32c597"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_36.jpg",
+      "size": 49372,
+      "sha256": "16397659a18ffbbeb8d284f250ea15d523563d2c81d978f619d92f1394cc14ce"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_37.jpg",
+      "size": 49540,
+      "sha256": "d440dbaaab4318d87bfd6c974d57c7e9e59a61a32326b3ec648e2d65c2ffa5d2"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_38.jpg",
+      "size": 49356,
+      "sha256": "7dbccf96e75356b680e3284966ecf8f02185f77aa53cab4a58b28e6bd195cb57"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_39.jpg",
+      "size": 49407,
+      "sha256": "b9cbd87fb532aed4d760f1c4d0055a84e89440630384629f57198be8ff65365e"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_40.jpg",
+      "size": 49811,
+      "sha256": "cd858671550d438b36434ca4abeb3cdca52953e20fc77d697263c71ef4c96aa9"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_41.jpg",
+      "size": 50046,
+      "sha256": "cb3a78966c8c0f682b7bef3fd73b5d164c43ad8eb373b80f09d1025ef6408eb9"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_42.jpg",
+      "size": 49833,
+      "sha256": "68e49816594c6ddbeb607ed3caef65d8f119f337187dfb836617c194540009b6"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_43.jpg",
+      "size": 50198,
+      "sha256": "57160499f14c56d4d0d9f1e1125673331b5d78022facb6e889b2842f81c5803f"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_44.jpg",
+      "size": 50520,
+      "sha256": "75d35a4509acac4dc6aa31d291dcfa120c7307a4b8350a2a67bcfac07087960d"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_45.jpg",
+      "size": 50636,
+      "sha256": "c6af89817ba65e097e2502f0b44209bb9688636450a3e5ee6f6102854eecd2f4"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_46.jpg",
+      "size": 50149,
+      "sha256": "b4d31238ae29261c78044bc60ffb50871ccb12cec56a87de901fee59a19a8e11"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_47.jpg",
+      "size": 50226,
+      "sha256": "e9f41340896c6f1dfae152e82ca7bf768dc79de2af018b74a1503a43a905a616"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_48.jpg",
+      "size": 50025,
+      "sha256": "7ea44b31999ff07d54cf9e7986ef1b710977fc67826493aab6c76d5c7d127d12"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_49.jpg",
+      "size": 50115,
+      "sha256": "708dfa70729fe72c7010258ab1b916eefada0c8f16fbe529839800650889d191"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_50.jpg",
+      "size": 50552,
+      "sha256": "8a5c06350a2cb776e295f8b09ee008e84ed7cd460df35d95ef145643246caf26"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_51.jpg",
+      "size": 50160,
+      "sha256": "118babf4972d057e79ad32b07cfa901a0faddea31817b1421df183920422a2ec"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_52.jpg",
+      "size": 50001,
+      "sha256": "aed82bbfe31cf4ba3ab3b7243c207a2a2a257a238a87dcd6b682d34eb590b1b9"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_53.jpg",
+      "size": 49265,
+      "sha256": "ef09d4fdebbbf908b98420e4058f3e9e17284dafdf6bcc76933ac827236121be"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_54.jpg",
+      "size": 47878,
+      "sha256": "2eb8101f3b0fafd7a8885a672fa9d04e47fb63570c70850792cc2cc07ae6aa0f"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_55.jpg",
+      "size": 46573,
+      "sha256": "cad236306c77a9f37fd170d93e1e7f5b52587fe1f275ce30de1d3d1daac0150f"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_56.jpg",
+      "size": 45513,
+      "sha256": "5a35eeb8e70e753c23095cb6e1c6a559928cafb183d3e244c1b8a8fe92e94840"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_57.jpg",
+      "size": 44209,
+      "sha256": "37b6dc68ee0bba3d4b8bb5d373e70c24f2ebee079dc1da138e656627decbd6c9"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_58.jpg",
+      "size": 43170,
+      "sha256": "268c7de2a71c111833338e776ee5d0c7f0efa84753237cfacc8a577d0c8fac29"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_59.jpg",
+      "size": 42010,
+      "sha256": "19df3c25a3441775ca9413b384f7be60d35b2a16c6416eb8002426305b8a7303"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_60.jpg",
+      "size": 40799,
+      "sha256": "27b11536fd810986504920886f14329e969a0162fff676c108bb500cdbeb8c9c"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_61.jpg",
+      "size": 38976,
+      "sha256": "87b8b06a8780009a0151cc4c2cae0af2698d412e82d1bf297cb801f1a56b3c36"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_62.jpg",
+      "size": 37614,
+      "sha256": "08953a873613d086210626bd34d007bdec4ed79b8b658184281be2344b6c13ef"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_63.jpg",
+      "size": 36993,
+      "sha256": "277a405879ecf587486bffe8769fdb1bee6ba3ca794fe598020d1486030585a5"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_64.jpg",
+      "size": 37406,
+      "sha256": "aae6c099307dfdf810e53e9be18678b2c0ba11d789337e0cd4d1c844bf8092ab"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_65.jpg",
+      "size": 38521,
+      "sha256": "64e6e809ac742692a4169970977c4cd523441a5a5a3491ac20e2dd6daf7b2b6b"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_66.jpg",
+      "size": 40359,
+      "sha256": "a728a5dd3af5ae1ce123ad63564ff1ba867e6617309e08339ffcc1e7de381df1"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_67.jpg",
+      "size": 41827,
+      "sha256": "88bb61cab7cb545d83bc3c7fd38f42d8d6c89093194d8b92c2c302d6fe491ef0"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_68.jpg",
+      "size": 43417,
+      "sha256": "5c9080f40bc201658407cc45888726a8d4485ce3adcf6d71c0ff6938c28ccd31"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_69.jpg",
+      "size": 45735,
+      "sha256": "97134527d6fbb92e3a3f245d2f30f1107bc0169e9718f8005aa9bcfdb97c4d13"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_70.jpg",
+      "size": 46847,
+      "sha256": "7bccb3e405cbcc5d33b3518b320372ec6ffb8234854c136b9962999cf817886f"
+     },
+     {
+      "path": "models/sf90xx/preview/spin_71.jpg",
+      "size": 47992,
+      "sha256": "090def06c85a331cea79dd495e32138fba501214a29fbb849b50295bfb001a28"
+     }
+    ],
+    "shots": []
+   },
+   "download_size": 5000326
   }
  ]
 }
