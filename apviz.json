@@ -5046,10 +5046,10 @@
   {
    "id": "p911",
    "name": "Porsche 911（老款 Model Y）",
-   "version": "0.18-y-old",
+   "version": "0.19-y-old",
    "author": "GAOFEI 911 / old-Y 适配",
    "description": "Porsche 911 测试版，源模型来自 cars.gao-fei.com 的 911，固定青绿色车漆。当前版本为无纹理减面版，已加入大灯、刹车灯、左右转向/双闪、倒车灯叠加联动；车轮和车门联动后续版本补齐。",
-   "changes": "v0.18：修复车门联动。把 body.002 中属于车门的外门皮拆出并加入 P911DoorL/R，开门时外门皮会跟着转；视觉中移除重复外门皮。其余全精度模型和包体不变。",
+   "changes": "v0.19：去掉车门联动，左右门改回固定关闭状态；移除 P911DoorL/R 节点和场景，保留完整车门外观。车轮联动、玻璃、全精度车体保留。",
    "root": "models/p911/resources",
    "pictures": "models/p911/preview",
    "requires": {
@@ -5252,21 +5252,6 @@
      "sha256": "748d795e941b89e7e5806de3cacbdb2632a348052eedbd1b848bae8cc5039703"
     },
     {
-     "path": "Ego/P911/P911Door.gd",
-     "size": 406,
-     "sha256": "e0e0e6388665bb7be91bc92e0126b912d4a87851db4c31f7ea8d1f616537e2ee"
-    },
-    {
-     "path": "Ego/P911/P911DoorL.scn",
-     "size": 2894501,
-     "sha256": "23bd0a5533938f77611a7e473afea4c9571527f562bfb1b0bb4a738b745d6869"
-    },
-    {
-     "path": "Ego/P911/P911DoorR.scn",
-     "size": 2807556,
-     "sha256": "3352df1f223ee872180f527ce8e45980900e7c30a88dbf769f766fa369f08758"
-    },
-    {
      "path": "Ego/P911/P911GlassClean.scn",
      "size": 138006,
      "sha256": "b086c950ef80eb9b1c6b54a63be067d6012710eb6b2f5a026934a6e4925ee89b"
@@ -5288,8 +5273,8 @@
     },
     {
      "path": "Ego/P911/P911VisualNoWheels.scn",
-     "size": 12991275,
-     "sha256": "10157afb867d66913cef9cace8e50b65405eaf60093280da1f6c27e5e7bea52d"
+     "size": 13992340,
+     "sha256": "2e555a83da9494cbdade6bdac54a88167d0545e0a691596ba4652fb5e742e6a8"
     },
     {
      "path": "Ego/P911/P911Wheel.scn",
@@ -5908,8 +5893,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 46227,
-     "sha256": "b78f48298d1c03ba14809f4cd755fa156ba8c094347a724ffa3844eb4f674ace"
+     "size": 44825,
+     "sha256": "db4ee3a256601922e7b5c75c59f0e5878cf9c650459efd019a342f575e19414e"
     }
    ],
    "needs": [],
@@ -6278,7 +6263,7 @@
     ],
     "shots": []
    },
-   "download_size": 17941111
+   "download_size": 15017587
   },
   {
    "id": "sf90xx",
